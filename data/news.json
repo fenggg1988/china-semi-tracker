@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 16:21:55",
- "count": 2417,
+ "updated": "2026-11-29 16:41:43",
+ "count": 2423,
  "items": [
   {
    "id": "52363ff13969ee4d9bb4ba0c90f373df305da773",
@@ -405,6 +405,90 @@
    "co": [
     "长江存储"
    ]
+  },
+  {
+   "id": "3a06a2b1f8476109c85b39041d9c48b509424f5a",
+   "title": "兆易创新控股芯茂微电子75.56%股权，加码电源管理芯片赛道",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0VDVxcEp6ZHJmWnQycmJuckVIYjN6TzVHSEpYY2EwcDZCX0tLXzBLa3I5NnRHTHVZVlhiOW5sU25wUDdfT3pFeHVxVUt6UVpIUWh4Wi1vOWhvRXlC?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "memory",
+   "published": "2026-11-10",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": [
+    "兆易创新"
+   ]
+  },
+  {
+   "id": "24b76e4c9abbf29c87ec769c64075cc5fe7a2320",
+   "title": "酷芯微电子通过港交所聆讯 三位复旦校友联合创办 兆易创新、合肥国资投了",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CVXNCamlLWTdYX2RrSVdwZkt6OU8zLWpKSm1hMHgwVmVXYmpYN3AxVnZUeUZENWtzMVFFQ1NIRWJEdmotTHVaUEYwTVZCNVZ4cHJCMk1nZC1HT0lJNjZScmNfZ0k1UQ?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "memory",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": [
+    "兆易创新"
+   ]
+  },
+  {
+   "id": "34c55ed84ba5aaab9c87fa558ecb84798f615496",
+   "title": "江化微(603078):江阴江化微电子材料股份有限公司2026年第五次临时股东会会议资料",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2bDl1UTRBdGpGTTVKY2ZXRzF2RExqV1lubU8zRVVFOVJqR18tamdNZkxCZHhobmtsakFlRE1ydmlWd05KbngwbzE3Vkl2VmU1QWszU09n?oc=5",
+   "source": "GoogleNews·中财网",
+   "domain": "photoresist",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": [
+    "江化微"
+   ]
+  },
+  {
+   "id": "3a30b925b85d61b1de46daeb65a72d281737753c",
+   "title": "重磅议程全公开！存算一体产业创新发展大会11月20日武汉光谷盛大启幕",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZcHZISkZzWXltdERDYnF0RGtjQUJqWFFCcE8zZF9hUFpwZnJ5bVBVaTc2Ynp4R3BHSDY0cVAyQkV2cWZxcWI1bERSaHZiNmZ6Q2NkSWhR?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "memory",
+   "published": "2026-11-19",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "59bd2fb0b166178ce2d0e64f23a129ccd4cf4b80",
+   "title": "金灿荣教授有个判断：一旦搞定EUV光刻机，中国芯片将横扫全世界",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrR3hHLS1hUVpLcFF0U19PbFNPYnVTRnlEX19aWW5NWUF0c3lZWUZsTnhtYmstY3Y3RmlDa3ZDUkdGSXBUS1N3UDZFeDJCRzdjeHZ0cmRB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-11-12",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f24cbb5e332db3f1bd89efebf671f6ca1534c850",
+   "title": "一财主播说丨日赚近4.85亿元却单日跌超8% 长鑫科技的估值逻辑彻底变了？",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zaU1zZVRrLWxSY3dfYWgyb29RbDNGcGNTdG13dXRubWcyRXlIZWdVZkVOUl9RYWRhU1RvRTI4M3REWG82RzJNSFIycXpMZEhDeWZPZw?oc=5",
+   "source": "GoogleNews·第一财经",
+   "domain": "memory",
+   "published": "2026-11-18",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "771811585d4b9b004785c135bdd40faaf5d2d61d",
@@ -1145,7 +1229,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 2,
    "co": []
   },
@@ -10941,7 +11025,7 @@
    "published": "2026-11-12",
    "summary": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -12134,7 +12218,7 @@
    "published": "2026-11-10",
    "summary": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-14",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
