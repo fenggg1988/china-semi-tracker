@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 16:09:39",
- "count": 2415,
+ "updated": "2026-11-29 16:21:55",
+ "count": 2417,
  "items": [
   {
    "id": "52363ff13969ee4d9bb4ba0c90f373df305da773",
@@ -70,6 +70,19 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "b7943f7f33ffdb1eafe9d8ec0d20cbf98946a629",
+   "title": "景旺电子加码高阶mSAP线路板，26.8亿元扩产瞄准AI算力光模块市场",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBral9vQWpPNzdPQTZRYnBzbVBKYUZlSl90RGZWbnk2WnVMeU5jQUFSdlAwUWVqT0VRcTJrdi10UE1KUTZLTUhpYWx5bk9nTXNXNjlycENRbDhtSFJzb3Rrbw?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-11-29",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "612e8590b22f1eaa72b53930e49375774624cb66",
@@ -377,6 +390,21 @@
    "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "fc721ae310962625229e3367b7fb8d8a60636ce2",
+   "title": "技术授权释放新价值：长江存储Xtacking如何重塑全球NAND竞争逻辑",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWMnpwRE56YXVLYmxVTFhjY1BDbnlfTm1ZT1BHaUpNRjU3dzJfLXJUcmljRl9uQkRIN2FyQWFmcS1LeWF2YXNZanc2amI4NGc2U3FidHZB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "memory",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
   },
   {
    "id": "771811585d4b9b004785c135bdd40faaf5d2d61d",
@@ -3238,7 +3266,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -3621,7 +3649,7 @@
    "published": "2026-11-23",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -4352,7 +4380,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": [
     "新易盛"
@@ -7082,7 +7110,7 @@
    "published": "2026-11-16",
    "summary": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": [
     "源杰科技"
