@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 00:32:53",
- "count": 2400,
+ "updated": "2026-11-29 16:09:39",
+ "count": 2415,
  "items": [
   {
    "id": "52363ff13969ee4d9bb4ba0c90f373df305da773",
@@ -14,6 +14,62 @@
    "last_seen": "2026-11-29",
    "bt": 6,
    "co": []
+  },
+  {
+   "id": "692dd59b2f3c5927f4421475b01cbdeb5d507384",
+   "title": "800G光模块技术真相：散热、硅光、可靠性与国产化深度拆解",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TZkhMR1lRNDI5X2RhNWVTMmdQWXhaZ0lrVUlTMjVVZlRsd1piT2xzYlI1SF9UanVNdENDVE8yNkZ5UHV0MzdVSzJxN1doTTFzZTczU1pHa1l6SXhTVjczaQ?oc=5",
+   "source": "GoogleNews·CSDN",
+   "domain": "optical_comm",
+   "published": "2026-11-10",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "009f69c021f1616f72e903b119c0978f19fdbb2c",
+   "title": "mSAP扩产潮背后：AI算力硬件订单从光模块传到PCB要多久",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzYzRlZl9aLXdCRzlpbU5ua1VhQkhIOEkyc0JwaXdvR3FHUWlBeEdtT3UwNzBpOUdPOGR3dmJnOTljN3ZZeXNYYVBUOFpPeTZZRVNuc1A5aWljd0FCMGc?oc=5",
+   "source": "GoogleNews·同花顺",
+   "domain": "optical_comm",
+   "published": "2026-11-29",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "36b894258a35ee72cdf025a25b99f7dcf880a895",
+   "title": "SK 海力士2031 年才量产，长鑫存储64 层 3D DRAM 抢先一步|SK 海力士|长鑫存储|美光|三星|3D DRAM_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94OTl0a000UXVFcFItNWtOYUs1Ukt4UENvUG8yaC16dE1kS1pqVkh0VjBVamJPRmVLc1lGMDRSUnFHU3VnUUtOWkJSWlNLM1BWa0VfRTVJNDVmY2xYTmVveTM4NA?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "c8004a53bf06159d52bd7eb4a2fadfff66f725f9",
+   "title": "君正股份受益于华为自研HBM的“反向挤压效应”。原厂（三星、SK海力士、美光）把",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2eFlGRWN1U0dtRWFLUmNOaGdRRElKTzhveE5sdm45NGRYWnE0OWMzODM3RHdRSF9uMFotTDhhSDd6MFlldXZEUFo0Qmk3MEdoMDYyVUNEYzlxeUFYSHU1MmU3SlRuRF9CUjg0?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "memory",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "612e8590b22f1eaa72b53930e49375774624cb66",
@@ -170,6 +226,157 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "25e7553ec78be0d63e6273abea0052d8b6c3d84e",
+   "title": "HBM与DDR5热销 SK海力士前三季人均奖金达249万元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588410.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-11-29",
+   "summary": "AI浪潮拉动HBM、DDR5存储芯片需求暴涨，SK海力士员工绩效奖金随之走高，三季度单季人均税前奖金约114万元。截至今年9月底，SK海力士员工前三季度累计人均绩效奖金已达到5.02亿韩元（约合人民币249万元）。如果全年营业利润达到市场预期，人均奖金将达到7.85亿韩元（约合人民币390万元）。 阅读全文",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a54b26e63e9ad083a4ff80a443035079df1e4348",
+   "title": "机构预测DRAM价格或于2027年下半年企稳 2028年回落",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588366.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-11-29",
+   "summary": "围绕DRAM短缺还将持续多久，业界此前出现了多种判断。SK海力士预计供应紧张可能延续至2030年，美光首席执行官认为2027年和2028年的情况会更糟，戴尔首席执行官也作出了类似表态。不过，最新行业预测显示，这一时间表可能被高估。 阅读全文",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "96ecf8f0a824c68a984831a04ca93aaedf35f882",
+   "title": "华为麒麟9050芯片级安全架构公开 首批抗量子移动SoC",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fYlpxeTF0UWxSQTBQZ2ViVC1QbHp5dkx6eHZGblZUSXBWZENrUklJUGtoLUxEdjBtSW9GSlBlaE96aUtIUjZuWFZVVm4?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "logic",
+   "published": "2026-11-18",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "1ef77fdb0e70517b924085e5901dc834f5e3d948",
+   "title": "谷歌调整TPU供应链策略 联发科分工直采HBM",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52ck1LcV9UWGNMelJqaGtzSWdXSnE5dVAzcXM1MkdmOTR1dlRjYVdzUlpvUS0tSUdFNjFtWU5EZXIzbXd4el9VcWVUM1A?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "memory",
+   "published": "2026-11-20",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2b073741f6df4734ae6950c919340a7b8abd248a",
+   "title": "AI算力虹吸存储资源，2026年全球NAND闪存市场规模将达到5920亿元",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSWpDVUhSdGVoc0FaZUxHMldVSWFNeDUxb21iVUtUTGZnQTRFdVJFSjVNR1F5dGVQWG51amVnYklqcC1PbUcwb2s4dTN5Q1ZCQUtFcFY0RQ?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-11-13",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c66155a5ec754833a7001c86262dafe3bad0ff5f",
+   "title": "景旺电子：拟26.8亿元投建高阶mSAP精密线路板项目 面向800G、1.6T/3.2T光模块PCB等市场",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xZnBoWVo0Q2lCNWFsSnZNZnZhaU1aNXV6WUE0QzdEYjlzQ1VhbFRJOXpnOGRna2phQXktNVBWMURveS1aaUZEYnpfN3RxczZZN2J3NENyczFqV28tWlNrMHQtdVdtZw?oc=5",
+   "source": "GoogleNews·www.mrjjxw.com",
+   "domain": "optical_comm",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8bc00715310f0930484ded10cc2fe4e924d4d556",
+   "title": "“站在光里”的应用光电再签长约! 云巨头锁定15亿美元800G Wedbush调研揭示光模块供给仍紧张",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hVDRtUVJkcTd5TVlLeFowTnd6clg5UTVKakJrOTBUOHVoM0Q3d1g5SUJXRXZEalhJUmgyWFVyeFZJLUNXNnNmWmg0QkY1cGdSWFdoZ3N0ZVltYnA5?oc=5",
+   "source": "GoogleNews·Moomoo",
+   "domain": "optical_comm",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "043b4dd7ed44d8135bd58f2780f49884b639f0e3",
+   "title": "今日晚间重要公告抢先看——320亿元中期分红落地！贵州茅台拟每股派现25.6元；景旺电子拟26.8亿元投建精密线路板项目，瞄准800G及以上高速光模块PCB；华胜天成澄清向华为供货金额不足100万元-手机金融界",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QWXlfUS1BVGxkWThuU05mQVc5ZjZ6X2JDRFdmbTBKbTBnZ0hlNWhTSTlyUGZQWGxISmRxRlgtT1BXRTlTYVlfb1ZWNURzZnpvTER6X3NmMWI0OWRrWGFaTHBCdlN1anVCeF9aelphbWpEdw?oc=5",
+   "source": "GoogleNews·金融界",
+   "domain": "optical_comm",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "3b109da48d106b37de1f16f3bb4c0617b4be0f49",
+   "title": "千问天孚通信作为中国光通信领域的“隐形冠军”，通过长期的技术攻坚，在多个核心环节",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbkEycWVFdzRXbzQ0VGR3clB3bW4tS1FjOEdzSWI5dHRJQXlvUHQwZHVEUktjRXhQaUJIa1JHeVRtQjFnWE5paU5SODdnUzhuZEU3a3hMUWRFQUloeERLcUEtMlRKTC1LcUtadmJ1ODhTcm02OEx6OTR4bGRBWWtjRzlMLW4ta0U4R3g4RFVCU3Z2QXh6a3lBV053SnN3SU54OXdJSjgzNVBFVnphdVJLb3JUSDdwcHZSVXR4ZlA5VHc2ZEx0ak1EZmpnQ0ZCSWcydVFDbk5lRFJlMVowRUdpTjZtdWwwOGNCOUlvM1o2SWp5N2llcVlFQUw1SGg?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "optical_comm",
+   "published": "2026-11-25",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": [
+    "天孚通信"
+   ]
+  },
+  {
+   "id": "b31d7ab98446d7b42008db483b4bf79fd00f49eb",
+   "title": "报道称长江存储最早明年第一季度上市",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyalJvOGVfTHdmSUE4WFk5TDZqaDliczVObUJkeTZFbUwtQkZpTWdmQUIwVVQ2dWYtQXY5SjhuRXVVMnJzQk1SSlhTUnNPaGE3VHpMWm9QNUVWM3VMS0Nn?oc=5",
+   "source": "GoogleNews·SEMI大半导体产业网",
+   "domain": "memory",
+   "published": "2026-11-12",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "3d973c1c8ca081b3f19500583955a44ec357e0d4",
+   "title": "长鑫科技上榜 险资四季度调仓路线浮现",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9la2UzRUZSbUdTa09zWXhLZ1E1WkxLUV95UTF4Vjl4Qmc2ckdLSVhSeVU3Wi1DRXlSRmR3WXZEY3g2STNzcEZhSFFxbHVkLVAxVFhTZkkwdnlNQl9WWmRfUVJFZzdpQQ?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "memory",
+   "published": "2026-11-29",
+   "summary": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "771811585d4b9b004785c135bdd40faaf5d2d61d",
@@ -410,7 +617,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -501,7 +708,7 @@
    "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": [
     "容大感光"
@@ -585,7 +792,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -1421,7 +1628,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -1568,7 +1775,7 @@
    "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": -3,
    "co": []
   },
@@ -2565,7 +2772,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": [
     "华为"
@@ -3587,7 +3794,7 @@
    "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 2,
    "co": [
     "雅克科技"
@@ -6107,7 +6314,7 @@
    "published": "2026-11-13",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -6176,7 +6383,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -6189,7 +6396,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -6590,7 +6797,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
@@ -8216,7 +8423,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": [
     "彤程新材"
@@ -8728,7 +8935,7 @@
    "published": "2026-11-13",
    "summary": "",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 2,
    "co": []
   },
@@ -10965,7 +11172,7 @@
    "published": "2026-11-10",
    "summary": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "bt": 2,
    "co": []
   },
@@ -31177,7 +31384,7 @@
    "published": "2026-10-05",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-29",
    "bt": 0,
    "co": []
   },
