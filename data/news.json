@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 17:49:05",
- "count": 2479,
+ "updated": "2026-11-30 18:58:20",
+ "count": 2487,
  "items": [
   {
    "id": "a1b0222c75ca39707ed3b263bd57361d6790cf42",
@@ -201,6 +201,19 @@
    "source": "GoogleNews·https://www.mrjjxw.com/",
    "domain": "litho_machine",
    "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "de7f09361ae1e6d43a116ae6aa21f11c756d8458",
+   "title": "芯上微装冲刺年度交付100台光刻机",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1menNNZFNyQjJJaThWbTZzVU01VC1RaFVfSHdmald6a2lqcm5MOXZnUnZGN0RvZDY4Rjd4SjZ0b0o0M3BXSU5NYmZzNWM?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
@@ -700,6 +713,84 @@
    "co": []
   },
   {
+   "id": "53a9997ec8e5fbe5739152278699774573554eed",
+   "title": "“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统",
+   "url": "https://www.ithome.com/1/034/633.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-11-30",
+   "summary": "IT之家 11 月 30 日消息，博主 @搞机阿森 今日曝光了麦芒 50 的预热海报。根据规划，新机将在 12 月 3 日发布。博主透露，该机实际是华为畅享 100 Pro Max 电信定制版，可能会支持卫星通话。预热海报显示，麦芒 50 搭载了麒麟 8020 处理器，并运行 HarmonyOS 系统（具体版本号未公布",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "506bfdd84ba1b087295b09242343c4545c723442",
+   "title": "出手AI芯片、机器人，蓝思科技老板的野心更大了",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSQkpzMkRwbVhJamRCRkR1R0pXOGFyTkp4N1U2RW5qS1FhMjJyOW1mYWRFeS1FNUN6NEQ1Y0Q4OEZYNU5QN3RGZG9mek9CTE10NTNjbUV6MFpxaDlUcE5jTw?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "logic",
+   "published": "2026-11-24",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b783025b7879c58de496cf80eb39175f6f3c0043",
+   "title": "数据中心与电信市场规模受800G推动上升，2028年后集成光学开始主导；光电路交换机到本十年末将增至三倍",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WVWNlQ3ZCTlRnM0hzd21wWktKTlJRY3lVdXJucHZ5VHlYa2FnWG91NlEwM3VjTC14clY3Z1M3M2xQUXNDeFNod0pDQ0JDWHJ1NU5LTm1pOFJPaXpG?oc=5",
+   "source": "GoogleNews·Moomoo",
+   "domain": "optical_comm",
+   "published": "2026-11-25",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fc0d8f3d09870a0f90e8f9b5b87aa72f404fe4a9",
+   "title": "黄仁勋回来了，“光模块一哥”还没缓过来",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45SjJFRVp1WkJlR1hTSUJicDcyMmwwWDZSTTFNSExtRlFsSnlDYXlHeVh5MDNNSkRsb05wbzhSMjEwUDZ3SGRCR3RHSGJpZw?oc=5",
+   "source": "GoogleNews·36Kr",
+   "domain": "optical_comm",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "01ea7aa38dc941c8cf36f2c2e50a8e332870d79d",
+   "title": "长鑫回应“跨界开咖啡店”传闻：仅服务公司内部，不对外商业运营",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UbXRMQWJpWm4xMDRSdmU1b1QyLWVnS1ZvNnZibzlTN2pNOU94Z3AxMmtPeGJjd3pOSnFDUWw0TjJRaUMxQnJwVWJhQnM?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "memory",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "280fc48fd97f5bcd8afd9899627ba7e312bf0673",
+   "title": "长鑫科技回应注册“鑫享咖啡”商标：服务公司内部，没有对外商业运营的打算",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVQ1WEFJNUFnYWlVNVpELXdUVmhfWHRVYWcyTXZfQW84Z0lQQUhLcDFoSHZSNURiY2hJU1hGZE9aR0hLcUhoblhScGNtaC1RYWV4LTdzLUc0Y19nY0tYVlI2Z1pLcnF3U1ItS2hWa3BTN3NTYXlwM0dHWGhKOGdZRlNqTmJIb0hWVTRKeg?oc=5",
+   "source": "GoogleNews·手机搜狐网",
+   "domain": "memory",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "092017aaab61f07e272baff642b073f0af6ab541",
    "title": "凯联资本跟投——孛璞半导体完成数亿元B轮融资，助力硅光光互联产业加速发展-36氪",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pYTZNTldDalkxWFktSkRWT0FjcnRQX0dvZ2YwY0tSQ3FBRmFsenAtRXdpM0s4VDVDUENQbEJjdWR4c2RVOXAtX1RHNWhnWlNa?oc=5",
@@ -717,6 +808,19 @@
    "title": "Marvell 12 月 1 日盘后披露财报：先看 1.6T 的订单成色",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jWkphWG1pV2VNT2hFS1FBUXg1NDdtcGVpTDVZZjkxckkyMHRzYXZ4TWcwOFJINnJtZ3FZSldxMUl0V3JyMDdrN0Jxczl3elQ4UFc1Rg?oc=5",
    "source": "GoogleNews·光通信Pro",
+   "domain": "optical_comm",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "0a68e23466becab30923a1ff328bfa14e824481c",
+   "title": "凯联资本跟投——孛璞半导体完成数亿元B轮融资，助力硅光光互联产业加速发展",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TNlJyVFBGSklFdU5qRnhDUFMtYk5WY0VxYWFnNzkxcGJBbVR1eE5WUkhiSVlhYjBKamxOdkhKVnNaNmtlQ1N6RzM5RkdfbHNKU2Fz?oc=5",
+   "source": "GoogleNews·eu.36kr.com",
    "domain": "optical_comm",
    "published": "2026-11-30",
    "summary": "",
@@ -957,7 +1061,7 @@
    "published": "2026-11-13",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "华为"
@@ -998,7 +1102,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "华为"
@@ -1013,7 +1117,7 @@
    "published": "2026-11-20",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": []
   },
@@ -1080,7 +1184,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "天孚通信"
@@ -1287,7 +1391,7 @@
    "published": "2026-11-20",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 2,
    "co": []
   },
@@ -2448,7 +2552,7 @@
    "published": "2026-11-11",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "剑桥科技"
@@ -3933,7 +4037,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 4,
    "co": []
   },
@@ -5654,7 +5758,7 @@
    "published": "2026-11-16",
    "summary": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "源杰科技"
@@ -6284,7 +6388,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": []
   },
@@ -6700,7 +6804,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "天孚通信",
@@ -7143,7 +7247,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "新易盛"
@@ -7462,7 +7566,7 @@
    "published": "2026-11-20",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": -3,
    "co": []
   },
@@ -9390,7 +9494,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": []
   },
@@ -11052,7 +11156,7 @@
    "published": "2026-11-13",
    "summary": "",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -11207,7 +11311,7 @@
    "published": "2026-11-12",
    "summary": "",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": -3,
    "co": [
     "中际旭创"
@@ -11745,7 +11849,7 @@
    "published": "2026-11-12",
    "summary": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": []
   },
