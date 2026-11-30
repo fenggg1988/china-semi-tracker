@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 17:17:16",
- "count": 2473,
+ "updated": "2026-11-30 17:31:27",
+ "count": 2477,
  "items": [
   {
    "id": "a1b0222c75ca39707ed3b263bd57361d6790cf42",
@@ -617,6 +617,63 @@
    "co": []
   },
   {
+   "id": "a20ff8bfc3656353568832bec6073b4c603e7bcf",
+   "title": "公司的光刻胶产业进展如何？圣泉集团回应",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLXlpakZpMWxWM3dYMndYRG1IVlljWnZoWExFYzRlb2Jxay1fdUJhdHg5aF9kSmNZZy0xNTBPelZtWHBhVzNjd0lmekFvM2NHR0p1X0pqbTBTcldkQTZsTGk1ejJkdTgwSUFESVFOa2VBVHZLUzFNTHpRNHdYdEo3Tks4OWJET3ltZlRDSg?oc=5",
+   "source": "GoogleNews·手机搜狐网",
+   "domain": "photoresist",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "df9bf592fe29785dbde3045f42505788e2cb58f0",
+   "title": "中芯国际DUV 光刻机制裁现状分析|中芯国际|长江存储|麒麟芯片|长鑫|DUV 光刻机_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Cb2tZLWxQZVM0R2xSclJBTjBiZ2poN1J1eUc0cVR4TWluSzlaWkI4NWZrUzZYbFNXOERsZjkzckFROTRuR3NwU2dTcW1GNUNHOHFHc0sxaXJFQUFfOEZqdEMzWQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "litho_machine",
+   "published": "2026-11-24",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": [
+    "中芯国际",
+    "长江存储"
+   ]
+  },
+  {
+   "id": "ad3b61c5933aa8d6d89a072189400f3bd9d6eb0a",
+   "title": "三星们的天塌了了？DRAM涨不动了，NAND则下跌了",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82dm9yMVFZZGJXd0djVlFFYzZZNUxwa3lEdktDc1laRG96M2FsbUN0WEtrV3ota0FPUTRBeW1JbnkwRzBzcWctRFVQVHozaTBzSE1R?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-11-16",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b119db453c3e84922117416415f0d2a725d5a3f9",
+   "title": "YMTC（长江存储）是什么？如何在 MEXC 买入与做空",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa1ZlejF2MG9pbWVDQkVjd0NjN2pDNkJOdmVqaUdyVnp2VHJubV9GeHc4R1RlRk83cF9BYVh6QUJ0eVoxNUlwZkdZeHFBSVJtQkVIRGQ5OG12QllWaDY2ZFRGc0JpQ0kzYkgxMkhMWHh4Q0Mxbi05NS15eW5NV2NlVGxnSXZSaXNoSFk3NXA5elpDaWxZdFI5YTBPMGxHNlB2czdaUzVmbER1ak5KLVhJUXdnT3B2Z0tT?oc=5",
+   "source": "GoogleNews·MEXC",
+   "domain": "memory",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
    "id": "092017aaab61f07e272baff642b073f0af6ab541",
    "title": "凯联资本跟投——孛璞半导体完成数亿元B轮融资，助力硅光光互联产业加速发展-36氪",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pYTZNTldDalkxWFktSkRWT0FjcnRQX0dvZ2YwY0tSQ3FBRmFsenAtRXdpM0s4VDVDUENQbEJjdWR4c2RVOXAtX1RHNWhnWlNa?oc=5",
@@ -746,7 +803,7 @@
    "published": "2026-11-21",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": []
   },
