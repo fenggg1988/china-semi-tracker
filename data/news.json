@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 17:16:11",
- "count": 2469,
+ "updated": "2026-11-30 17:17:16",
+ "count": 2473,
  "items": [
   {
    "id": "a1b0222c75ca39707ed3b263bd57361d6790cf42",
@@ -558,6 +558,58 @@
    "source": "GoogleNews·新浪财经",
    "domain": "memory",
    "published": "2026-11-12",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4b6b6a9be07b2f097d8318c0acffe8a046a45a51",
+   "title": "细分市场占有率约80%，国产接近式光刻机再传捷报",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LOHh3eGN1Yzc2VTV3bFJxX0FYM1VXWEQ4UklkY0cxMm9VNFBmbVhZTnE5YUEwUUlvUUhXUWNTemVTQ0sxSmZXMmNjRW42TWNrbjk4SjFmVVhGbmNlMnFQWFhwZVE2eUhTU09YRERUUnpzUFJsdVJUSnp3aVFBYW8?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "litho_machine",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f720e4eb5b1518662f4dc58292603c0240ea22f3",
+   "title": "佳能新光刻机，挑战ASML？|晶圆|设备|机型|精度|指标_手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tMTVuQi1OclJRbWdMb3NFQXZrOTBlTmZVYzRDc3ZKWjhpREhvNlhvMlJYSDlMQWs2OWVvVVZfaFpva09RWVFHWHNyNkVxNVhqRzc1NGtBZzhGeUE4Q0dSZ29sYUY5anFNc25FNkJGQk5nR1FoaGlwdg?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "litho_machine",
+   "published": "2026-11-13",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a52850ee2c0c9acd0d9adc69bba0eebbcf8cc0a9",
+   "title": "佳能发布 KrF 半导体光刻机 FPA-6400ES6a",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kdllra24wME5acnZyNjFGMnVCVEpmSmxMZU5BbkJBMHFqQzUzZ29qVE5aTWdnR3ZHMUhxclhKU1ZIUHhpakp4VUtpeEdtQWhvOFRVdUZB?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "litho_machine",
+   "published": "2026-11-11",
+   "summary": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d35c70636d30807e781c70c3c18e0a36eab76e2e",
+   "title": "一杯咖啡引发的好奇：长鑫科技硬核企业的柔软面其实藏在园区里",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcGYyNVZVcG1sbFB6c1UwS2lYTVItZWgzUTZfRC0zN3poYU8zNGFEMW00c2xFcnFkU0xhUVNZYVYzREN1UHFIdDVqNHdJOFRNaE56UWRSbk15YU4wbzd3RURNRHk2YWdCMDllZHhFeHRhVG1lbWhSYUlHeFBFNmwwbHVzS3dLVlBZ?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
@@ -4695,7 +4747,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": []
   },
@@ -7536,7 +7588,7 @@
    "published": "2026-11-11",
    "summary": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "bt": 0,
    "co": [
     "长鑫存储"
