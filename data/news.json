@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 01:04:22",
- "count": 2547,
+ "updated": "2026-12-02 01:20:47",
+ "count": 2549,
  "items": [
   {
    "id": "788413f0818baaff0f5ddd418ffa9e03c74a252f",
@@ -510,6 +510,34 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "b21664354fbd1f9f22f81d6d7d9951d43bcde51c",
+   "title": "又一芯片IPO！三位复旦校友在合肥造芯，兆易创新 合肥国资都投了",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94ZkVRc21WQWVKejZKWmlGU1lTWnh2MzhtQjJvVk1OSUdpN0wwdUo1NTVHUTJUc0dtUEhfRTBreDlyMXk4M2tTVQ?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "兆易创新"
+   ]
+  },
+  {
+   "id": "5cb785f9d3fbb0503bbb87bca5a163cd20d544c8",
+   "title": "黄仁勋回归 光模块一哥仍未走出困境",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJX0M5UHhpZ3p4aUJoQzdUME83S1JIYktUeDdRS2RmazVOTmJfWm00VWNhMHU4Q1dGdWt4R2xXT2p1UDBzYUZ6SDJLU0hudlpBMVFj?oc=5",
+   "source": "GoogleNews·eu.36kr.com",
+   "domain": "optical_comm",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "1e384da6801b2c312e7ae005bbb3c17f34a61302",
@@ -1434,7 +1462,7 @@
    "published": "2026-11-13",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -9558,7 +9586,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "中际旭创"
