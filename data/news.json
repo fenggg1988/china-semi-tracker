@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 02:30:08",
- "count": 2550,
+ "updated": "2026-12-02 07:33:04",
+ "count": 2559,
  "items": [
   {
    "id": "788413f0818baaff0f5ddd418ffa9e03c74a252f",
@@ -16,6 +16,19 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "3e9c993e67c71cbe1017ecb49a0856a87bb734bf",
+   "title": "AI芯片国产化与算力扩产需求传导，半导体设备方向再度爆发",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yMll4bHZXcTlxMUFHSTEwSjVHZTFmMTJESTV5MVVqWk01TDVoY2FRVFI5VnFaNzNZU2NpdXc2SXFuMW5EZzN5Z185RXN1SGxza1h4eWpFQzVxcy1B?oc=5",
+   "source": "GoogleNews·www.caiwennews.com",
+   "domain": "logic",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 4,
+   "co": []
   },
   {
    "id": "5fde72fc5842a4aa9a56f081285473d60486e198",
@@ -242,6 +255,32 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "4cc04c30ad01ecc32cbbf14bd152f763c8fe331b",
+   "title": "美国拟禁进口中国新型号光模块：全球光通信供应链重构与国产替代提速",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXdQMTJmaFQyb2lkSzFadFYyY1NxU0VKWEhNQ0d0aFpQb29CV245ajRweHQwLWVKN213NkJCaEg2X1dSNHFkRDY5RXJrTVNtcmI0QnlQQXVVR2VsaXA5a2NhRXRneXlQSEU2ek5OZUN3cXlzNFJKdVNLV0VIcElyXzBsN18za1E?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "optical_comm",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "eaa87e600b925d695237466f4df76e02f6944abc",
+   "title": "海光芯正盘中涨超5%，自研硅光芯片亮相",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BdWpqZVhUY0JvZWxoeWxISmRSdjR4ZzlNbF9QSWh3T0hCclFhM0RRaEZONk1Vd1pmT0pqYUZfc1RWZ2ZNcF9MY0FSZFZaZERUbEdqRXpRbm80M1Fn?oc=5",
+   "source": "GoogleNews·www.caiwennews.com",
+   "domain": "optical_comm",
+   "published": "2026-11-12",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "b99bc54f52579563267e8836c76f35b8af0dd4ce",
@@ -555,6 +594,62 @@
    "co": []
   },
   {
+   "id": "fbcd4b0eff572c2f6bdec5f8995e9bc7ce31c106",
+   "title": "光通信被算力“拽”进新周期：800G还在放量，1.6T已经抢跑",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHlvYWJFRG9RU3g1NF9DQ1ptN1JlelFPbUsyalJPdEEzUkZiM2k0eEw3RWhPbFVWQzdnN3prLWpmdXA2Z2JaV2JUVEQxY1pzNWJES1RTX0VfU0lGa0dFN0tTWXpOSEZVQVNsa0lYZTZWNUdlaUctcmdYZ0pUZFV0ZE85cFp1TXc?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "optical_comm",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "27b9cc021ea41715c7b21085cfb62de332ca98d6",
+   "title": "三星与SK海力士寻求授权使用长江存储Xtacking技术",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmtoWjdveGlraGxqTm0tenU2VTM2NUV6Y0FsNEs2Q3E2M1JCWGJGazBGUy1yclR4Wk4zSUIwaEZ3NFdGTTRPN0I4dDdwYW5HUHdkZXllS2lHYXdkZmtRTkg2U1RZanhDODY1RW80aEFRNDQzLVAwNHBOeVM2NGx0eE1FOExGM2c?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "memory",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "f67cbc29a82f928947c2c5693c0140219f696b6f",
+   "title": "长鑫存储发布全球招聘信息",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MdjF5Zlh0U0ZzWW91R2JEbjNfcHFfQll6eEZjbTZHelRkRFVrMTlRZk5ST1BXVHpoSEJXVzkzb08wVl9hUnlmdGdGcEE?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "a7925ab6cdf2e959e8d5478994b8823e74d24501",
+   "title": "160 万缺口！2029年前，昇腾链最值钱不是芯片，是收费站",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmxRaEdhVVp5S2Qzd2QzRmpkbDVORzlCRzFwMWpEdmZnbGdYN2JRTUpQMFJHTXB1LVhBOGVCdFZTekFrYVBfNS1TQkw1NUZiVmJDVWFEN2V4dU9SRzJacDl4VUFhcXdFOEozVlBfZ0NaLXJ1SEpGdnFwNFAyUlF1VXhTakNBeG8?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "logic",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "1e384da6801b2c312e7ae005bbb3c17f34a61302",
    "title": "光模块放量、AI PCB扩产，东山精密前三季度净利润同比增长332%",
    "url": "https://www.laoyaoba.com/n/1149402",
@@ -624,6 +719,32 @@
    "co": [
     "华海清科"
    ]
+  },
+  {
+   "id": "48499dba76bb6b94513a9475481f5eb56986085f",
+   "title": "Counterpoint：今年Q3全球NAND闪存营收环比增23%创新高，三星领跑",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5saklkbmZ4cWlTR1ZVYXhGbVRfZGtrc3pYczROc1JXbEVsOTJONnVKUTM0cFdsNkl5WG43cFpTRXJUV2NRZjNZWDlzbkFpczA?oc=5",
+   "source": "GoogleNews·中文科技资讯",
+   "domain": "memory",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "7616b24136af02a00b27a7ea368b27af2ea6d2e4",
+   "title": "全球NAND闪存Q3营收环比增23%，创历史季度新高",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZWREdVBxMVVnTjdnMTRmV2FzTnVPaHk0VGtyaWZSXzZxNTZ0V2ZpQU1zQkozbWQyNUMxcHlRRzNyX1djbVhfYzBpYlBMZG9uVUItZ21yaXRjWXpDcnhQY29MLVdiY1VhZlh3cVJrUzhxdW1iMUNDWVpRb0dtOUluTWRRbVhYdFE?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "memory",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "8c850f3a134fcfaea0c43d81ffca4098a4f49bcf",
@@ -1001,7 +1122,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "bt": 2,
    "co": []
   },
@@ -3197,7 +3318,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "长江存储"
@@ -3689,7 +3810,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "bt": 2,
    "co": []
   },
@@ -4542,7 +4663,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "长江存储"
@@ -5399,7 +5520,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -32468,7 +32589,7 @@
    "published": "2026-09-28",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
