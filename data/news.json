@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 00:52:55",
- "count": 2542,
+ "updated": "2026-12-02 01:04:22",
+ "count": 2547,
  "items": [
   {
    "id": "788413f0818baaff0f5ddd418ffa9e03c74a252f",
@@ -211,6 +211,21 @@
    "bt": 2,
    "co": [
     "源杰科技"
+   ]
+  },
+  {
+   "id": "d2762160a01a88af70e4ef1c20631685701fb295",
+   "title": "华为HBM论文入选ISSCC2027，自研4096位宽混合键合方案，路线独树一帜",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSjZRcGtzZUcyZW51WWhRSk5BVkNPX3NFdGdud216OVRBNG1sZHhVZWttdnV1dG1PbERiWFRBZmZQaVdFWDNxcm41MzJoU3NzOUZyQ2JLZVVrV2FaYk1IUVROUUg0YVFFWWJ2SW4yaFVZMmExbURkalNZbS1CT2xQcWlubkczSW5PMkNqbFQ2R05sdU5DWFRiZXpCYWJoYnFhaUZKSzNocEdvbEpVaXNvcVRSQkpUODNMVTRwY2Y4Vl9aLWVJVjJKeURKRGRlRzdycWNuYWZvSWVkTzlvQlhUNWxIRzNUZUh3WDhROTA5aDI2UHppandQOFpZMzg4dw?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "memory",
+   "published": "2026-11-28",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 2,
+   "co": [
+    "华为"
    ]
   },
   {
@@ -437,6 +452,64 @@
    "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "26699983c7985701bf2adab80afd14d9ea721203",
+   "title": "比原子弹还难造10倍，中国为何非要攻下EUV光刻机这座大山不可？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LSlhuLXptT3BJSkRGTUtWLUZXVzJoeVItTktmbmV4bnhXdWFhQ1lsN1YzSWlCcFZaRkNaRWVXOExtZW91RHhFVTZnTF93c2RLNExSRldR?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-11-29",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "05c3f914fe4187a2930c30ed9795eb6969c6134f",
+   "title": "张汝京有言在先：成熟芯片才是王道！中芯国际不跟台积电卷几纳米，专门在“冷门”领域挖出世界前三",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPQnk5ajFNaDR3aUlzR1djV1VpSlR6aHRfQ2tQTHZmOTJiamVoNWtrVjhrZTl6dW9hTkxIaTJvUGRka2JXRFVza0pwSkhuck01eGVJT1pR?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "logic",
+   "published": "2026-11-20",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "e17122f9f91dc37e4f5500d5bc7534aaab77bf83",
+   "title": "资本开支腰斩，中芯国际的利润拐点到了？",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2VXVhNkJ2VjhwVUFMNzhycURaVE1vZ2pWOC0wdEM2eFlxMWVwUVBTZ3lxTTJHaHZzN0ltcnhqYzktc1lVcUdoV2QwRm1TVU14OFdMeHNHZmc5eDQ1?oc=5",
+   "source": "GoogleNews·BT财经",
+   "domain": "logic",
+   "published": "2026-11-19",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "5655cfd490e969e144e6815a0485c503df99f2c9",
+   "title": "11月26日主题挖掘：SpaceX百万颗卫星获批 华为定制HBM方案曝光",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TVFNVRUhrNUlYaDg2T1ppMkpyUUdqR2dJRE9WWUxtZ0oxNzR5c1ZzVHJhVG43ZjlDd0V4cDU0bnRMcUxWTWg1VzhncHU3X21vS3ZUZ29QRTJmazZGaHRzcG5SNzVtOUxTNlM0?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "memory",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "1e384da6801b2c312e7ae005bbb3c17f34a61302",
@@ -911,7 +984,7 @@
    "published": "2026-11-12",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 2,
    "co": []
   },
@@ -937,7 +1010,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 2,
    "co": [
     "华为"
@@ -1255,7 +1328,7 @@
    "published": "2026-11-29",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -1281,7 +1354,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -1296,7 +1369,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -1641,7 +1714,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 2,
    "co": [
     "华为"
@@ -1721,7 +1794,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "兆易创新",
@@ -2062,7 +2135,7 @@
    "published": "2026-11-28",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -2272,7 +2345,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -2945,7 +3018,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -3329,7 +3402,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -3342,7 +3415,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -3463,7 +3536,7 @@
    "published": "2026-11-20",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-02",
    "bt": -1,
    "co": []
   },
@@ -3733,7 +3806,7 @@
    "published": "2026-11-25",
    "summary": "IT之家 11 月 25 日消息，Counterpoint 今日发布数据显示，2026 年第三季度，纯晶圆代工行业同比增长 36%，环比增长 13%，原因是人工智能对先进制程和先进封装的需求持续超过供给，同时晶圆价格上涨进一步推高了营收。其中，台积电在纯晶圆代工市场的份额扩大至 75%，高于前两个季度各 73% 的水平",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -4205,7 +4278,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -4335,7 +4408,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -4825,7 +4898,7 @@
    "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 2,
    "co": [
     "华为"
@@ -6137,7 +6210,7 @@
    "published": "2026-11-21",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -6710,7 +6783,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -6725,7 +6798,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -6783,7 +6856,7 @@
    "published": "2026-11-22",
    "summary": "",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "华虹"
@@ -7258,7 +7331,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -8138,7 +8211,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -8151,7 +8224,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -8164,7 +8237,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -8192,7 +8265,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "华虹"
@@ -8222,7 +8295,7 @@
    "published": "2026-11-19",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -9267,7 +9340,7 @@
    "published": "2026-11-16",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -9444,7 +9517,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -9848,7 +9921,7 @@
    "published": "2026-11-14",
    "summary": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -10582,7 +10655,7 @@
    "published": "2026-11-14",
    "summary": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
