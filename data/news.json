@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 01:20:47",
- "count": 2549,
+ "updated": "2026-12-02 02:30:08",
+ "count": 2550,
  "items": [
   {
    "id": "788413f0818baaff0f5ddd418ffa9e03c74a252f",
@@ -226,6 +226,21 @@
    "bt": 2,
    "co": [
     "华为"
+   ]
+  },
+  {
+   "id": "a7535a1742ed4a51617986f57ae67120a7d500e4",
+   "title": "长鑫存储开始量产32Gb DDR5颗粒：追上三大原厂，可提供单条192GB内存",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXdMaHdRZ1JQeHZ5MjcxX2x2UWlneDZxeGtOSUZoellmQ0QxWGtOTVA3cVk0WWRlZE9EWmhJLW8tbVliS2ZRTlRGejBHSDVxR3BseVptVTJBTzd3eng0T1VQdzUzcXhpVWdlWDJidzNOWDJZMlNXZHVfVkFuV05ZNU9vbHlpQzBMNGhfUw?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
    ]
   },
   {
@@ -3001,7 +3016,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "华为"
@@ -3359,7 +3374,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "长江存储"
@@ -3603,7 +3618,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 4,
    "co": [
     "华为"
@@ -9452,7 +9467,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
