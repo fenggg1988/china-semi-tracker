@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 06:40:47",
- "count": 2621,
+ "updated": "2026-12-03 07:45:13",
+ "count": 2624,
  "items": [
   {
    "id": "5c26d74a5b8e01449abac9ba6cfe5063ff6e8a42",
@@ -550,6 +550,47 @@
    "co": []
   },
   {
+   "id": "2132e109b85595fa1889f455d72eeffb436f6b67",
+   "title": "单芯片拼不过？华为把多颗芯片“缝合”成超级计算机|华尔街见闻|腾讯新闻|徐直军|华为|昇腾950 超节点|国产算力_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11N3NuSG1PRzVTU0dZQnRGV3E3a3FKTDVDQ0ZfSENDckZHaHEtaDFpTjJUbk5ndWRZM2FwVl83SFlpX0ZCNU5TRGxyUXpTZklVcVRTZXFudjdjZUxwb1lSbFFwWQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "logic",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "8ebf3693c0b6a2dc074327f1e592ff06ea53cc3e",
+   "title": "美国逼荷兰封锁中国DUV光刻机！荷兰公开反击：ASML出口管制必须由我们自己决定",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1bTBWblJMVlhOQ1M2c051M0dZSUpoeG9DLXRyTUFISHQ4QkpicjVYSWpOb3VNUm5pY3BZWE0xOEFCSVE0c091eURaRWg?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "litho_machine",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "369de9bf089409fe241a604d23b3115aadd38a14",
+   "title": "翱捷科技引入长鑫科技为战略投资人 芯片定制业务子公司获10亿元增资",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHbUFvY2t4NXFtN0gyVVJoWlBTYlZfa0dRbW95MzdTNUxmcmp4UmozQlh4TjdHaG00dHRPRjQwQnhJSC16QVNzbw?oc=5",
+   "source": "GoogleNews·财联社",
+   "domain": "memory",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "39996b6fe4dd4483eb7b983f49ce153ae622ccfb",
    "title": "闪存涨疯了 全球NAND第三季度营收环比增23% 三星居首_热点资讯",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vM0pWZ083RU8tU2d0dURrdmo3dGRZX191cHNadC1MVmM3dllwSy0wRGhocWpKWi0zNDZwTkNXSHVsUEs3STFkVQ?oc=5",
@@ -903,7 +944,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 2,
    "co": []
   },
@@ -972,7 +1013,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -1711,7 +1752,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -6714,7 +6755,7 @@
    "published": "2026-11-14",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -6753,7 +6794,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -8553,7 +8594,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-03",
    "bt": 2,
    "co": [
     "中芯国际"
