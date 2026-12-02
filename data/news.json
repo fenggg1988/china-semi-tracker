@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 07:33:04",
- "count": 2559,
+ "updated": "2026-12-02 13:16:21",
+ "count": 2576,
  "items": [
   {
    "id": "788413f0818baaff0f5ddd418ffa9e03c74a252f",
@@ -281,6 +281,62 @@
    "last_seen": "2026-12-02",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "6dd96895f3ccf359fba1473924f399aa701c6cf9",
+   "title": "面向 6G 卫星网络，我国完成 Tbps 级星地激光通信地面无线实验验证",
+   "url": "https://www.ithome.com/1/035/627.htm",
+   "source": "IT之家",
+   "domain": "optical_comm",
+   "published": "2026-12-02",
+   "summary": "IT之家 12 月 2 日消息，今天（2 日）上午，央视新闻从中国科学院空天信息创新研究院获悉，面向遥感卫星海量观测数据高速回传、新一代低轨高通量卫星互联网高速通信重大需求，空天院联合多家单位在中国遥感卫星地面站密云站开展了超高速率激光通信实验。这次试验成功完成国内激光通信最高速率无线实验验证，为我国遥感卫星和第六代移",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "a64ea97b63f929436414ca67dd85352b4ec60c66",
+   "title": "芯上微装冲刺年度交付100台光刻机_股市直击",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56YndvQUtKV0Jjc2d1MDFuRV9lSklwMGZ2WjFuTlZFcEc0MnVRUXUwN20xMVh4T1pHZ3BrWkswbUIwaTE0c2l5Z3c0UW9DNEhpdTFQSFFlQXYtX0pfVFk0VFNR?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "litho_machine",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "25dd659c8dab5fd24481313d9286e9d92d1d681b",
+   "title": "长江存储NAND产能要翻倍！2027、2028年连续扩产：月产能剑指39万片",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oVDF0NDZzN2gybzd3LU8tSHFiS3RMb1k2RHdudUJJMFc1bkRiRHg2SE9ISFBXX2YtQ1BPbmc4eklVenpXblBuZ2ZPc0s1M3d2VFk1SFd2Y0E?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "memory",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 2,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "4a39430a4f9d15efbf7084676f3085cd91646afd",
+   "title": "追上三大原厂！长鑫存储量产32Gb DDR5颗粒：可做单条192GB内存",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtOW85X1Vtc2ItMkRUUkJaNFktS0hkM01tYkJJT1V4VzBOUUk1Q0djcUFwUklraFRUVzV5Q3JUWmNYc2djY0xIaHhyNlZoUWY0VUs3TnVkRXI?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "memory",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "b99bc54f52579563267e8836c76f35b8af0dd4ce",
@@ -650,6 +706,171 @@
    "co": []
   },
   {
+   "id": "786f225fe8e61673b416f2bf2d30cdd64404f7c1",
+   "title": "SMART Modular QP6900 / QS4500 发布：DRAM-less 数据中心固态启动盘",
+   "url": "https://www.ithome.com/1/035/515.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-02",
+   "summary": "IT之家 12 月 2 日消息，Penguin Solutions 当地时间昨日发布了 SMART Modular QP6900 / QS4500 两系列固态硬盘。其均采用 DRAM-less 架构，面向网络 OEM，瞄准数据中心启动盘细分市场。Penguin Solutions 表示，QP6900 和 QS4500 ",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "08e2fc0ee16bf695e82d3b4156885a12da0cfb2b",
+   "title": "美光接近退出移动 NAND 市场，去年已停止未来产品开发",
+   "url": "https://www.ithome.com/1/035/471.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-02",
+   "summary": "IT之家 12 月 2 日消息，Micron（美光）董事长兼首席执行官 Sanjay Mehrotra（桑杰 · 梅赫罗特拉）在当地时间昨日出席的瑞银大会上确认，该企业已接近退出移动 NAND 市场。美光此前在 2025 年 8 月宣布将在全球范围内停止未来移动 NAND 产品的开发，包括终止 UFS 5 的开发。桑杰",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e202bc64bc84d6ae09e30b58b701519a50160a6d",
+   "title": "威刚 XPG 发布 ARMAX AWAKEN RGB DDR5 内存模组，应用纳米压印工艺",
+   "url": "https://www.ithome.com/1/035/447.htm",
+   "source": "IT之家",
+   "domain": "litho_machine",
+   "published": "2026-12-02",
+   "summary": "IT之家 12 月 2 日消息，威刚 (ADATA) 旗下 XPG 昨日发布了全新 UDIMM 内存模组 ARMAX AWAKEN RGB DDR5。其将纳米压印 (NIL) 工艺用于马甲装饰，为导光条融入 XPG 标志性的三角几何图纹。当关闭 RGB 时，ARMAX AWAKEN RGB DDR5 可展现鲜明的几何线",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b0a689e2ddaf713519e762da7658b8e9dab47f46",
+   "title": "科创50 离 1516 不到100 跳，1385 不破还能冲|上海微电子|科创50|解盘_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sTHRKZ19rT3E4U29WX0hIVktwOVQ5UGVTb0dUMlEwZXFySVFCc0dmMFU4cUFvVnZRXzc3aTliYmRpam1VR254bnZHVkdicnJDUS1PYW0zSHB6Y1B3bmMyZUJCRQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "上海微电子"
+   ]
+  },
+  {
+   "id": "926814021b0bebfd44e8eadeb490df1f903a6dbe",
+   "title": "帝奥微掷2亿元加码光通信，OCS交换机芯片成焦点",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaFBrUW5HTFlRQ2MwSS1OcnFmcUhjU09QT3V6N09WV0JNRndvblQ1azQ3M2hveHZaZzF3SE5PNVUzRVpveUJ0bXFnQlAxWlZLVUVNcldOQU1GcWlrSWRxVi1oQXJOYmJFVUJOb0JqY3JKUjF1NEhhNEwzbmotUjVwbk5oNkRsLUljajJYbXFUSmxKSmhSejVURUhyMU9yN0dmcW1KSVNCVjdMWmd3M1pXZldoOTkzdDNxVlNkV1QyLXNCZ3NaRjE0ZFMtZUxZYWlUcFNaWUl2WkNKbTE0cUlqeTNRbmc4R0pPcXVZ?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "optical_comm",
+   "published": "2026-11-19",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "802159ac80dab3f5008837a91ce6aa883f77d68a",
+   "title": "荷兰拉上欧盟集体反对美国MATCH法案！力保ASML DUV光刻机对华销售",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaFNHN1BuSjVEQ09ITEcwdllMYms2Z1JJYjBfM2NMZ0dYUzAxdS03WEJ3TDhMSTlNdEV4bGUwdlE1UF9QaHZUcnlXb0F5VDFxa0RiaThnZ3k?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a4b1df812f9eec8428239e81ea17ce78b91977c5",
+   "title": "佳能时隔24年重返半导体ArF光刻机市场 行业重磅动态",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TSFZ5V29Id0txWUZEcTBSaGhMUkdDS2o2TlhUWk5oTUIzaDBqV3lzeXN0RnI2WjFUM1pTSTF2Y09va2d1TjJoRjlHUGtPMFE3bzh3?oc=5",
+   "source": "GoogleNews·eu.36kr.com",
+   "domain": "litho_machine",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "83d001a8851f8e5050d609d39666aa9f823aa811",
+   "title": "光通信板块普涨 长飞光纤光缆（06869）涨逾5% 野村指光模块量价齐升核心逻辑未被打破-证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2YTE3cURhaUdZcG9haU1MdnRsckJBUjVNVVotNVZXak9HZjZEQmR6WTNydWJ3cTZXUTZ3aUhHT19ERmFDaVNSV3ZfelFzWFRBQmZfcEtlQ0dvQzJwUWc?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c900da87ed3dbdd446c71ac27755749e81fcab20",
+   "title": "【券商聚焦】光大证券首予海光芯正买入评级 指其硅光全栈能力筑基-证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qSjlKVzN4bnJOVUdVMUdtVEdBOXgwdTJiRHhpVktFaVRhQk1LWHJNUjBIaTZCbTJ6REJRMFphd2ROdlEwNVNObXo1a1pody1EZk9yOVd6NXlWMjVYMXc?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f6bd2d637f3a611a867fb732e765fa541733b309",
+   "title": "华虹宏力押注成熟制程：产能利用率超102%，毛利率却不足台积电四成",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53WXlMUFNsQW1NUmpqMjBSUi1IRVJXdEFWQS1yUjRLTDVqTkVpX1lQcE9hWUczSm84UTA0WXFJd1l0UmFlS0pjYXVvMFpIN29XX2RQUU84OVN4UU5rbW5MN3VyWUZ4b2ZUX0tDaElR?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "logic",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "华虹"
+   ]
+  },
+  {
+   "id": "0fb400c3594455a32358b0d66dd569d3894b1a72",
+   "title": "平头哥 vs 华为昇腾：各自的生存卡位战略在哪？",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tS0I3WlZuQklueGJNSl81d1p1Y3Q5Z1dnakFYTEVNRzQ1RE9WS2s0eV9wbEsxMlBJSXpBd01PcmZXUGxHWnZmUGhtMGJnaXJ3Rl84WV8tMjJBNEcyVC1XN0RaOXIxdFJHdmZ5ZlRRUTBzWGN6akdOQm1TUjhpdUU?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "logic",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "平头哥",
+    "华为"
+   ]
+  },
+  {
+   "id": "e66d68fda687ba6ba97e77cd8d5384a3fdac8c0b",
+   "title": "华为HBM方案登ISSCC2027 国产算力再破瓶颈",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RelNJOWxNYW1uSVgwSEw0VTVKS2RLY0hIWnNjTG45ekV2WW8tQkY3UDRpdkZfXzBnVVJaSExNaVotVk5sY2xIZlNTaHJXYzJwN2FDbFF1N2hieWN2VzdXVGpRbnZEa3I3aThsaEtZZw?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "memory",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
    "id": "1e384da6801b2c312e7ae005bbb3c17f34a61302",
    "title": "光模块放量、AI PCB扩产，东山精密前三季度净利润同比增长332%",
    "url": "https://www.laoyaoba.com/n/1149402",
@@ -740,6 +961,19 @@
    "source": "GoogleNews·微博",
    "domain": "memory",
    "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "b0703b8d3d0628c785f0324ad68fdcf4c21ef305",
+   "title": "大感光AI光刻胶订单加速放量，Q3单季净利润同比增长23.92%利润拐点初现",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1VHY2t3bGNGUEJGOHN4dTdtZm1NS0FYRmJrRFVXcFVVdk1tdF8xdEhFYWdkRzdoTXRuNEt6bWtwbmJmaGZfQi1fRXYwNmsxa1Q1RE5CUTF1TnpkZk1vNFhJYVV1ZFlrc1FhcWlmTkE5WU5QMlRRZzFvenM1QmZSdE1mOA?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "photoresist",
+   "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
@@ -2607,7 +2841,7 @@
    "published": "2026-11-21",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -2769,7 +3003,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -7143,7 +7377,7 @@
    "published": "2026-11-16",
    "summary": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-12-02",
    "bt": 2,
    "co": []
   },
@@ -9329,7 +9563,7 @@
    "published": "2026-11-16",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
@@ -10493,7 +10727,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "bt": 0,
    "co": []
   },
