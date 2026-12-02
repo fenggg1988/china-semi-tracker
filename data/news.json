@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 06:16:27",
- "count": 2619,
+ "updated": "2026-12-03 06:27:20",
+ "count": 2620,
  "items": [
   {
    "id": "5c26d74a5b8e01449abac9ba6cfe5063ff6e8a42",
@@ -516,6 +516,19 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XclJQODdGUUNrbVhsTTJ5Q1ZBdWJhOW9VajNETnc2Z0lFaVowM2RWWkdKWHlKTkxpRjJfaEJUQkpVaWJTOTdHVGZVbWRqTEl6c0JrcXRtNWJPVjJGaEFjQlpSX2c0bkMyMkxr?oc=5",
    "source": "GoogleNews·财富号",
    "domain": "memory",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d5d8d316c05341bcd3ac56f0c12da17eb66df789",
+   "title": "戴尔 PowerSwitch Z9864F-ON 实验室评测：2U 机架式，配备 5 个 Broadcom Tomahawk 网卡和 64 个 800GbE 端口。",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVkdTUUhUVExOaGdfbWhBWGJhM25CcEx4VGxjUWRjYUxNMk5FdnE4ZDZTVUJLN2pMZS1YcnJkbmx6YzlVbUJ4Y1dyUW5Sd1FGSWIyQlBRQjd4RElMT21jZFc3RGRpSVctekdNcWM3T0tpby0tQnF6Tm9sdjI3RWRnd1h6UDItT3NKNUJBalNNRmEwMWdSaUHSAZYBQVVfeXFMTlZHU1FIVFRMTmhnX21oQVhiYTNuQnBMeFRsY1FkY2FMTTJORXZxOGQ2U1VCSzdqTGUtWHJyZG5semM5VW1CeGNXclFuUndRRkliMkJQUUI3eERJTE9tY2RXN0RkaUlXLXpHTXFjN09LaW8tLUJxek5vbHYyN0VkZ3dYelAyLU9zSjVCQWpTTUZhMDFnUmlB?oc=5",
+   "source": "GoogleNews·StorageReview.com",
+   "domain": "optical_comm",
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
@@ -1698,7 +1711,7 @@
    "published": "2026-11-20",
    "summary": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -1713,7 +1726,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -1726,7 +1739,7 @@
    "published": "2026-11-29",
    "summary": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -2540,7 +2553,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -2631,7 +2644,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 6,
    "co": []
   },
@@ -2700,7 +2713,7 @@
    "published": "2026-11-29",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 2,
    "co": []
   },
@@ -2949,7 +2962,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -3375,7 +3388,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -4790,7 +4803,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -9333,7 +9346,7 @@
    "published": "2026-11-20",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": -1,
    "co": []
   },
@@ -10503,7 +10516,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
