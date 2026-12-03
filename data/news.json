@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 07:45:13",
- "count": 2624,
+ "updated": "2026-12-03 17:40:32",
+ "count": 2656,
  "items": [
   {
    "id": "5c26d74a5b8e01449abac9ba6cfe5063ff6e8a42",
@@ -113,6 +113,114 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "09e8ee80c3c28b24de46f2168893f90b674396c6",
+   "title": "美光开始向PC厂商送样单条64GB DDR5-8000内存 计划推出9200MT/s版",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589138.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "美光宣布，首批采用1γ（1-gamma）DRAM工艺的64GB DDR5 CUDIMM和CSODIMM内存条已开始送样，面向台式机、笔记本电脑和工作站。当前送样的型号速率为8000 MT/s，美光还计划推出8800 MT/s和9200 MT/s两个版本。 阅读全文",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "45fb4f026e125070c4dd382c767177790d83bdfb",
+   "title": "荷兰首相公开反对美国MATCH法案！限制出口DUV光刻机会加速中国技术突破",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LekU2cF9ka24wMXJLSzdfMzY0SURiOFk5NXllckc4NmdjTlFncTRQbmQxMlA3TnltZk00eWJDS19EakZYby1DNEJGREljZnpoWGNUelZna1g?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "122d70e71d3b174e5a85ac8cb58143db7c55c5b0",
+   "title": "阿斯麦CEO谈对华供货：卖的是13年前的光刻机 断供反而会逼中国加快自研",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00WjFmTGtCQ240ZDNtdDJGVDBla3BmanRmeDYwVVozeGhxZWo4T04xeE1lemczdDVCMVdxaW44VEI3cm9hNTJHSlNTbkxhRkl3RXI0RElsVmY?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "c3bafe5584fb1ce218a28158511a853efcdcec3c",
+   "title": "光刻机落后八代又如何？温水煮青蛙反而逼出全链条自研|阿斯麦|富凯|光刻机_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96cmdQTzRGdERFUGFLZVlJejE3aXdtanlDY0Z0czlRZTZNREcxV0YtUXJ4Ym5VUlE2RUFfaU9CZmxOeFBSZUdPU3M2QkdIT1dEUDU4cmx0R0hvMDNSM0xVbGVvYw?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "3bddb8937730aaeaee7321cb039c2e1390d9e64b",
+   "title": "美国BIS限制远程获取先进半导体，中芯国际加速国产替代与产能扩张",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZUHF6NGNUNkhoanBnUktNajR5V0Z5X2tJWlQ3dFNDXzJOckNLRndZT2NGX21pZ1NhRWdIUk81dl9oMnNlRElReGI4M2x3ZnRYRU81YQ?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "logic",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 2,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "6520c1489448cfecc4232e14f39c07e430c89370",
+   "title": "三季度NAND闪存出货量份额出炉：长江存储进前三",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5McjVOVEtHNF8zZ2FNbWJXRkdHMkdiUEhteEFiR1pHYlp0VXZHa2hfR3VtdXI5ek4xMUVua2drazJSeTcxQmVFWEptbE8?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 2,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "51195de3cc0282bb5cb586300ef3041f95e79f7b",
+   "title": "国产自研HBM浮出水面，ISSCC 2027论文曝光",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05cTZEZG56bm1FaERORnR3eFdjeFBLdFdyQ1lkVndhaV9fN3R3SkctSnF2UnZsQzRoV1hMenJjTTVoNHIyc3BONXUtM1RfTk4wbkp5Yzln?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-11-25",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "46cdf314df3151d5213458d2615c906e2278eb02",
+   "title": "三超新材：CMP-Disk切入HBM耗材，国产替代",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pcjM4SUVWUS1lNWxXYXpISXpPU1JtMkhnTE9OcnZQdlZCaGE0US1uNFdjQU5xVzRqR2h2UkY3SUFiS3h0VXpiUl9BVlhiODJRcmpidWZzaUdueUVhNm1xTnBKNA?oc=5",
+   "source": "GoogleNews·金股讯",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "d410cda027fe3cdf941ca7e883a46cb49ad937c4",
@@ -591,6 +699,317 @@
    "co": []
   },
   {
+   "id": "7d52af9bfa9616c3288527109d91d559bb25a9ef",
+   "title": "全球测试座前十唯一中企：法特迪IPO过会，卡位AI芯片测试",
+   "url": "https://www.laoyaoba.com/n/1150266",
+   "source": "集微网",
+   "domain": "logic",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f515b6a5089578e82819d3698b127e4405174d86",
+   "title": "升腾鸿蒙终端“升华 M270”笔记本完整配置公布：华为鸿蒙 HarmonyOS 系统、麒麟 X90 处理器",
+   "url": "https://www.ithome.com/1/036/407.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-03",
+   "summary": "IT之家 12 月 3 日消息，在今年 11 月举行的 2026 鸿蒙办公产业峰会上，升腾资讯宣布加入华为“擎云鸿途伙伴计划 2.0”并发布商用终端新品。据IT之家了解，升腾资讯联合华为全球首发“双旗舰新品”—— 基于 HarmonyOS 打造的两款旗舰新品，包括升腾台式机“升华 P270”与升腾笔记本“升华 M270",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "fcc57cc71c21567f4258b9ab1c990f5c69b6c498",
+   "title": "富士胶片宣布向 ArF 光刻胶业务投资 180 亿日元",
+   "url": "https://www.ithome.com/1/036/399.htm",
+   "source": "IT之家",
+   "domain": "photoresist",
+   "published": "2026-12-03",
+   "summary": "IT之家 12 月 3 日消息，富士胶片 (FUJIFILM) 当地时间今日宣布，计划在其电子材料分支的静冈工厂投资约 180 亿日元（IT之家注：现汇率约合 7.47 亿元人民币），加强先进 ArF 光刻胶的研发和质量保证设施。富士胶片将在静冈工厂更换拥有更高数值孔径 (NA) 的 ArFi 浸没式光刻机，涂布 / ",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "bcf1f0d9e528db4bbadae699f2fa5edf898370cd",
+   "title": "马斯克旗下Terafab拟向ASML采购400亿美元光刻机 英特尔成代工备选",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589072.htm",
+   "source": "cnBeta",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "埃隆·马斯克旗下特斯拉与SpaceX共同成立的半导体合资企业 Terafab，近期已向荷兰光刻机巨头阿斯麦（ASML）提出，到2030年可能需要采购多达100台极紫外（EUV）光刻机。按单台约4亿美元估算，该笔潜在订单总额高达约400亿美元，有望成为半导体行业史上规模最大的单笔设备订单之一。 阅读全文",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8271ef2a1b9b470b257544ea4c2298664da8c93d",
+   "title": "华为换道突围！绕开西方光刻机，关键技术登场，打碎美韩存储垄断",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yZzRnUURLeXc2cURFQkM3U205bV93algwRFI2MWtybmNmcGt5VVhMdkhRSEtxR3JxRnp1d3EwSUU5cFdRckxiVE9pM1lJaGI3Tm4w?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "litho_machine",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "cecc4e1ddce9265c078bf9b83c3fefa2497ebb28",
+   "title": "国产光刻胶的机会分析",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mUTB6eTNkcUs5QVZlWkRFbnYyekxzZUFzcXRkMU1TM0ctd05LWEVibHZDSTNiZjVvVGtwcUUtUjJHamp2NlZ2V0YwR1ppMkwzdU5GQWVZSzZ6bDc0bTMydkZ0dnNYeHZ3clpj?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "photoresist",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ad15e0c74d045811de57b51b1d8854dc31d4f8f8",
+   "title": "马斯克拟买上百台EUV光刻机，400亿美元订单何时到货？",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YaHVUeDYydmlvY09CWmxLNXkzUmJNLUd4RnlqWENuN1ZPLTN3akpRR3Zsb1RCaDZ0Nk1GSmd2RktkLU5jYzJJMGdsX0tHbW0wWUU2WFh0bXNXMGFm?oc=5",
+   "source": "GoogleNews·BT财经",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "264a79437dab367b2cfa1448642ddeaf3655baf1",
+   "title": "$红 宝 丽(SZ002165)$ 2026年10月1日起，日本JSR、东京应化、信越化学三大巨头对全球客户光刻胶新订单整体提价",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKRlF0NnN0SW5vOHRYN1RWMDdfRXJLbFRZbnJFTVVqM3VFNXdRVWZFSERrVTVhandxdnZGYmxGWkZPbkRoVVlmeF92Qm1LRlZLcUxEbzNhbVhONmFKZjJTY0VsNlZZcEgzT21N?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "photoresist",
+   "published": "2026-11-19",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4703fddd7792e75c6d173f061ff4e8900371843b",
+   "title": "马斯克Terafab拟向阿斯麦采购百台EUV 金额约400亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pQXFybjljeV8zc1lSUHc3ZXhOako0bHdGRmtCNWFfWTBwM2dwNHh5LWY2M2F1VFRqajZOZC00V1N4ckhHQmxNYnhLN3Y?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c0e17c9a8662d02dc24a3202676be7a190d70cb2",
+   "title": "巨头交货周期延长！光刻胶概念拉升这些股2026利润预测同比高增_股市聚焦_市场",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wYmNKNVRINVk0Zk9IQTI0SGlnMHVla2kyZjZrSm52YzhPZjFXUi0zbjFSZXd5MHI1Sy04VnlrOFc5UVVwem5RcVI1Y3ZIRVIwdkJXYUpNbGdKSHg0MFpxVXE0Yjh1UDRQWXdGZ0xB?oc=5",
+   "source": "GoogleNews·中金在线",
+   "domain": "photoresist",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ce809e957127bae2f9abb5b6f09585b79e215dad",
+   "title": "“HBM内存+光刻机+光刻胶”概念公司：最正宗的11家公司（附名单）",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVFVMFdrbUROZWwzRjBiMDB0QXlQZmJnNENlYm1QbTZIQlVhZ1VTZHlDaFJEeHk0QTNGa1pXM0pZZUlaaHFyOEx4emFnbVczNFdaYVRPTm0wRmFpajNKUFN4RVZiX1BCaFJWZ2w1aXZpQVpOcUtMQ0YyM1R5WGRwZ1VlandSa3pQNjlkdA?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "photoresist",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "75952b4440f07db5507ea7301ae6823567075bda",
+   "title": "光刻胶概念震荡拉升 南大光电、联合化学涨超10% 涨价限售推动行情",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZndwTWtRME9zcmt6NEticTM5VTRtdFpBNFR3cjhTcllzUkdneHN3aEJhZDY1Z2pKdG54REVlMEJMb0NLOEItdkgzWm5HYWxzRGJoQWZBcWNwVzZqMzgxa19DUmUwYkVlRjFzMEFVSkE?oc=5",
+   "source": "GoogleNews·中华网",
+   "domain": "photoresist",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": [
+    "南大光电"
+   ]
+  },
+  {
+   "id": "80022dadb527fb4424ae1247051a041a7e03d37f",
+   "title": "配套800G、1.6T光模块，蘅东光无源光器件已批量供货",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckx6UE5vVXhydU1mQWpaald5dGliZjBLMHFxVFBXaklZb18xUlhvbFpROERqT1pOQnhTUmd4azVkNFQtZzhtdGpCTDQ2WUJSLTNnN0ZIOTQzQ0phNjdibzZZbGt2WFFudVFiblZVMGdqNzY3MFRQVk5TVndTemktakJkXzJKRXBwZGFRYQ?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "optical_comm",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2fe94d5b3c8579947727084e048f249b9d578836",
+   "title": "硅光产业化提速，德龙激光推进光芯片精密加工升级",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54dzNRSUpBZGpUQlVOSlZsbGtmVzZXTnppbWFCVVNqZWFUTk5WdjlDLVB6RVdMQkptcmlCY1lKWGphbDRPWVFaOUhKdnM0bU5RdjBwS2YzYm9pWV9zODFfY3dB?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b1a9a84dc552f46e042d2fdf449811763147b1cf",
+   "title": "《一季赚333亿，陈南翔的长江存储冲全球前三》",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwQ2VXblFOZzY4azl2U0gwMVdFQkZwQ1dpVWpNakZHcDhTS0RZaWZwVVJob244eTVmbWlZWG9SZkYxT2praUFYYUxsT1lNVTNm?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "691b7f52f688df94fcc191a0649c555e4189e8cd",
+   "title": "长江存储武汉招人！还有天马微电子、武汉新芯股份热岗在招",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4YXBnc0lWejlCZXlYTVJaZjdmcmN6MnJ2c3FhYk1UTUlFcl9Zamc1emNiNW04SERac0xBbHExMnFteDFidk1XRkdYV0U?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "3ca4b24a588282f169301faa9e0f44691abcac36",
+   "title": "国产DRAM加速抢占海外市场！长鑫存储2027年产能扩张最高30%",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fWVBsWTdxNXRWbWU0RUFfeklvR09BZkJkREZyVGo2ek9IMV9xNlRXWENZcVpJQUZRd19PMVlNWWs0Zjg1TzI3cGpWUDA?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "c1e4f6d72ee5254208edac67f309eb6d075237ee",
+   "title": "长鑫斥资9亿，砸向存储之外的芯片",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnlCTnFLcUl4ZlFRdVpUNGxFWGxLbE51VEpyODYxX3RQYnN4ZWxIYTVGNThiRGdUVXVvOVJaa2trVmxlcG9jYTM1RmJucVY4aXVFODNiUXU4eGpOV0ZYdlp0Si1EUGNHSWpST210Nno1NjAyLVZfT0FSRnNwSnczT1J2cVJSejI3?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "be694fdfbd06fa190b0d668c5b7d1eecd238cf44",
+   "title": "长鑫科技出手，加码芯片定制！688220最新公告",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrVHlucDhYalBSTVZvOGFDMmhGVG5pTkItSU85WnlFR0JBU01jQU9ieGlfRnBaa29kTHhIVXZXR09oSlVldWlmVGVuSlZfSXFm?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "22a29ff9bf254e34c50f18f48a1039691c20a6f6",
+   "title": "DRAM龙头押注ASIC定制，翱捷创芯获长鑫9亿战投",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iY0lNVWhmOGdBZHFkblZydEljNWVFQmFpQWNSM0lVWWZkM1V5bklRMmo2VVBiTkVXaE9tY1pFaGhQbl9kT2kwQkpMZE1VZ3hQWkE?oc=5",
+   "source": "GoogleNews·国际电子商情",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "329d9a5597faf75537e8ad9987614a2335026b8f",
+   "title": "9亿元！长鑫入股通信芯片龙头子公司",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tT01NZTRORVFsUGVIdGFNUVpvYnZmdm5XM3k5MTlvb1Zfa3V6WWtTRXI0Z2pERVNRQ203TEg3V2E1Vk51UXRCOG5FMXoyQkpacFZv?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fe07df6ae2fa36a3b3e765fc374d7e102dbc6db9",
+   "title": "长鑫科技出手！9亿元入股翱捷科技子公司，布局ASIC芯片",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS2FqY1EzOEppSGY1eVpZRHRjQ3NTVEg1akYzV05HcWtBbGhkM1pzS3JlOVhiNXl3MHcxSGZOMHVQWDZPNDBmV3FvR0dYSFM2Q21NVkVhSEhTekJoYlpxVlpxWDhnV3N0dFRqSExINEFLNEJpTVo1d1JMc2M4aTBGXzJsQ1lhWkJk?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d2fab775a566595bb3c941b308b75e0806ba6a39",
+   "title": "32G UCIe为何够用？奎芯用一颗国产12nm IO Die，重构HBM与算力的边界",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40OEdxUEJWcUlmNUNzcThuQUhHVTJBTG81di1SYXR3Nkp6NkU0emRhS1ZFRjR0QzBMa2txTmZxYzNzVkJtNXVrWjh0MFJsM25YcjRF?oc=5",
+   "source": "GoogleNews·电子技术设计",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "39996b6fe4dd4483eb7b983f49ce153ae622ccfb",
    "title": "闪存涨疯了 全球NAND第三季度营收环比增23% 三星居首_热点资讯",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vM0pWZ083RU8tU2d0dURrdmo3dGRZX191cHNadC1MVmM3dllwSy0wRGhocWpKWi0zNDZwTkNXSHVsUEs3STFkVQ?oc=5",
@@ -637,6 +1056,19 @@
    "domain": "memory",
    "published": "2026-11-29",
    "summary": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "c7a1fa5c83578abed2d0cde24d82cc3b124d1126",
+   "title": "NAND厂商季度营收创纪录 消费级价格初现松动",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589052.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "根据Counterpoint Research最新公布的数据，2026年第三季度NAND闪存制造商的出货量仅增长6%，但营收却攀升23%，创下单季度历史新高。价格上涨成为主要推力，当季混合平均售价上涨约16%。三星以24%的出货量份额和28%的营收份额位居第一，SK海力士以21%的出货量和19%的营收排名第二。 阅读全",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "bt": -3,
@@ -1091,7 +1523,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -1819,7 +2251,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -2568,7 +3000,7 @@
    "published": "2026-11-30",
    "summary": "IT之家 11 月 30 日消息，据蓝鲸新闻今日报道，长鑫科技成功注册“鑫享咖啡”商标的消息引发网络关注，长鑫方面回应称，咖啡的初心是服务公司内部，没有对外商业运营的打算。公开资料显示，“鑫享咖啡 XINXIANG COFFEE”商标的国际分类为 43 类餐饮住宿，申请日期为 2025 年 5 月 7 日，注册公告日期",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -2633,7 +3065,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 0,
    "co": []
   },
@@ -2672,7 +3104,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": -3,
    "co": []
   },
@@ -6634,7 +7066,7 @@
    "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "bt": 2,
    "co": [
     "长江存储"
