@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 09:36:45",
- "count": 2679,
+ "updated": "2026-12-04 09:39:51",
+ "count": 2685,
  "items": [
   {
    "id": "32854738ce48ca4de9c443a4df6f5fe5afda2c8a",
@@ -284,6 +284,73 @@
    "co": []
   },
   {
+   "id": "da150469b1cce1e5d103c20ef34806d8893cb033",
+   "title": "马斯克拟采购上百台EUV光刻机，订单金额高达400亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4dVFrYlp1SDlOVk1nNWJwclkyS1ZhY295SjBBblhudUhOeDNmSFk1d3F4NkZPUVJJSW5GNlRTTWFfZXI2a1llaHVPSG0?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b16ffddae8a052e07ffa64159a8190f305d6697d",
+   "title": "爆买百台光刻机？曝马斯克Terafab晶圆厂拟向阿斯麦下达400亿美元订单",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13YTR2ZTZXSWl1TjRKcnUtTXE3SDg3WENob2RJaU9MbDhkX0FQUktjVldZcDlNalNycGFCd21Rbk8wMnRFaHVGa1NZTlI?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8b936d85f059bc0756402abd5ebe8efc87035ac4",
+   "title": "马斯克Terafab拟豪掷400亿美元采购ASML 100台光刻机，或需英特尔救急代工",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44VnR2QzdzVEIwN0RYWUwwUllIeTJjNjQ1M2FEZTZFaW54dnU5aGY1Q012ZzV0T3hvYkt5M2VObktuS3hrT3ZwRU13NGhxWGZuWnBWRmptNHp0b2ppVlNVSzRvRVJKS0kxd3pxbTNFeVBDZw?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8cb8ea32e9eabdf8ab21b7a136ee7e6ac889a831",
+   "title": "光迅科技拟达成最高3亿美元光芯片知识产权合作",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4RVlXTnd1TkVkSXRxOW1mNm9nQWZqZDNLdEV1U2JiblBrWmZudERGeHpxOURBOTBZX0pUVzlOZGN0SXVfQ1RsMnBBOWM?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "optical_comm",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "bt": 0,
+   "co": [
+    "光迅科技"
+   ]
+  },
+  {
+   "id": "0bc0f968808977bc1b2f90716c7f827185019edb",
+   "title": "长鑫斥资9亿入股翱捷创芯 增强资本实力布局AI芯片市场",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGSWxrVWs1b1BNbFlsMHdDTXptMFZmWm4zQmJGQ2J5eHVhY0VOWk9vX3RBMWJrelhfd3loSE1PSnl5YmdrczhXTXRkNVRLbFE3aFBpLU9tcjBXSGx6aUtGbVNMa2d2SXRJekdQb2VLUzc?oc=5",
+   "source": "GoogleNews·中华网",
+   "domain": "memory",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "12ed0dbfe89234a0fc86c334385f52bf4da2eb21",
    "title": "玻纳刻完成超10亿元天使轮融资 团队分拆自上海微电子",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fY0tDeFY2VVl1cEU0bGh6R1gyWEF1cUdObTRDMFR6ZC04b0xsaHZrX3dDTExVM0kyb1RBM1lKYXNBTW1lUVlMbk5BVEg?oc=5",
@@ -305,6 +372,19 @@
    "source": "GoogleNews·DIGITIMES",
    "domain": "memory",
    "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "87934ddc4a4de98efb589fbdca83e6fcda0285de",
+   "title": "TrendForce 数据：五大上市 NAND 闪存制造商 2026Q3 相关营收环比增长 25.2%",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12enN0OUlFcWtKMGxWb0w3LUZzNF82cWZGNHBpVHE4SFd6eXVBZlVfVnhwd1hyUmh3S3Q5SFhSeVMzRnd6bktwZ3NNQUJqTUNOY1AwVXU1OFh4LVROV1JLR193RUtucWMyVVdNa2Z2akRrTW9ZZW04eHEwajcxWEU?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "memory",
+   "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
@@ -962,7 +1042,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
@@ -1301,7 +1381,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
@@ -1571,7 +1651,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 2,
    "co": [
     "长江存储"
@@ -1601,7 +1681,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 2,
    "co": [
     "源杰科技"
@@ -2162,7 +2242,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
@@ -2344,7 +2424,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": -3,
    "co": []
   },
@@ -2547,7 +2627,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
@@ -3294,7 +3374,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": [
     "长江存储"
@@ -3992,7 +4072,7 @@
    "published": "2026-11-20",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 2,
    "co": []
   },
@@ -4289,7 +4369,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
@@ -4963,7 +5043,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": [
     "长江存储"
@@ -5861,7 +5941,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": [
     "长江存储"
@@ -6735,7 +6815,7 @@
    "published": "2026-11-21",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 2,
    "co": []
   },
@@ -7187,7 +7267,7 @@
    "published": "2026-11-23",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
@@ -8097,7 +8177,7 @@
    "published": "2026-11-15",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": -3,
    "co": [
     "中芯国际",
@@ -9041,7 +9121,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
@@ -10363,7 +10443,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
@@ -12369,7 +12449,7 @@
    "published": "2026-11-16",
    "summary": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
