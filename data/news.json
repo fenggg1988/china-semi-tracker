@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 09:47:43",
- "count": 2689,
+ "updated": "2026-12-04 09:58:04",
+ "count": 2691,
  "items": [
   {
    "id": "32854738ce48ca4de9c443a4df6f5fe5afda2c8a",
@@ -401,6 +401,32 @@
    "source": "GoogleNews·雪球",
    "domain": "memory",
    "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b03c6203b1f6f15578430fd95c3c9d818cceb55f",
+   "title": "长鑫科技人民币9亿元入股翱捷创芯 业界关注ASIC芯片「起手式」布局",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVVYTzM5SVFpMDdEbmdib1pzTmEtelBZUFdMWWdhZ1h1U3JJZkdZMGRNLWFkWHZKRnlyVEFwOVVrR1FCbGdjWkNIZVhlUklPY0lBRXlYY2VQYXpxQjBpSWlDRWx2Y095UXdJTWRjRjhWVldtTXA0cU9nZjdVdUNKb2h0Z3BleGdKc0VCemxqWWhuZTVpT1ZEM1VCV0Z3RlFkakdrX2lldw?oc=5",
+   "source": "GoogleNews·DIGITIMES",
+   "domain": "memory",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f1043ebf22888237bbde21c9255e3c14bf1b365b",
+   "title": "3个月浮盈8.4亿，蔚来李斌押中长鑫科技，车圈大佬集体做VC",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3Y2NHhvY1VCdkRHM0liaU1lSEJTMWFmNnZCOTg3LV9hczlkRUhwLVpGWTM5RllvWmE3bGtFYk9EbUdBWHdLTlNNdUNEd3RSVEhYRXZXMWUxT2xTTHVTOC1pdE5uaWhvcDFCRUhjUjJQS09mQ2NFTWlraDY5VVFKemtvQkZ1Rjlm?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
@@ -12571,7 +12597,7 @@
    "published": "2026-11-14",
    "summary": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "bt": 0,
    "co": []
   },
