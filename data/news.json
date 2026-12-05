@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 00:35:34",
- "count": 2744,
+ "updated": "2026-12-05 16:50:27",
+ "count": 2745,
  "items": [
   {
    "id": "d80933ecabd947c8bfca35f6082eb201111b762f",
@@ -580,6 +580,19 @@
    "domain": "logic",
    "published": "2026-12-04",
    "summary": "",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8a8e1a227a013229ef99cae7fdfa42fa8e3c01fa",
+   "title": "亚马逊下一代AI芯片将采用三星与SK海力士HBM内存",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589386.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-05",
+   "summary": "三星自今年2月起已向客户出货HBM4内存，并于5月开始向客户提供速度更快、容量更高的HBM4E样品。如今，亚马逊半导体设计副总裁纳菲亚·布沙拉（Nafea Bshara）向《韩国经济日报》表示，公司正与三星和SK海力士洽谈，计划为其下一代AI芯片Trainium4搭载HBM4和HBM4E内存。 阅读全文",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
    "bt": 0,
