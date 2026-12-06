@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 16:25:15",
- "count": 2806,
+ "updated": "2026-12-06 16:36:02",
+ "count": 2808,
  "items": [
   {
    "id": "e615c2563a1b9a033e7798bc8df369b9dc260474",
@@ -403,6 +403,32 @@
    "source": "GoogleNews·财富号",
    "domain": "logic",
    "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d4234908d3b24eba83b52f7697332083b8a490fd",
+   "title": "索尔思2027年产3亿颗光通信芯片，正在大规模招人!",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11YVpITmxXUFNISlZwRV85am5LRmVkUl8zaHhYSUlQa0pWUkxYY21rV2xoRml4b2RJTjg4c0Z2aTZ5WUl3bmdpMkJ5a1dpY1NoTXJDZ2JnV2VtaEV6UXd2VUdmWkdacldPZExN?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "optical_comm",
+   "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f762bc76dba712beecc55c4e3541a4b663b1bd27",
+   "title": "AI推动存储芯片市场分化 中国企业加速抢占市场份额",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92NXVwTm1uU1o4b1c5dGZZTGV5NFdZcFh6VFJmWFNrVjNJSFoxUVY0WklJVTdyWGVXRXZqTjdXNE1BZmNSWXRaN0pfNHh2a29kUS10OXdzTE5rcEU?oc=5",
+   "source": "GoogleNews·亚洲日报",
+   "domain": "memory",
+   "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06",
@@ -2580,7 +2606,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "bt": 0,
    "co": []
   },
@@ -3621,7 +3647,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "bt": 0,
    "co": [
     "华为"
