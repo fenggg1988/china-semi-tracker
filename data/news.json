@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 16:36:02",
- "count": 2808,
+ "updated": "2026-12-06 16:48:51",
+ "count": 2811,
  "items": [
   {
    "id": "e615c2563a1b9a033e7798bc8df369b9dc260474",
@@ -434,6 +434,51 @@
    "last_seen": "2026-12-06",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "e88cfa3ba37b689cd31c7b444f2b9bacaf11b416",
+   "title": "美拟封堵中国光收发器，美科技巨头警告供应链调整需十年！",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1N3BycDlQMmJxQkZZWERvSnlnSUpMQkhuZ0h0cjYtZkNpWVA1UnVUU3pSTTdvRGNYLVZnZDZ6aTBkLWNaRlRoRTVEckFwRlp6TDlF?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "optical_comm",
+   "published": "2026-11-18",
+   "summary": "",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ec178bcdd52d81e32baedf2e397da13713c525cf",
+   "title": "光刻机概念股一览表：张江高科、茂莱光学、芯碁微装、富创精密、永新光学、晶瑞电材、南大光电、彤程新材、鼎龙股份、容大感光、雅克科技_财富号_东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zVTZmc2MycHBSVUh3T3pTSDBxVENmSm9lZ0tUN2h1QVljMV9lNzlISXVmNWtFZG5GXzFPLXZzU01pd29HdW1ZZl95ZzY1enFoTGhKanE2eUxNZnIyVTc3SUs1ZG9kQ1h6aXc?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "photoresist",
+   "published": "2026-12-06",
+   "summary": "",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "bt": 0,
+   "co": [
+    "晶瑞电材",
+    "雅克科技",
+    "南大光电"
+   ]
+  },
+  {
+   "id": "045bd0a9f283158946edf12ff74c113841fb3ba9",
+   "title": "中芯国际产能利用率持续走高，半导体设备订单预期强化",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16VXM3eVg0dWRWX3JaUTAxXzdJM0NWMHhCMUZkTTZjWFBCM19QZW5PVXhUTUd6TjR6aXQxX3J0MVYxSzd4Nl9zbHNwd2hOeHJwQW9BOUxB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "logic",
+   "published": "2026-11-17",
+   "summary": "",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
   },
   {
    "id": "d80933ecabd947c8bfca35f6082eb201111b762f",
