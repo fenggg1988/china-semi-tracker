@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 17:16:21",
- "count": 2880,
+ "updated": "2026-12-07 17:30:24",
+ "count": 2881,
  "items": [
   {
    "id": "36810a072a01789dfa2713b08dc438723439156c",
@@ -910,6 +910,21 @@
    "last_seen": "2026-12-07",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "e5ddaf5e3f4fe5509707dfd3ffee175518e75690",
+   "title": "直入存储芯片技术核心区！华为、长鑫将与韩国三星、SK海力士正面交锋",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tekhNZnZienQxdVAwQ3pBVVVIeFhlVXlfclctYzIycEVSNnZIRDZQdVRUTG9CcTRWa1NkempjQ3JHNVhrODVxZUlSMWFQd0JFTkxBeXdR?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "memory",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "8631793564a823202a2c72f05e8a237576fdd6ea",
