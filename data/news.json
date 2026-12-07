@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 17:13:56",
- "count": 2874,
+ "updated": "2026-12-07 17:16:21",
+ "count": 2880,
  "items": [
   {
    "id": "36810a072a01789dfa2713b08dc438723439156c",
@@ -139,6 +139,19 @@
    "co": [
     "新易盛"
    ]
+  },
+  {
+   "id": "0594bc392c414f63656fb463e4077c7b474e01df",
+   "title": "国产光刻机集中出货！7台成都造集中出货明年产预计能达300台？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GeWMtemZfNTk2QV93SXFSQnVsMzBjX1h1akprNWRrbEJKdk8xaXNQeDhFQnFIdkNsVDZXZFZBeGhWNEw4YjVWN0taZjFEQW9LTUZhR1p3?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-12-06",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "78ce22343f8d08d538a6f0deffe5e3d629f9eed5",
@@ -825,6 +838,73 @@
    "source": "GoogleNews·财富号",
    "domain": "memory",
    "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3c67bda82736a1fb7d002152aea2078c4e9869d9",
+   "title": "华西股份控股一村资本创投了熹联光芯片么？和纵慧芯光都是常州市的光芯片项目啊",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUDZvTEdsT3BzSFdqb2piYXBTaENkczVGNVFsZUtpMncwLVNycE9Vd1ZXTnl1OHAwSXhLZk5ZZm9oSWliZ1MtTFVnNkxkanFFTzVJV056QTVTNzI3Mkc2T0FXLWFYcXNXelJRdUdQY2k3QndjbTlRaFc5aVVya2JsZFctdzRTOEhFbGgtclVIWWxjNWg0ZURLX2h2S0dNdTlOQnJXdU5mbFdfVGRPSWQxaTVFYmpMRGhIMnVFQjBXUmFFdkFQMUFQSFp3a3pyS2NHU0t6RF9TaGIwWF9iYlZGX1hxVmNPRXRVaDFJSHJpaElOOVgyRmtpSnUtMnlSVU0?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "optical_comm",
+   "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9127298314c092038f51ef794ff4e55ceab86fdf",
+   "title": "三星小作文事件后，国产GPU被错杀了吗？",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oTHYyVF80bHJkMUNrQnlfeGE1MjBvLTFuRXNzb2pIa0tVTXplM1plVVY2R0pyWlQ1R2V3dDAzSF85N1I5UG1hRElGSDZ4SzJDbDdzU2w2ZmlHN1dNeUNNUkt2N0x6c0JKMVhJ?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "logic",
+   "published": "2026-11-20",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e7665fc62ebf2f4d565a96220ee791da0a859217",
+   "title": "北水动向|北水成交净买入52.96亿北水再度加仓晶圆代工双雄全天抢筹中芯国际(00981)超13亿港元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhcUthbGJ4UG43NXRqa2hZdWoxMlRPa01SVFR6SGQzT2NYOTJpeDcwRkxLd1ljWkhfdVpYbldIRWhpaXJEVHRsZVlNRGs?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "logic",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "f5e6f4fc0a50c7f304eb651d81d2796c23ebe953",
+   "title": "TrendForce预测：HBM4明年将涨价超100%，但NAND二季度起转跌",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JOGxNREozU2pNTXNhSG42eU8zNS0zeEtmRHZwdG5EcEJGcTY1V0M4U0RBR0MxWlVhSlFZcjc4Rm9mNEJzZVdHRUNLZUhDNWdQT3hV?oc=5",
+   "source": "GoogleNews·华尔街见闻",
+   "domain": "memory",
+   "published": "2026-11-18",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "62f5c3428a94a1f7fb20a99c783b1c96a9d6a49d",
+   "title": "12月1日收评：长鑫科技、东山精密、华瓷股份",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPN2FVQVhuYkI0dGtKbzFLdkE1R1ZnZGpwaHVFdmw3eGxjM1NIbzZ6WU9DVVBhV2tMX2RoSEdZMk5taVBDcXVVTklIVC1KTTJIZXVIX2RHNlJzX2VaRWx3QUUwWFpZTkxZSWREOUF2Uk5aM1VrZm9VYXRqZk1rTW5nUWVLRVVuMEtBZGFuZlVPSWNLUzRqdkpkM2NZc2N6aGJzbEV6RTBzZHdWRS1RUndDUnJUd1FnSG9rRERybWlNcVZCNEtpYlVCYnBDbWxMS05jOUI1SVJyT1RMNGtrMHFtTkhnQTdveTZUTzQza0tYa3UtWk5hc0F5N0JMckYzWDQ?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "memory",
+   "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
@@ -2998,7 +3078,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "bt": 2,
    "co": []
   },
@@ -4311,7 +4391,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "bt": 2,
    "co": []
   },
@@ -4497,7 +4577,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "bt": 0,
    "co": []
   },
@@ -5402,7 +5482,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "bt": 2,
    "co": []
   },
