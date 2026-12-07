@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 17:45:58",
- "count": 2881,
+ "updated": "2026-12-07 18:55:21",
+ "count": 2885,
  "items": [
   {
    "id": "36810a072a01789dfa2713b08dc438723439156c",
@@ -148,6 +148,19 @@
    "domain": "litho_machine",
    "published": "2026-12-06",
    "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "1f3505b44e813e5e5fbcc5ed68e50e39960dddbc",
+   "title": "imec 联合三星、ASML 用 High-NA EUV 单次曝光实现 18nm 间距钌布线",
+   "url": "https://www.ithome.com/1/038/214.htm",
+   "source": "IT之家",
+   "domain": "litho_machine",
+   "published": "2026-12-07",
+   "summary": "IT之家 12 月 7 日消息，据韩国《电子新闻》12 月 7 日报道，imec 与三星电子、ASML、泛林研究的研究人员将于 12 月 15 日在美国旧金山举行的 IEDM 上发表论文，公布 High-NA EUV 单次曝光下 18nm 间距钌布线的电学验证结果。报道称，论文主题为 High-NA 单次图形化下的 D",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
    "bt": 2,
@@ -924,6 +937,49 @@
    "bt": 0,
    "co": [
     "华为"
+   ]
+  },
+  {
+   "id": "c4475f954fc28b3fd505e807467071294ec5cbbf",
+   "title": "龙芯中科：目标龙芯 6600 系列 CPU 通过二进制翻译流畅运行 X86 / Windows 及其应用",
+   "url": "https://www.ithome.com/1/038/178.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-07",
+   "summary": "IT之家 12 月 7 日消息，龙芯中科今日在互动平台表示，公司持续优化二进制翻译效率，目前已实现 3A6000 运行 Windows 7 可用，运行 Windows 10 基本可用。公司持续关注 AI 大模型对二进制翻译效率的助力，我们的目标是龙芯 6600 系列 CPU 通过二进制翻译流畅运行 X86 / Wind",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": [
+    "龙芯中科"
+   ]
+  },
+  {
+   "id": "d3ef1007f30ea9e98102ee87f2f4d66950dca97f",
+   "title": "专访摩尔芯光｜以平台化硅光集成 助力1.6T/3.2T/NPO/CPO发展",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Wb1pxOG1Ma1dDZWlkcHVZZzh4bC1LdHN1azB4cTZ6ZTRFRFEtTzRRU0lEempaaWpnNHVkSjQ3NVRPdmNCclNsNW5RMjF6bl80OTFYbmxIMGNPNEh1dlJjUWs0dFFjTzZHZi0waVRWbnJJY0dUNGVnRg?oc=5",
+   "source": "GoogleNews·讯石光通讯网",
+   "domain": "optical_comm",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "593952e904ec5b1f2dde459a2137a3dbf41642a4",
+   "title": "拟议出口管制新政或带来限制：影响长江存储、三星和SK海力士交叉授权",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Qdkw3Ylk5Q0JZRnkyZjJGbGRoaDZyN3MtNEloa0lMMUFNNmM3RnM1dXpDaVJkSXhDNllmdVJPNXllVjN1NFJQZ1UwUm5WZw?oc=5",
+   "source": "GoogleNews·超能网",
+   "domain": "memory",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "bt": 0,
+   "co": [
+    "长江存储"
    ]
   },
   {
