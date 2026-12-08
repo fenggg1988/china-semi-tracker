@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 05:15:16",
- "count": 2909,
+ "updated": "2026-12-08 10:10:47",
+ "count": 2927,
  "items": [
   {
    "id": "c6ad2f6dc0cdbb9eccd629b23ab084b2fd39ba49",
@@ -28,6 +28,21 @@
    "bt": 4,
    "co": [
     "摩尔线程"
+   ]
+  },
+  {
+   "id": "1e8f5e6ef36c77e18366ab6bcacc5f4db0b6d76b",
+   "title": "大摩称长鑫存储已量产HBM3e内存 国产突破受关注",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EZ3BLajN4WU1mcS13VmRnbTd4QVZQbmhybk9yMGxLOUVHWjluY1h5dF9Qal9RSUVHY1RESUc5TFZLWS1fbFF4XzRBR3hTMHRzcDA0dE15bW5vb045WVE3SzV1MGRQZGhVeE9ZYWExVTE?oc=5",
+   "source": "GoogleNews·中华网",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 4,
+   "co": [
+    "长鑫存储"
    ]
   },
   {
@@ -76,6 +91,79 @@
    "title": "AI需求激增重塑存储产业链！三星、SK海力士再遇基板涨价长鑫存储HBM良率超预期加速追赶_滚动新闻_财经",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oN0s1OHZWb2I3Sk43T3BicTItc1NOYndNQmJHNlpqWFB2SWcyWHk1WGE4b04wVlFxTUphNGR2VnRxS0pVTjhKWHBZcjVndUI2YU1lR0swUUNDSVg0YVM1Tw?oc=5",
    "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "7176bfa6d6961cce90cb9e81b9d08bc2d5745fbc",
+   "title": "绕开EUV光刻机限制！长鑫存储4F2 DRAM架构突破：存储密度提高50%",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TSXNndGYyUEFna2s2YjFnc1JWNzY1cEZjQV9qS0FsLWREdkdJYjdtRFdJandhR3Axb29rVFFVOWFYMi12ampnLXJBaWQ5anF3al8xWU9TMlo?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "907395534621e65f412d59a01201971e25abe24d",
+   "title": "茂莱光学(688502.SH)：光刻光学器件产品尚处在持续验证爬坡阶段",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PbVVsbVJDUkZFOE1HWjkxb0ZxN2VId3NoU3pNVkFiMm1CWmp3TDF6QlR4NlZBMjdpeGVZWXFiQS1oNzg2VTJ1clR1Zm9lLU1NbWRON3hhbzZ3UGxkakc3UDBTN0xWZDFURHc?oc=5",
+   "source": "GoogleNews·TradingView",
+   "domain": "optics",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "4a414a26215e264202562be2c6b450474a3b8767",
+   "title": "中国存储芯片持续追赶！韩国警告：三星、SK海力士仅剩1至2年领先窗口- 产业链",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03V2FlZmVwSlhmMUl1WllfVTFzSE9MZl9YQUpHbVV3YlRleGtyczZ6QW5WTnRqV0VFSGp6elhKMENDTGtuVWYzRG9CNF9VQVRRcVFNS21wOA?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "memory",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "cc52f6745e440a5ef24c484348dc373025c53e4d",
+   "title": "长鑫存储已启动HBM3E量产：初期总良品率仅40%",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41c2twd2ttNGNXczVVdWh1bll1WFgtTENsTVRiSTBadHpWRDE5SHZrVlMxMl9zTkFpUFBGNTJ1NHIwLUdLbUtUR043VUxVUQ?oc=5",
+   "source": "GoogleNews·超能网",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "4ff02bea206f3429e18cc934ea000374a3260411",
+   "title": "长鑫存储启动HBM3E量产 国产AI芯片供应链引关注",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Zi1CRTlMaUdRSlU2V0hQSnBBekwweElYTW9DUHA5NTk0cU5Xd2hwZWQyYjFFU244Mmx0Q1ZIbWJUNkNTYUdDUDI1T0ZocjNGalZuQlc2Y3UxelBUMUExX1RpZ1pDMWRIc1JJMjNnRQ?oc=5",
+   "source": "GoogleNews·微博",
    "domain": "memory",
    "published": "2026-12-07",
    "summary": "",
@@ -320,6 +408,174 @@
    "source": "GoogleNews·TradingView",
    "domain": "memory",
    "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9b72007c038c826a2bd980ef241bdab43e1421e2",
+   "title": "OrangePi 海思 Hi3403 开发板 AIFLY 发布：面向 AI 视觉应用，提供 10.4TOPS 算力",
+   "url": "https://www.ithome.com/1/038/358.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-08",
+   "summary": "IT之家 12 月 8 日消息，香橙派近日推出了面向 AI 视觉应用的 OrangePi AIFLY 开发板。其基于海思 Hi3403 芯片，内置的双核异构 NPU 可提供 10.4TOPS INT8 算力。OrangePi AIFLY 长宽 89×56 (mm)，集成 4 核 Arm Cortex-A55 CPU，支",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "海思"
+   ]
+  },
+  {
+   "id": "b76a9cdce4c5af330c6ec23168d1c299aaa78f00",
+   "title": "CounterPoint 报告 2026Q3 全球手机芯片格局：联发科 28% 稳居第一，华为海思同比翻倍至 6%",
+   "url": "https://www.ithome.com/1/038/354.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-08",
+   "summary": "IT之家 12 月 8 日消息，市场调查机构 CounterPoint Research 昨日（12 月 7 日）更新季度追踪报告，称 2026 年第三季度全球智能手机 AP-SoC 芯片市场明显承压。报告指出由于存储芯片成本上升，以及手机厂商采取更谨慎的库存管理策略，导致该季度全球智能手机出货量同比下降 22%。受此",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "海思",
+    "华为"
+   ]
+  },
+  {
+   "id": "21a4f641bba875b8bda3800ce947444c6d5a9729",
+   "title": "曝 SK 海力士研究在 HBM 基底芯片中集成计算功能，分担 GPU 运算压力",
+   "url": "https://www.ithome.com/1/038/327.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "IT之家 12 月 8 日消息，韩媒 Chosun Biz 今天（8 日）早间披露，SK 海力士正考虑在下一代高带宽内存（HBM）的基底芯片中加入计算功能，以此调整新一代产品的设计方向。公司内部越来越多的声音认为，这种设计不仅能提升处理速度和能效，还有望缓解日益严峻的散热难题。据业内人士 8 日透露，SK 海力士正研究",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fdde4e0fc1998a609d4d057bb01e8f4e8dbafbf4",
+   "title": "Solidigm已取消其在纽约投资450亿美元的NAND工厂项目",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589800.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "美国存储芯片制造商Solidigm已放弃在纽约州北部建设450亿美元NAND闪存工厂的计划。该公司表示，美国出口许可迟迟未获批准，叠加NAND市场降温，使其难以推进这一大型投资项目。 阅读全文",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0315303d2d7a5b897c203f177a678e3004d669f9",
+   "title": "张江高科（光刻机+持股上海微电子+上海国资+重组）",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZEJzVDRvak11MGVod3pJcV9tY0hBbUgyRFc1bXFtS1d1TEk2NlhhdlFIWVBxVElLbi0xbllYTmpjOXh4UFdIWUpVSU9LbmFaYy1lbnM1TjBlYWpWS19fTF9kQi1vY0liRDV1VmJZQU1kUTFpSmVuU25CMGh2aXNxSnIzeGpGaTBMeFRpWW1Hb2xCSzBoTGZVTW95NTlQdXZCVk14ZF9rdy1kQ3hWZGFFZkRRcVdBZ25EZl9RSTNmNl9YeEFYVlM5X3psc1RxdnBzRkpESURMRmhncGpYcDVoVEJhcHpPWU9RR29raVJ3dldmblJpMTVGU3BSMTNqMmc?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "litho_machine",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "上海微电子"
+   ]
+  },
+  {
+   "id": "04c965cd2c0d187b5e2aef05383e5b5968d92ab2",
+   "title": "半导体 3000 亿对白酒600 亿，这局游戏的难度升级了|中芯国际|国家队|寒武纪|茅台|半导体|A 股|美股_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JM2pBM0lLc21pWFZlMVZ5RmRHTkwwMWJJQkU3eHBscGdPekdyUGpZLWYzZDloeExDLWYwWWZlckFacWlaTExidHZyNm5vN2t6Y3Zka1NFdGVwdGFyeV9tX2FCYw?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "logic",
+   "published": "2026-12-06",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "中芯国际",
+    "寒武纪"
+   ]
+  },
+  {
+   "id": "1c6209cc959c43c589c94732680b98e764662464",
+   "title": "电子特气 + 氟化工：最正宗的10家公司",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQczFKMGdPT0RyczllTUViQ2szTHBjQ25jZG1BdXBzM2tnZkdGZTZxQ3RZWDNyZVJveERHNDgxR3R1NDNDNFBGOVE4SEwyYTA4cXIteVZXR0lsbWhpMTB5Zk1jZTRCUXJHYjFjQkwyaWhzQzdhMlkxMDhrUGtjNmlzaEhLNkpFdXQ2ekx3bTI2Q2o3aEJjal9tMW9Ua2FUN2xzOHd3UzVUSXhqbENtMER6TGhJcHozX2cwQkVUeG1WUFJCd1hQM2UzQmtPcDNmRWZtdGVCLVhuOGFxWVJlWU1lZ2ViUjBqZ3VNbTJYaWtvRktiN2ZmY1RTaFpya0FjNWVhT1E?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "photoresist",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e647253e7d1224019f5150c15633d31b5192edbc",
+   "title": "【数读IPO】光模块概念股，今日上市",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zZjlxWU91WU1SclhkdXhOTlZnbTNWYWx0LTZic3d6OXN5NGZjOEZzcVdjLUQ1aW5WX01YNHJiQVpFUFEtVmpDSQ?oc=5",
+   "source": "GoogleNews·财联社",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "902488cf1ec6fe999484636d7031d6149642ee57",
+   "title": "豪威集团豪掷84.29亿元，布局光芯片",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pWUlpN1hKV25lb1ZhWXhpdTQ5OGVwUDFMY2pjbFBWSFdZUGsxbkpUQXdkU1hMcDB2dzZrN08wSjdPczkyQjQyNzFXbC02TmowRWZiMm9R?oc=5",
+   "source": "GoogleNews·news.qq.com",
+   "domain": "optical_comm",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "daf4944c50a90c4f7ba34e4cbe2d9ad0de5eb333",
+   "title": "长江存储份额第三，明年产能翻倍，这场内存降价潮要来了|SK 海力士|长江存储|三星|NAND 闪存_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRTXctMThSLWZFeXRtX01QaWRTakRVV3JNM3FpZ1JqQ1RjS2VlUlFQRERIZFN6TktYS3ZoaEoxS0V5eWd5NW1IVlBDT1ZUWk5zN2NVQmVHMjNOM05NYXdRTXduNA?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-06",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "7ca3e9b656a9b809e27ca6dfa61496596a8fe146",
+   "title": "12月3日盘后分析：华胜天成、长鑫科技、九阳股份",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZkJJaktKdTJxODRwbTdIaHdTaUdSYTE4ZFhIQVRZa0liaFkxWTRfNWtLdjRxOWV0M1dJZzhJTndSUjlSVF94VEk0OVVIeFFvNzBFbWFhMTRaYklPdUI5Z2xhMi1rZ2dJZ2dDR3RKcjd2WmdkYTBWWDU1TllKSXJGY1VxNDcwVWhOLTZvb28xUzFZX0tySVFHQk9FQmZONUpCZFA4cnZwSm1Sc1lNRXVONmFMMVg1amhNUlNxanhjTF95XzQ1XzJlOVFWTUwzeEExWlhQaGJEVHk0eE80ZGhKeDVXUk9pUlhNaXV4UFIwdDFQa3RZYkZMZ2M1YmhUYVlBaEE?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "590d7ccb50657badc707fd6fb810cda829e4f220",
+   "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PcEZ0VC11YWx4dlVVdjlhMjhLbGpHVDYxSmxETWNWMnpDTDl5UXVOMFB5dUtHamxidy1oN0dKaTF1Rm9mb2c?oc=5",
+   "source": "GoogleNews·智东西",
+   "domain": "memory",
+   "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
@@ -807,7 +1063,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -848,7 +1104,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
@@ -2172,7 +2428,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 2,
    "co": []
   },
@@ -3929,7 +4185,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
@@ -3996,7 +4252,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
@@ -4009,7 +4265,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
@@ -4102,7 +4358,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
@@ -7323,7 +7579,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
