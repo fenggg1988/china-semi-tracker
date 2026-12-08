@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 19:31:38",
- "count": 2961,
+ "updated": "2026-12-08 19:41:16",
+ "count": 2962,
  "items": [
   {
    "id": "36a95f0ae7e94c7be1b4861d1ed622e48ce15223",
@@ -1036,6 +1036,19 @@
    "source": "GoogleNews·36Kr",
    "domain": "optical_comm",
    "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "70588702e2ef5fdcd2200d21832b0dadb6a7d5a4",
+   "title": "台积电暂停中国客户16纳米及以下芯片订单，美国BIS新规切断先进制程“自证通道”",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CRmlUc2R2WTY1Y0stSXFaZXRSeTRNZXNTWEdXWXZJX29XVGFsS2p3UmxjTkt1S1UtV0xXME1RZkxTa3IwSTAtQ2dGTndhekkzVnlKRTk4a2x6b3pP?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "logic",
+   "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
@@ -7230,7 +7243,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
