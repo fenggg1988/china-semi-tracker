@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08 10:10:47",
- "count": 2927,
+ "updated": "2026-12-08 19:29:35",
+ "count": 2960,
  "items": [
+  {
+   "id": "36a95f0ae7e94c7be1b4861d1ed622e48ce15223",
+   "title": "鹏鼎控股：SLP产品已切入800G/1.6T高端市场并实现量产出货，3.2T产品进入研发推进阶段",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SZ284cndWTEp0Ql8ybjV0aDhyUzY5eUhpTEVtNlpaY2NnbTRyVHlKS0tuYlRzeURvX2dsaWR0SHVXT0VFTFlEWFhyZU54ZjliRnhFbkluOA?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "optical_comm",
+   "published": "2026-11-19",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 6,
+   "co": []
+  },
   {
    "id": "c6ad2f6dc0cdbb9eccd629b23ab084b2fd39ba49",
    "title": "长鑫HBM3E内存据称已于11月进入量产 但当前良率仅为40%",
@@ -44,6 +57,32 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "d4fb96274d1971fbde89dad67c1a0ab9437f3f76",
+   "title": "SD Optics交付首台EUV薄膜检测设备",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXX2Q4N2lFZnhSNk83ZEpSN3dpQ2tkNmNjdmpJUHktTGQ3dmt5TXk3RVFWNmFfM2UwRm1FQklobFlSbmNBU3J1UWYzSVQ?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-11-23",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 4,
+   "co": []
+  },
+  {
+   "id": "178c4f69deb7db80234731ca0358264ebc41be23",
+   "title": "胜科纳米：为国产GPU和HBM高带宽内存从流片到量产爬坡提供检测服务",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iMFJjQnRwOFcyOW9ELTBZT29vdnpwY045a2pOSWRIYzhKRE91YUtKMXk2eTQ1OGdfMU1OZV93NW0wd1VLcFpQRTBxcHNRcnA3aFpoaG1LLXhFNW5VS2d5WA?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "logic",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 4,
+   "co": []
   },
   {
    "id": "87c396ee6c1acd35b9fbfcbf0e98b2ff8f236773",
@@ -164,6 +203,118 @@
    "title": "长鑫存储启动HBM3E量产 国产AI芯片供应链引关注",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Zi1CRTlMaUdRSlU2V0hQSnBBekwweElYTW9DUHA5NTk0cU5Xd2hwZWQyYjFFU244Mmx0Q1ZIbWJUNkNTYUdDUDI1T0ZocjNGalZuQlc2Y3UxelBUMUExX1RpZ1pDMWRIc1JJMjNnRQ?oc=5",
    "source": "GoogleNews·微博",
+   "domain": "memory",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "9c1e2585a27994a563655ef1e99373c9d4a14f96",
+   "title": "光刻胶交期拉长、价格上调：全球供需趋紧与国产替代窗口开启",
+   "url": "https://www.laoyaoba.com/n/1153039",
+   "source": "集微网",
+   "domain": "photoresist",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "103cd3802abfeabd46fcd5e5bf87e46559d3526e",
+   "title": "绕开EUV光刻机限制！长鑫存储4F² DRAM架构取得突破，年底推DDR5服务器内存",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Sb080QWV1NjV4NEpucFZiT0xFeGxQeW40WE15eFR3OTVwb1N1djlHMlFuM2M4M0lmLUNyMDdjN2Z4ck1IU051cEFHREhZSWxRaWc?oc=5",
+   "source": "GoogleNews·驱动中国",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "9a26c90b3a6123bf649334b0537dc2d7ea64ccab",
+   "title": "安孚科技12月7日回应半导体自主可控话题：华昇迈光刻光源业务配合自主可控生态建设_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KcVlwZ2tkWk96enpnbFFidGU3bTZqTk9FRFFWdFFZdVFWem4xeEF1NWtxR3J5WmxRSEo0T2EtNHFaLVd5dVlVVTd6N01fTkQzV3paTlFFMkFGQWlTMjlLVQ?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "litho_power",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "45af362b35ff07e68d34b16dbcf789cf0311469e",
+   "title": "12.83亿投向光芯片 铭普光磁的扩产账本撞上硅光替代",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13Z3hZSWNwMUFkaDhReVdyYmpnakxMZGRIS0pOMnpaUVZNVHJ1cUo3YVhmRXl0ZzJZUzZ1V3VIekZpTmFJcXFHZlMzaS0taF83OFQwb3lIUlA1ekc3RWc4Mw?oc=5",
+   "source": "GoogleNews·同花顺",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "铭普光磁"
+   ]
+  },
+  {
+   "id": "4f259122e39741ae3c7ea26a7c202bee7bda52c0",
+   "title": "专注于硅光集成技术的研发及商业化 羲禾科技(688815.SH)拟首次公开发行3254.7420万股",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcG5qTkFRUWJ4ald6QmdJOWtyYXM5TlFvRFhtQ25wR0RZMWxHS3ZhdWtiQTBsZUNaS0prSU10RUY0UDFESFRrMlVIY2NKbnBZX3FHYzZ5aW1aeFFrTG1hdw?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "1e345ac55cdcc20ca3493915c87fe4fc7ba11cb4",
+   "title": "芯片管制收紧！台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目… 国产替代！ ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zWHdhdmhJakVJM1A5SUwzYnAzenoydkZ3TU1IcWRGWnV1QTdLNmc2VjgtQjZ2ODNsLU9OSWJkOWdjVHFLazFhdmIzc3I5QktPY2pkd0ZoZGhydzcwWTBKODlrNA?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "logic",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "58d8351ce8b07ca27530165c9a7836f62aeac377",
+   "title": "长江存储加快扩产 NAND晶圆投片量有望超过SK海力士",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3NFBwMWRzQWc0b2RPUVBpZUpkM0V6aTJZb0pPZlZTNGZNR1VWd2NMc3RNcWstQVYtLUMwZXlmRUFrTkRpOXU5NDc3WjZpR1pqRFh5T3EtVWZEYzQ?oc=5",
+   "source": "GoogleNews·亚洲日报",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "48a34ff842a531fc34ff6583a12d22d41443ea50",
+   "title": "AI需求激增重塑存储产业链！三星、SK海力士再遇基板涨价长鑫存储HBM良率超预期加速追赶_滚动新闻",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GckFGeUJDbm1aOGZEYUZzVm84QUN2U0JWWHFGNXNBU0JRWXVuamVodUxpSk5STlkySWY0bmtSRUdOeHlGSDhwMXJfOThVR0pyclJQVkNfanJqUmNwRzNoU1VUaXo?oc=5",
+   "source": "GoogleNews·证券之星",
    "domain": "memory",
    "published": "2026-12-07",
    "summary": "",
@@ -576,6 +727,302 @@
    "source": "GoogleNews·智东西",
    "domain": "memory",
    "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1b8b892d244616f58c114e1ec885c9f6da2d0d61",
+   "title": "MiniMax开源 MFlashKV：SSD方案 KV Cache介质单价较HBM降约99.4%",
+   "url": "https://www.chinaflashmarket.com/a/184487",
+   "source": "闪存市场",
+   "domain": "memory",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "88e84cd0c1ff2cb320254898ee1ffc22fe200a1b",
+   "title": "中芯国际联合创始人谢志峰：2032年中国半导体有望与美国并驾齐驱",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589878.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-08",
+   "summary": "12月8日，据中国基金报12月6日报道，中芯国际联合创始人、副总裁，在半导体行业从业40年的上海安纳芯集成电路有限公司创始人兼董事长谢志峰近日接受专访。 阅读全文",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "806026a6eeed32e4ede71d155d365b01e618d753",
+   "title": "美国加强打击令中国科技业加速补足算力 走私者转向欧洲中转AI芯片",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589846.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-08",
+   "summary": "据多名知情人士透露，随着华盛顿加大对经东南亚非法输华芯片的打击力度，中国走私者正将先进芯片的采购与转运路线转向欧洲。英国、法国、德国和丹麦近来成为购买英伟达AI芯片的新中转枢纽。 阅读全文",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3ccca1e299e2ccc8df0183df3b6ed98192e4263b",
+   "title": "马斯克买100台EUV？光刻机巨头存疑",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyYkRyaWFwbzlEQlVnNjlYaHozSW80RlUyQWtVaUd2UVBUQWlXMVVZWUE2dFBlOXdFYkNjbWx6bS1xOVpvY2FXRU41SVVBMmNadVR1eW02U2Q4VElNTEhtMl9sSUM?oc=5",
+   "source": "GoogleNews·观察者网",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8bd8ad6579a817a553d9d226ac6b1afe86eb6404",
+   "title": "马斯克拟400亿美元采购光刻机，Terafab预计2030年需100台EUV",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00S29xcWMxT0J4a0pOX1JrNy1zRUVaSmQ2WUthQVF5enBVUjNOYThwVkFGQmRNcTlGSlFLY05nMDJ3bjJGaFg5aFZWNUdoQ2E3QWhVSUlwMnU3dmFrOTd3cm5GVWh4R0RVT25PVHhR?oc=5",
+   "source": "GoogleNews·新浪财经_金融信息服务商",
+   "domain": "litho_machine",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "6f4d1e8176875c33a6377221bf0b0e8536bc55e1",
+   "title": "DUV光刻机也要对华封锁！荷兰贸易部长紧急赴美：阻止MATCH法案",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2bHFlUU1pd2dHNkJmcXRMaDdXa0R1TmdWSXpWTTJ2a2RtaWlyWmRnQWN5YnhPVkh5a2I4QzFiekhkcW1wZTJwNlNjZGk0TXE1bndLcXpQdko?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c7575f1271b6930df0bfa576fbf0782360407569",
+   "title": "光刻机-研发团队实力一览：通富微电、福晶科技、永新光学、茂莱光学",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZDBoX01MNlRkeXRVd2hUeWs2Yk85QndvQ1dTMDZwWU1tV0ZoYzkyUm91YXB1eTZzTFlwNkJPV19KaUFfUm9Zc3MzTGY4QWxnOGMyNXR4bzdHWTIxNkN6cy1fS2tjd2x3X2V1REFoblFqWXYzT1JKd0RRM2ZTeVMtZHNNOXR2dkhjUUlhaDk1engyeEtnR0l0TDl0Nm56ckFqWHBYM2ZOeUFGUFNMbE5pUVdSbEQ5ZDZUTHBJSzViaWh3ZDFjQXBxVDBuZUtCN2dybS00V1F6TnZVY1Bfa0t0S0NhQVZBZFd4cjJCdk1DNXlfQ1hLMTZja1A5V05YTkU?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "optics",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "福晶科技",
+    "永新光学",
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "777f5388ac6b5a98db55ccf3552a632ba3a6fe73",
+   "title": "光模块七成来自中国，连美国新泽西都复制了这套模式|光模块|光电芯片|AI 算力_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LTWNJVDNRdFdiUHVaOUdFb18xalVJYkViUWF5SFZtajZ3b011VTktV2VIWXhMMEJJV3l1Ri1ubDhKSWdsYVlpNWRQSzN4Nms3V0JRZHF1WFdTVm9vMU51VFB6TQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "acd4bf440f724fd9fa0b4ac7a6e70b1e0026e022",
+   "title": "光模块2026年盘点：行业在狂飙与退潮中重新学会定价_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JVG9DbGFKQl9MT19vOXpYMm1CemVyM2pFak5zczhvbHVkRnZtRGlwMmIxNjNJRkxLVkFqV1JUSFNjWGNTZklYWVY0cjdzdW9aazliNXF1YVpab1dLTkViUw?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1fc052836877153e8d0f64a550753887f33c7d56",
+   "title": "苏州光模块设备龙头猎奇智能上市 中一签最高赚20万元",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wdkNTdld0WWlNZUxDeHZPYmYwc3hhYW9sVENCb1IxU2F3bW9PZFlyT0w5dFc2dmlKanVoMVM0TFc0RzJJd3Y0SGhfem1UQk1KaGk5YzBIS1doVHhPY0lWdg?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "08d7aa0d146ad9cfeb5ecc28ea11843151562c4c",
+   "title": "全球第一！80后造出光模块设备龙头并冲刺IPO",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91bGxVdmxXZkxGem9pNnNWa1VibTRQWTBIOWVieDRHYld5MEFMbHlkRld1ZElGSHhucklPaHdtZThUTU5uZFNXMTlwRXJqNHVHTmVRZWY5dUI?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "optical_comm",
+   "published": "2026-11-23",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fc6d17174c0086dfaf59ca42fd0a08552d54cc55",
+   "title": "从800G走向1.6T，仕佳光子正在争夺高速光通信下一轮增量-yeeyi",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ddmc2NWxremVlblhCUlZ0QzhvQ2ZHTTB0RDVFeEdWSWRLajNrLXNNXzdZeVNMV0xCQzdodk5mWWhGRTFmbmxGNHFnYUtzUHEyRDZUS3Nn?oc=5",
+   "source": "GoogleNews·yeeyi",
+   "domain": "optical_comm",
+   "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "仕佳光子"
+   ]
+  },
+  {
+   "id": "86e933df87b20bc5feea21de848feae7f7c63e3f",
+   "title": "光芯片占高端模块BOM五成 模块厂12.8亿定增为何同时买下三层产线",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vODMydnF1Yy1sTDhWVjNYRVIzekcxWHQ3SE5ZdFptSWI0UDNjNEFHSS0zQnNoVE1oSGpIY3p6ZE5hSXlJS1NQcWo3alRVQmpSYXZ3Z00zQXdVYjZ3OE1sSg?oc=5",
+   "source": "GoogleNews·同花顺",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7575125fe0624318cfa478d626298808bbf4ad54",
+   "title": "千亿半导体龙头，超84亿买下一家光芯片企业",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGc5X2tZVnluUXhHS04zME44cHVRZlRXYTZPTmYtamo0cTJ0ZHBNTlNINk1LMTBrWlhhSTRWeEVaSmdyVUdYOUxSdzUxOGNwWl9zdi0yT3hramFnS2Y4c3ZnMkRjcnFBaWRldHpqbnE2eVRZNU1sRDVBMnlxTlRFRWU2bks3RDN0?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b6587dd650977acaa679864943ab50776856b6a6",
+   "title": "【券商聚焦】国海证券：AI光互联带动光芯片后道设备需求扩张_滚动新闻",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHWjZOYlY4dGY1eUltRHJ5dEFQU3JVdDduSlVUeXBnSGNXTHJ0dVRGYnhMZW02REl4aEZuV192bXJwQlZvNjlEX3FTT3RIeTRjRF9JVFBXYjBkZjJnZDZHZ2dLNHY?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4c8e816006f75a9f0861e7c2bbbc8fe8dc57fd46",
+   "title": "芯片订单暂停反而刺激国产？午盘这波尾盘拉升得小心|中芯国际|台积电|三星|车规芯片_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XOGFMYU9RU1B1RG1kaUphdWhqNUI4YVI3eXhQRzN6NDlRU2tPNzhzVzh1Qmh6WmVQUkYtd2ZrQTVEYTJ4cGIzUElGNjJia2xqSkd0RjN4MkVNRDY3ZW5kN0habw?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "logic",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "4e73ad617bbd8868708f2da52ebc1d08e1aeb4ae",
+   "title": "中国拟限制NAND技术出口 冲击三星、SK海力士与长存专利合作",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV2lNcl9lMnpjZUNZVnhjcHRwNXRWYTVkMHZNNjVhYnZjcW5SVWM2ZXF4c0F5akVFczFlT1NvZDQ0NjJRR2Z6NHBMbjZNMWZvUWdOajdFcFlqeVVpU1h1VTFJNFF4TkdGS1lBVF9hZC1TcENYT2w5bEJKVlYzMzNvRlpNMTlmZFVndkE0RVdrY0VBZUdaR1lTcmk4bVhlQVdlQWlBb0dFTQ?oc=5",
+   "source": "GoogleNews·DIGITIMES",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5a076990a859b9f5eeca57c986ee547f401bd5b0",
+   "title": "长鑫科技出手，加码芯片定制！翱捷科技最新公告",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91aXNwYkw4M19rSUZyTUo0eE5Benk4M3Bpd09LRWVlRGNlQlRsSXJ1VDFvbDFVRzNXaXQ4aThXbGxjTnVnaEYtV0R4czN0SGNzelBWS0QyQmdEZ25LY0NHOQ?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f518bba53ee655330474ec1bc8e438cbe3e0c042",
+   "title": "长鑫科技9亿元入股翱捷科技子公司，布局ASIC芯片",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5VVFRsQlFkWVZCTnNKclYybkdXMHQ2dkZJbE42ZF9GZ252YVdBbUhraTA0NDAwRDBtcnNRNGxOelNsVE1u?oc=5",
+   "source": "GoogleNews·芯智讯",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1b9b7514a740d459e910d229bc434145e4a5db9a",
+   "title": "A股异动丨存储芯片股集体上涨，长鑫科技涨超3%",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55UlZNLU1XNi1hSEZFdEd0b242WWREWnFqeTAteDExVmVwbnNYYVlESUdDdlROMEtaT2h1TVdTQXVPRENlQkcxaEYxV2Q0aTNpd3RyYmZrUTFYbDZtUFF0MUY2bDRQRFJZRVE?oc=5",
+   "source": "GoogleNews·TradingView",
+   "domain": "memory",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2d21b8554be2a08973b5c02b9f85c986ff68ca0e",
+   "title": "告别HBM焦虑！国产AI芯片用SSD直连显存把推理提速21倍",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vaWx3cFdSUWIzQUxSZ3pjYWpwZmNJVGJ0Sno0MUtzRHRTdjFnUWg2U1BHZTBkRTZhazg2anR1cVA4SjFnQ3cybG1OVm5KVEUzdkwtNllzYzllcHox?oc=5",
+   "source": "GoogleNews·BT财经",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1e4fb1a629ab42ee40eb7eabab5b982ea45a918d",
+   "title": "毛利率反超英伟达，一文讲透 GPU 旁边的 HBM 内存为什么成了 AI 新瓶颈",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04MEg2dGxkSHJMSVlERWFIaTJrUndlTlkwVjlBbjZQRDVTNmhaX0s5dHdzbzd5bEl4SGpPVDFhXzhiaFNOTmhIRUYyNENvQnRFTHZ1WGZkUnFRU015SEZXLWRjQWt1NTFJNkNtNXE5WUxlWFk?oc=5",
+   "source": "GoogleNews·腾讯云",
+   "domain": "memory",
+   "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
@@ -3388,7 +3835,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
@@ -5027,7 +5474,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 2,
    "co": [
     "长鑫存储"
@@ -5280,7 +5727,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": [
     "华为"
@@ -7045,7 +7492,7 @@
    "published": "2026-11-28",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
