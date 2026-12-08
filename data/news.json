@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 19:29:35",
- "count": 2960,
+ "updated": "2026-12-08 19:31:38",
+ "count": 2961,
  "items": [
   {
    "id": "36a95f0ae7e94c7be1b4861d1ed622e48ce15223",
@@ -1023,6 +1023,19 @@
    "source": "GoogleNews·腾讯云",
    "domain": "memory",
    "published": "2026-12-06",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9d86c4764dccc76e610413a97cf9880966619356",
+   "title": "2025 VCSEL强势回归：技术革新引领消费电子与光通信产业新爆发",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GdUNQc2p6enJNOVdaNnlLUXBZQUhMZGtKemd6NXRMRk5oOExNUUJRZFBhWUtsMEhKLW1CWUlrblpyMDNBTkFJcUtWX0toOHdTQmxJ?oc=5",
+   "source": "GoogleNews·36Kr",
+   "domain": "optical_comm",
+   "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
@@ -4054,7 +4067,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
@@ -10939,7 +10952,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
@@ -11733,7 +11746,7 @@
    "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": [
     "佰维存储"
@@ -12435,7 +12448,7 @@
    "published": "2026-11-21",
    "summary": "",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-08",
    "bt": 0,
    "co": []
   },
