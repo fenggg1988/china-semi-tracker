@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 19:50:11",
- "count": 2964,
+ "updated": "2026-12-08 20:46:50",
+ "count": 2966,
  "items": [
   {
    "id": "36a95f0ae7e94c7be1b4861d1ed622e48ce15223",
@@ -323,6 +323,21 @@
    "bt": 2,
    "co": [
     "长鑫存储"
+   ]
+  },
+  {
+   "id": "750001323fe441e71967f6a7eecf877624404645",
+   "title": "Q3，长江存储NAND闪存出货量排名第三",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01NnBxSTE4UGRvN2U1U2JGLUpCVkFpOGFrY2s1X1ZndjB5eGhjRUpVTlhpVE9DajViQlFsbk5CNWJ0U0RYTExvSHBGb2ZCS2duWmY3Ri1R?oc=5",
+   "source": "GoogleNews·news.qq.com",
+   "domain": "memory",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 2,
+   "co": [
+    "长江存储"
    ]
   },
   {
@@ -1074,6 +1089,19 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xdUJ6VEtwUm43WldGVmVZZjZFRjMyeFp2XzUyNnRJTE95dGdpT1RlQlhjZXM3eEVzRlVDUnlpbFZDSHhOMWlCQQ?oc=5",
    "source": "GoogleNews·财联社",
    "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4f94628aa1b6cf6c5dd3c9f36f7b41c1201ede65",
+   "title": "硅光、铌酸锂争风口，谁才是光芯片的“硬通货”？",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LZlNnX3dsblVySjBqLWFuUG9HZTdIWnh0VTh4Ykd1Sld2dTJuZTk2S0tKUjczZ0VRd0ZOS3o5THBGRkpGZVdEenliYWlpZw?oc=5",
+   "source": "GoogleNews·36氪",
+   "domain": "optical_comm",
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
