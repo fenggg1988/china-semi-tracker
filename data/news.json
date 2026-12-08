@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 19:42:27",
- "count": 2962,
+ "updated": "2026-12-08 19:50:11",
+ "count": 2964,
  "items": [
   {
    "id": "36a95f0ae7e94c7be1b4861d1ed622e48ce15223",
@@ -1049,6 +1049,32 @@
    "source": "GoogleNews·电子工程专辑EE Times China",
    "domain": "logic",
    "published": "2026-11-24",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f9b2c850aa997d8080001ab7ae85b90c1fa980fa",
+   "title": "84.29亿，虞仁荣要买一家光芯片公司",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFR2ZBMUFiZVJReWg5VHRNWWNmZmJFMnBmV1VaNnB6Q05yUWNPYVdSaDZXMmwwQW5KRDBsS0xaRnBYd1F6SXowUTFmYnBBQQ?oc=5",
+   "source": "GoogleNews·36Kr",
+   "domain": "optical_comm",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7544328f9083374d74529670d73b0ade9ea54c06",
+   "title": "海外研选 | 存储芯片行业拐点渐近，伯恩斯坦下调美光目标价逾四成",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xdUJ6VEtwUm43WldGVmVZZjZFRjMyeFp2XzUyNnRJTE95dGdpT1RlQlhjZXM3eEVzRlVDUnlpbFZDSHhOMWlCQQ?oc=5",
+   "source": "GoogleNews·财联社",
+   "domain": "memory",
+   "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
