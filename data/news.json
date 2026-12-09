@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 20:12:15",
- "count": 3027,
+ "updated": "2026-12-09 20:24:28",
+ "count": 3030,
  "items": [
   {
    "id": "8576b6010e5eeee57cb3aafa03ef2d6aa451fd7c",
@@ -786,6 +786,45 @@
    "source": "GoogleNews·新浪网",
    "domain": "litho_machine",
    "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "74252c3ff18b6bed97852804b36747f9a15dc910",
+   "title": "天准科技：公司光通信量检测装备覆盖可插拔光模块与CPO等不同封装形态",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pTnp2ZURVUXYtYUdDM25paWZlZXExbGJmRm5Dd3lqWVhlVjZRSW1tak41QzZ6VEE3bXY2SDJHLVQ0eFR3ajhBT09TN0dXZ01UYUZnR3JNMTJCTFl4UHVmdQ?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fef71995cb474fe317ba094e816312eb052c10ee",
+   "title": "【券商聚焦】国金证券：AI投资需综合考量 优选PCB及光互联-证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVllSOXdiSFpkazVMVHduemdYQ241a21qM0g2VExTb3k2ZlU0ZFVyTG1NcWxQT0dldWR3YzhkcGExc0NzSEp0cE9EV096SUZtal95V2Z5MjJteTc1b0E?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "efe27cc1905afb98f67cafe0be8debc6316018ff",
+   "title": "长鑫科技、东莞信托等新设创投基金",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BY0p6VlBlWWJ5MmlHS1ZEUWlrZ00zODRDMTcyakpld1ZPaUhTZ2hNWDRwRmNyT19YcFNtN1l3ZmtDRk5kRk5vdUV4azU?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
@@ -8113,7 +8152,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
