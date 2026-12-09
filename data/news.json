@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 20:10:57",
- "count": 3026,
+ "updated": "2026-12-09 20:12:15",
+ "count": 3027,
  "items": [
   {
    "id": "8576b6010e5eeee57cb3aafa03ef2d6aa451fd7c",
@@ -772,6 +772,19 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwUHE2VGRqZ3hLRUsyMWM5emVQcVNPZ0ZRQklfSG8xOFpPYzRaSlNndVJrV3cwMXZYV3duWDlnTWprV2hoWjBCNjJROWZkQVJ6OFZSaFpNVmlpTDhT?oc=5",
    "source": "GoogleNews·www.caiwennews.com",
    "domain": "logic",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d1cf26f696b85abf0623107ae8edf9e9d9c422c7",
+   "title": "光刻机概念表现活跃 奥普光电2连板",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xek9PdFhZOWhod3o1Z0w4Z0tyZldnVjlUVHJaWDNDMmlJZC1aY2lMTlRjTHdld2tNSjg5T3NPMHczdWNIQ3R0Z1g4WQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "litho_machine",
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
