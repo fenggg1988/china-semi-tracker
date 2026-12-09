@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 20:42:25",
- "count": 3030,
+ "updated": "2026-12-09 22:08:24",
+ "count": 3032,
  "items": [
   {
    "id": "8576b6010e5eeee57cb3aafa03ef2d6aa451fd7c",
@@ -111,6 +111,22 @@
    "title": "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围 - https://www.caiwennews.com/",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pME5raWhKVFoteWFKbmVyNTNaUmJNX1NPZnB5QlNINlNtb1BLSFRIVHNFM250UUVuaU1zaTVyRjFkNkxfOHFrNHRqdFJQZnVpQ1lvamZUUDhkTzBL?oc=5",
    "source": "GoogleNews·https://www.caiwennews.com/",
+   "domain": "optical_comm",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 2,
+   "co": [
+    "中际旭创",
+    "新易盛"
+   ]
+  },
+  {
+   "id": "5face1f2d62fd5cc614cf04e20124d05804b16fa",
+   "title": "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUT3c2dFk0V3hUMU10cmsyeU1lSXRtSUVvOC1vamp2RFBBeXdWWTNvRnAyb3pQZmFKeWR2QnJObXdsd1hZUDVLRXY0Wm1GNXhf?oc=5",
+   "source": "GoogleNews·凤凰网",
    "domain": "optical_comm",
    "published": "2026-12-09",
    "summary": "",
@@ -832,6 +848,21 @@
    "co": []
   },
   {
+   "id": "1f868fbf530e50685af7f493fb121190cee240c2",
+   "title": "不只是光刻机！中芯国际联合创始人：中国芯片关键技术有望在2030年前",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfUlUxZmJrWEVuMVdnenA4RnhxSW1Kb0s2Nkc0Y2V0NVJDb3VNelFkV1lsczFPRkRTeV81T0o3aURrZjNaRk1EZFp5ZEI3ZjlINkstNmhFLVJvVDZJd1hvQ1Q0LWNqTnJPaGp0eW01THI?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
    "id": "25164c31f511680a772e9c233fbe1c82e6cfc6e3",
    "title": "高信资本曹斌回应“长鑫科技市值10万亿”：长期看好，短期或大幅回调",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaN1R3c3Rra1pweE1VZXFNci0yQXZBSHl1bHl0QXdMWkVMVlhac2NRdGNINGpVOGlHcUtlOTJ6MHNoNFZjTGZtdHdtU0JsVzlqWkE?oc=5",
@@ -1204,7 +1235,7 @@
    "published": "2026-12-08",
    "summary": "IT之家 12 月 8 日消息，MiniMax 正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": [
     "华为"
