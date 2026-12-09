@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 03:57:49",
- "count": 2981,
+ "updated": "2026-12-09 09:09:37",
+ "count": 2991,
  "items": [
   {
    "id": "8576b6010e5eeee57cb3aafa03ef2d6aa451fd7c",
@@ -47,6 +47,32 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaUh5X2NBdGdfTWdIYk5WYlVIdWlsQTB4cDkzR2RGRk5MWWNXQkFoMWdRQkF4Yy0tcjNzam1Za0doWkRyTXVCUzBFNHVSMl9ac21sYnpySzluczBCS3BGWXg0MFdOUEUza01JQ2lVS0hoaU1xOXFzX3Q2eHNUM0hxakUzQU5ZRTlsTFc2NQ?oc=5",
    "source": "GoogleNews·Sohu",
    "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "64bbb86efa1113b80cfb76aec6ad9de5a4b48e58",
+   "title": "台积电CEO魏哲家：无富余晶圆可分配，设备商交付滞后制约AI芯片供给",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLaGRPVVBNTEZLdTNzU0FoNmgyQUdRMFIyVFBwT2RwUmc0a3p6REdVTVZfcDBpTGs0aW4wMy1IcHdvU0NGSE1lRk1aUmU?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "logic",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "88120516f0c0995c010df4376147184c90436d0f",
+   "title": "硅光芯片厂商羲禾科技启动科创板招股 累计出货超1200万颗",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aZU1iM1Qzc1c3NVg1VW14R1ZjenV3dnIyUWtKbzNEbkEtMk9sM3Fmb0tfXzNWTlhBaTFsZkNxVmRJVkFSTkNRT25LZXU?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "optical_comm",
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-09",
@@ -197,6 +223,110 @@
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
    "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f1431fc68af6817bf302ca7c8c0af30eb2b6de93",
+   "title": "走进这台4 亿美元的光刻机，看看芯片是如何被制造出来的|阿斯麦|光刻机|芯片_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9veXo4WDhuYlkwWld6c0lnTVZHN1V6YkxqZG1lVkpFX2p6Y05VLUZXWDB4WndEenRqTXRfNUY5NkNLOUxmSW9QUEM3NWNDU3ZMazRaN1B3YVh0UlhtS0RzcnBoNA?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-06",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7a2c38b70e66f9b984690a529000c63cf6ace655",
+   "title": "算力芯片制程越先进，越离不开这几类电子化学品",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQLV9qZFRUeHVuVmR4ZVhrV3R5YldVMHlkQzBpdV9qUDBiY3lGdFpjTFh3MUFodmwxMVhzNU51emZsZElEWXhYNUlUOXlyenRvZjZ3b0RyWnhaRDNXal9Gc09ZR1FrbnVhNUZkeUlGVEoyTmY4QmlnMHRINXFGdXgzcGNyVjZ4MGtWVzJkT1pDT0c3VTFMdXdmX09FVENiX05BdnNxdkpVbHRNbVBOTVJQUW1qVW04b2xGa3RndFpBVkpmUFdKbC11Mk81X0M4X3JRUnFMd1VzWTdwZzBLa2tXUlI4SlVWcWVMakhZUXBXNk1tV0hMMjZJMlo3RVVua3M?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "logic",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "edeb0384bdfd1cd58b7f1796d44b02d2db09f9cf",
+   "title": "光模块2026年盘点：行业在狂飙与退潮中重新学会定价",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FUWlOc3pVaVg1dFVfSVQtMDFMUkt1LUNxb2ZhNzAwZUZrd2RmM0RTWEpCQTUzRjlhWVd1OEI5N1RheVpJVlVHNkZ4OWZ2bmdEblk5OG05TG9jdzFHekcwXw?oc=5",
+   "source": "GoogleNews·ThePaper.cn",
+   "domain": "optical_comm",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c1c31cbb9a1062c90cc2999a4557b131379e45bc",
+   "title": "逸豪新材：公司暂无产品直接用于800G/1.6T光模块 亦无光模块相关订单",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlRkFwbVZlV3NPQ1ZJRmFTQU11SGx2d0Z5M05yODV3N0ZHRGFQSnpDU3FNczQ4TUxMZDVGdFhzMWlhTy02UzU5THR4dGF6dVI5aWhLOUZQTmhYbk5keFo0N1c3M2ZoMHYwYlE?oc=5",
+   "source": "GoogleNews·TradingView",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "77efbbdf33c42285437fbb0a8349a711db8a80a2",
+   "title": "从铜互连到光互连：CPO技术升级，将给材料产业带来哪些新需求？",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5haUFlcEc0eklIdVZZVWluR2tPTjlnM0tibzBuTjNxUFAwZzVRMnFZWVBjTm1SQXFmbVJ2eHpwNFdMWks5MW9vbnBsZWtiblQwcHc?oc=5",
+   "source": "GoogleNews·维科号",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "afe0c22b6c8ccc11eb606dc4868923751a4f098c",
+   "title": "SK海力士NAND产能恐遭长存超车 高附加价值策略能否守住优势？",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvQWsyTElzY2Y0cjNnMUptQTJqN1dKLUd3aVFnWkQyTUd6TXhWOVo1RVB5T1lBb3FMbG1FOXo2aGEzQXRWRDFkaFZqTkY3Ui1Qbm1IWGxiWFFnMENubVpMeTQyNHV0QklSNTQyUzlPMA?oc=5",
+   "source": "GoogleNews·DIGITIMES",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9a31ac229e8243312286f27f34a52768712270f7",
+   "title": "高信资本创始人曹斌：长鑫科技5年后全球份额有望升至15%-20%",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sWmNkRTZYekEtZlZaZS1WaVZkMUV3dGxZM3pibTdqV3BDSXhGNHVaRzVTb0d3cm9rWlFHMldEcEZUUTM1dS12TVpzem1JMnQweWc?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "25164c31f511680a772e9c233fbe1c82e6cfc6e3",
+   "title": "高信资本曹斌回应“长鑫科技市值10万亿”：长期看好，短期或大幅回调",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaN1R3c3Rra1pweE1VZXFNci0yQXZBSHl1bHl0QXdMWkVMVlhac2NRdGNINGpVOGlHcUtlOTJ6MHNoNFZjTGZtdHdtU0JsVzlqWkE?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "bt": -3,
    "co": []
   },
   {
@@ -475,7 +605,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 2,
    "co": []
   },
@@ -1237,7 +1367,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
@@ -1276,7 +1406,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
@@ -2051,7 +2181,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
@@ -2377,7 +2507,7 @@
    "published": "2026-12-05",
    "summary": "",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 2,
    "co": [
     "华为"
@@ -2634,7 +2764,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
@@ -3042,7 +3172,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 2,
    "co": [
     "长江存储"
@@ -3276,7 +3406,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
@@ -4896,7 +5026,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
@@ -5473,7 +5603,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-09",
    "bt": -3,
    "co": []
   },
@@ -6464,7 +6594,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "bt": -3,
    "co": []
   },
@@ -9301,7 +9431,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
@@ -11162,7 +11292,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-09",
    "bt": 0,
    "co": []
   },
