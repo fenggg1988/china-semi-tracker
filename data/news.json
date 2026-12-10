@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 22:58:50",
- "count": 3092,
+ "updated": "2026-12-10 23:05:43",
+ "count": 3095,
  "items": [
   {
    "id": "69050c0c658bb372a644549e8d6d9e9f37bed52e",
@@ -203,6 +203,19 @@
    "source": "GoogleNews·DIGITIMES",
    "domain": "memory",
    "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "82e30a368fd78840aae3a79d4635255a8992f857",
+   "title": "韩国存储巨头紧张了，技术领先优势只剩两三年|韩国国家工程院|SK 海力士|CBMT|长鑫|三星|DRAM|4F²架构_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sbW5ud0ZCU1k3UG9CUllUY1pXOWlaRjBYMHNWdDBjWVJrZENmLWJNUF9RQXpPdXVrMHNDMC11X2FhV1ZyNHNFVUxvSm93WXRQd1dDTzZOVDZBMkllbGcxUnMzVQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
@@ -747,6 +760,32 @@
    "source": "GoogleNews·财富号",
    "domain": "memory",
    "published": "2026-12-06",
+   "summary": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "256695c069164514ef1ff2b34a4d3898242484b5",
+   "title": "比原子弹还难造10倍不止，中国为何非要攻下EUV光刻机这座大山？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OdUEyN2xEZDZPdU96bkRlWWZEdjNoUFozdlRmRkxZNkNMZzJZYThoQ1NBWE9KRV9YSWZZT0xUWTdSYzU0S0VfUHJqdDctbEkzRnZNZDVR?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-11-28",
+   "summary": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "bbff680724aecf5d60e230b64fcdad8d62f876bf",
+   "title": "海外研选 | 存储芯片行业拐点渐近，伯恩斯坦下调美光目标价逾四成 港美股资讯",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBicHJGZWpVN0tKcndvc1hxa0JIamh6R1NfOEVmMmd1eFdMOVNDQzNzekVhNmJMQm5fQjlyd3dwMktkVHZTa1JsZl9jRExXSm90Z3k4a1BwRW1jblVNd0VHbV9n?oc=5",
+   "source": "GoogleNews·华盛通",
+   "domain": "memory",
+   "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
@@ -3514,7 +3553,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": [
     "中微公司",
@@ -3530,7 +3569,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": []
   },
@@ -3543,7 +3582,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": []
   },
