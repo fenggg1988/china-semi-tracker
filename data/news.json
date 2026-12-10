@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 23:05:43",
- "count": 3095,
+ "updated": "2026-12-10 23:20:22",
+ "count": 3097,
  "items": [
   {
    "id": "69050c0c658bb372a644549e8d6d9e9f37bed52e",
@@ -786,6 +786,34 @@
    "source": "GoogleNews·华盛通",
    "domain": "memory",
    "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fd77795fc97a82ae3e3e6bb3e6ebef0c57bddfb9",
+   "title": "A股“抽象圣经”：九阳股份的3nm黄豆制程与华为联手传闻",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmo1WHdsYUVReUp6amNoMEdKYWVsekVYVmJPYXoweEp1TUoybkp6RnNDemhudWV1LVVPa0FwaXZ0ckMyN3ZlS3MtVGhicFBGdjJ2ckhzNEJrUEsxaWJkWVJNZmkwNHVtZWNrN09EcUhRYjRwX1lnSzlyWVMtZ2hjR1BXY3E3RzkxeV9JRQ?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "logic",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "d5fa67c046733951762d1e5ad7fd20fcb14d9bcc",
+   "title": "集邦咨询：三季度全球前十大晶圆代工厂总产值609.4亿美元 环比增长13.9%",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYNU5XaGxQcDZLYU5aYWhqV2lMY1RCb0NrS2prXzhWdFlHd3JteTdoNnBBRFl2emlYTUxiVUVrTVYtcVd3TGc1ZVFXMXJ4VHpnMVpVQTEtZ0hTN0QtM2N5LVBR?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "logic",
+   "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
@@ -3279,7 +3307,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": []
   },
@@ -4943,7 +4971,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": [
     "长江存储"
@@ -9630,7 +9658,7 @@
    "published": "2026-11-28",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-10",
    "bt": 2,
    "co": []
   },
@@ -10858,7 +10886,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -11288,7 +11316,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": []
   },
@@ -11428,7 +11456,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": []
   },
@@ -11929,7 +11957,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-10",
    "bt": 0,
    "co": [
     "长江存储"
