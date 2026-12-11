@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11 23:57:16",
- "count": 3151,
+ "updated": "2026-12-11 23:59:12",
+ "count": 3152,
  "items": [
   {
    "id": "840c2603d8b3c03ac254795a993a966bb78229c4",
@@ -733,6 +733,19 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "7a0f56eb9b5858f5a0d520da2f643a9d54e546a8",
+   "title": "国科大博导北京创业，做光芯片，融资数亿元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3WV9LMmhyTEZPTlRJeVlwTHJaYzRabHc1eW04TExaMzhYLXRTaVpraU03UThvd2xCQndkeERLYzlmc0VHUDZnTnVYUHBITjlWeFFYbG1B?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "optical_comm",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "69050c0c658bb372a644549e8d6d9e9f37bed52e",
