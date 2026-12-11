@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-11 00:19:06",
- "count": 3102,
+ "updated": "2026-12-11 08:56:56",
+ "count": 3113,
  "items": [
+  {
+   "id": "9cc037302b1885dd4b03554befbf2af3b189c0ba",
+   "title": "第三季度晶圆代工景气上行巨头产值突破600亿美元 国产代工厂盈利弹性凸显",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2TzVMeTdMUWY0OVlXR05NZjhHeWszRDZkZW5zeTFlZ1ctbW4zcDQtZGdYSktDaVJsVU5aTncyVmtsTGZuVVJUaUhzRkxPZGFIV1pUTFhQS3RvOVNxMXN5cQ?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "logic",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "be200d5cd4c993b3f53bbe1975d9a887ccd0a5b5",
+   "title": "华为自研HBM亮相！全球内存市场料暴增330%(附股)_股市聚焦_市场",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JWW5aVXpsWmo4a28yOHlab0FHYUt2SXlRQkxSQk4yTDBDYU1SNG1tX3F0ek9LYnFkM2xsYjlKd1Z5ZFBFa0JYaWVKQVU4ZXFxejk1NWVDenJ0Z05zbTBwOHRteGNxQnlyaGtrZ0tKYw?oc=5",
+   "source": "GoogleNews·中金在线",
+   "domain": "memory",
+   "published": "2026-11-30",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
+  },
   {
    "id": "d28c5ada3dd9dc667a84a738fd53fa762feeba3b",
    "title": "海内外同芯：曝华为 Pura X Max 阔折叠手机全球版搭载麒麟 9030 Pro 芯片",
@@ -74,6 +102,131 @@
    "co": []
   },
   {
+   "id": "2791dce33f0307b2fafed88d64e8e401f78fb36f",
+   "title": "A股“抽象圣经”：九阳股份的3nm黄豆制程与华为联手传闻 - https://www.caiwennews.com/",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WQzJnaUpfZG45Z1VCNENTTUFTUmdSNTM2M2EtajM0QnNwdzg4aXZ5VDNtSUJwM0lxYnFlVm54NWpmV1VxRVQ2Rjk3SjNqUmdtejJHV1FWVUpKeVpk?oc=5",
+   "source": "GoogleNews·https://www.caiwennews.com/",
+   "domain": "logic",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "b737a07c7265ebc797b6c25fe1c982921811053d",
+   "title": "从不到1%到不可逆：光刻胶这盘棋，日本走错了一步",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdldtOVlVbU93TjRJUHF1MlJHTVNIQWVERVJtelQwVEhCd3lUc2lDMGhBaWdmRzZuYWFFRWk0WU04REdvb3k3cFgxbmQ3QjUwM3hN?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "photoresist",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "389abc0b488191eb6fc389f92f0912eb75aee9a7",
+   "title": "“Not Having Access to EUV” Holds China’s Memory Makers Back, Says Micron’s CEO. Micron Kept Its Share",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlNWdlV6cFVMTkRSdGJlY1BRVWpjclpmeHdTYmxVZWliemxDTVBLQVJ2VlJEZm96ZnA2WkFKZmtUblEzRllGZm50RXlaMVZCYnV6UmtLZkExR0dsSmJfei1ORUcyZzA2cDZibmFYVDBxS1lhMDZPUHh5SnVSajRqNXZwWXE0cHhsU0ppZ0UyM3lUVDlvallwZF9uR2RHQmZhd1RzVE5IMWlXSkxmejFQY3JWMXhqcGd4ZTB6R2JVYWVyUQ?oc=5",
+   "source": "GoogleNews·TIKR.com",
+   "domain": "litho_machine",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "bd304599e78defbe479a8e1be142f444870bc944",
+   "title": "固高科技：800G以上光模块加工设备电控产品已放量 明年预期较好",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45MmhVOGNfcTI2X2MwM3RzUE5NTTFXUUpWYmFGWm5icTVtdW9DRU5FRXJ3ZkQ4R2Rmc1BFUk5IVXVvUzVFZ0g2dVFOYlFpemFubjBZ?oc=5",
+   "source": "GoogleNews·大河财立方",
+   "domain": "optical_comm",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b78462366a6287729c4f6f38672497ca2e732ad2",
+   "title": "上午半导体放量下午缩量，今天最强却是白酒？银行真买崩了|长江存储|白酒|半导体|银行_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLdzJGSXFyMldmdU9UUmxweUl5aXNJbWg4Q0dTWUFOMDdVMXJBWFBaeTZ0ZjZDNnZYNDU2RG1qdjZSQ0FZelJKWFNKUFp2REdTQ2RleWhrQklGNWp3VWhJUldLSQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "91f79449d90dea5a4c353a3732987608b0e11a7a",
+   "title": "Sandisk Sinks 5% on YMTC Expansion Report as SemiAnalysis Sees NAND Peaking “Earlier Than DRAM”",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNek9RVDZWR3FGdDVLOUIzQlBNVnp3bnc4N1djbkplR0g5d3pmZUdfZjRqMzc4enNzd01LVXkyYVhQV090emE4eDdCVEZqbVFiOVJETTJUemFscFBQNWFodEUzZm5HRUM1U3g4ZUt3aFc4VE9kNWVIcEh5XzVFS3o5bGRsbVIwUjVEMVgxazg3Ny1EXzBFTGh3S09wdUJVaWFwZVRETGtuU3Uza01CSFNoalpfV1l3Z2dhc3dCYm1B?oc=5",
+   "source": "GoogleNews·TIKR.com",
+   "domain": "memory",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "193cddc7e0621efaee36cc74c18f60e900347d60",
+   "title": "长江存储计划在武汉新建 4 座工厂，最多增至第 7 工厂",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBab2JMVmxLcV9SdVhBVzBfVHdQQTlSYjFNOE54Nm4xX1hoSnVHVmpoTmRyNjZqcjZUdmtUd25TT1lDcXFwTkFZMjhrMWNkY0dQMUZkeWJaeUhDdTRBTFQ5UG82UUdDY19PNlQteWhB0gFzQVVfeXFMT1FxZlRya0tHMmEydnhTNlkyTnVMQ1UyM0l1ZGxNT3NPM21TQVdxX2ZZUHItNnozU3JhWTZzZ0VGam1OVnpmTzd1eFUyRHdwaEx6S0FjVTRDR0lfa2lPQlc3cU9idUIyN0s1T2tvdFYtbl9OSQ?oc=5",
+   "source": "GoogleNews·禁闻网",
+   "domain": "memory",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "201656228892048ca9e029a9f3201ac6e9b0e755",
+   "title": "三星电子斥资1.6万亿韩元研发的DRAM技术涉嫌泄露至中国……公诉厅称仅损失就达10万亿韩元",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1HZllvbWFIU1owV0FVY2tCV3NEVzJqSlo2VEI5aFI1Ym93M0ppZUM4V0ZwWjYyUGcyeDRRNjl4aFZ1TzJTMGc?oc=5",
+   "source": "GoogleNews·뉴스필드",
+   "domain": "memory",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4a8a0071c756f833c87734c5a36675dcaa8e1305",
+   "title": "大厂吃肉小厂喝西北风！长鑫存储产能被预订一空：中小PC厂商恐遭灭顶之灾",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qRmFWbkF1T2hDSko2eEJoaG1jaUxBWDYtV1N2RmpKZTdMUUh2QjJlUmJ6T3BmSHhpV1BmbkowQ3ZGcG1pUWw2Y2Z6UWtTakdONnF1OG5sWXQ1RFdWWjhjT3lINkkwM0NuUktN?oc=5",
+   "source": "GoogleNews·手机网易网",
+   "domain": "memory",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
    "id": "69050c0c658bb372a644549e8d6d9e9f37bed52e",
    "title": "马斯克酝酿芯片制造新突破？大摩：Terafab或引入粒子加速器探索下一代EUV光刻技术_全球市场",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xUWRTc3dFdExlZExaTVdwTHN1M01BTW1rRjRibWNUeHFpOFJjR2Y4SE5fSGVGVWhGRGtrOFhBVkdhMFBuZm14MGNMMkg2dXpZTWtma3lXMUZZQ2Nkb3RtaE00NWQ?oc=5",
@@ -95,7 +248,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 4,
    "co": [
     "长鑫存储"
@@ -276,7 +429,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 2,
    "co": []
   },
@@ -328,7 +481,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -549,7 +702,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -807,7 +960,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -859,7 +1012,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -939,7 +1092,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": -1,
    "co": []
   },
@@ -1285,7 +1438,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -2543,7 +2696,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": [
     "长江存储"
@@ -4236,7 +4389,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -4836,7 +4989,7 @@
    "published": "2026-12-04",
    "summary": "据韩国媒体引用研究机构Omdia的数据，中国存储制造巨头长江存储（YMTC）预计将在2027年第四季度在NAND闪存产量上超过SK海力士。这一变化的背后，是长江存储对其NAND制造产能进行了大规模战略扩张，而SK海力士的总晶圆加工量则出现下滑。 阅读全文",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": [
     "长江存储"
@@ -5528,7 +5681,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -6526,7 +6679,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -8230,7 +8383,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -8686,7 +8839,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -10433,7 +10586,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 2,
    "co": []
   },
@@ -10944,7 +11097,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -11104,7 +11257,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-11",
    "bt": 4,
    "co": [
     "华为"
@@ -11527,7 +11680,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": []
   },
@@ -11998,7 +12151,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": [
     "长江存储"
@@ -12028,7 +12181,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": [
     "长江存储"
@@ -12043,7 +12196,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": [
     "长江存储"
@@ -14385,7 +14538,7 @@
    "published": "2026-11-22",
    "summary": "",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-11",
    "bt": 0,
    "co": [
     "华虹"
