@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-13 00:24:48",
- "count": 3185,
+ "updated": "2026-12-13 07:33:44",
+ "count": 3188,
  "items": [
+  {
+   "id": "edbda8f7cd3af2c02978d01726d91c05e8a19d0d",
+   "title": "AI需求激增重塑存储产业链！三星、SK海力士再遇基板涨价 长鑫存储HBM良率超预期加速追赶",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoZHhsN09kQVA3N05ZTEkwSGJ1TC1oZFNiWGZxVXI5MHNaellvdGhPXzNObHc0Z3gzN1NOU193WE5hWC1KSHNvbDEyaE4?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
+  },
   {
    "id": "8f868f08b6ead0794029d3c928bcb9b88c598d09",
    "title": "美国施压荷兰封锁中国光刻机，荷兰议员: 这是我们荷兰的公司",
@@ -14,6 +29,34 @@
    "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "4627211d56cb1dc4591270b6f16eca3125989a9d",
+   "title": "光模块半导体暴涨，猎奇智能上市会不会被暴炒",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wY0V5TGV3YzRnYUpESUhYdUVvRUFOdGtNVm45a0ktUllkZFZ0OThyYkJEQlZaWjFreEdsZHBTWWdCUDR5QjFYbXJPTGVXOXQx?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "optical_comm",
+   "published": "2026-11-29",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "168204be05cf69e842e015ab78f62bc4c6de2ffa",
+   "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
+   "url": "https://www.ithome.com/1/041/067.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-13",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 13 日星期日，今天的重要科技资讯有：1. 历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万内容提到，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。2026 年昇腾发货量突破百万，超出年初预期，",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": -1,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "a5f32e74b37b507ec729cd0aa232883699261346",
@@ -402,7 +445,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -458,7 +501,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": -3,
    "co": []
   },
@@ -1326,7 +1369,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 2,
    "co": []
   },
@@ -1566,7 +1609,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -2206,7 +2249,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 2,
    "co": [
     "中际旭创",
@@ -2354,7 +2397,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -2642,7 +2685,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -6362,7 +6405,7 @@
    "published": "2026-11-29",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -6623,7 +6666,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": -3,
    "co": []
   },
@@ -10980,7 +11023,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -13308,7 +13351,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
