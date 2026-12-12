@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-12 01:32:49",
- "count": 3153,
+ "updated": "2026-12-12 09:02:56",
+ "count": 3155,
  "items": [
+  {
+   "id": "a5f32e74b37b507ec729cd0aa232883699261346",
+   "title": "容大感光12月11日回应半导体光刻胶话题：KrF光刻胶处配方开发和内部验证阶段_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1MUR6dEZjc1NGc1pYaHVMZDZBVUxiM3pndUV6MGw0X3MxQmplM01OcnZqQXRaUFVXS1NWV3U3Qlg0UTFqNXNuajRTZXhSQWIxRFhvTzNZSmNEVlB2T3YzZw?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "photoresist",
+   "published": "2026-12-12",
+   "summary": "",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "bt": 2,
+   "co": [
+    "容大感光"
+   ]
+  },
   {
    "id": "48076863dfb22c14eaf7e55177c5365260778224",
    "title": "84.29亿元！豪威集团补位AI光模块“光源”",
@@ -14,6 +29,21 @@
    "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "168361d249fbca6d854333bcf9420bd228cfee88",
+   "title": "全球晶圆代工TOP 10：中芯国际第三",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CQjlDR1NvSzJhdTRfbDRSZ1A5SlJ1bEo2Y1FVY0RMQzBwcXAzcjdDb2FBaXBiTzZwMnFUc2dWU042VlZ3M3VZTzh6bkFNZEx3dGxV?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "logic",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
   },
   {
    "id": "840c2603d8b3c03ac254795a993a966bb78229c4",
@@ -950,7 +980,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "bt": 2,
    "co": []
   },
@@ -1002,7 +1032,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -1041,7 +1071,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -1507,7 +1537,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -1972,7 +2002,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -2238,7 +2268,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -2281,7 +2311,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": [
     "光迅科技",
@@ -2367,7 +2397,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -6457,7 +6487,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -6661,7 +6691,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -7254,7 +7284,7 @@
    "published": "2026-11-28",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -10026,7 +10056,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": [
     "长江存储"
@@ -10633,7 +10663,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -11983,7 +12013,7 @@
    "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-12",
    "bt": 2,
    "co": []
   },
@@ -13717,7 +13747,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": [
     "长江存储"
