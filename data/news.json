@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12 23:24:33",
- "count": 3180,
+ "updated": "2026-12-12 23:33:42",
+ "count": 3184,
  "items": [
   {
    "id": "a5f32e74b37b507ec729cd0aa232883699261346",
@@ -381,6 +381,47 @@
    ]
   },
   {
+   "id": "9db1e1c7efaa95f698ea58a8248247849526478f",
+   "title": "美国管控升级，要切断光刻机维护服务！阿斯麦CEO当场硬刚：人撤了机器照转，中国早有后手",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96YktJVWtJR3Z0WV93NUNaUFJaRXBtYUdsNVh4TVhlYWNJZnVNemlPZW9wWWdpOTJLZmVONFJkandvb2pMbmUwcFJGbnlTT0xJNFIw?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "litho_machine",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "594be5910f39d495e50afc07df596cb32ba7bc6c",
+   "title": "硅光芯片小巨人欲IPO！熹联光芯启动上市辅导",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81c0ZpaHQ3SU01a3RMaVFRSU5KeGd1NlV4Slh3UV8teDVBMkhJLUZwa0JTU052bGpQS0YwU0l2T2R2SmZyM0kwYkRJWXBueVBjUjVBeUhn?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "optical_comm",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f8379cf19c7e32cb2435eb15addc99000ed6e089",
+   "title": "长江存储产能加速扩张，预计2027年底NAND产量超越SK海力士",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wZXpDbGQ4cE5ZeFN2UDlJMHgzMWVNMjNpSlJKeTBUWjJRMU9QUXRGSUVQUkd3S2lSNW5VcDB2Y2FBVHFCaTFYZnlQY3FILXVxakpnanNR?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "memory",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
    "id": "2384f145bb29e9c353a48ab2cb22dfc96a217546",
    "title": "徐直军：2026年华为营收有望超万亿 昇腾发货量突破百万",
    "url": "https://www.cnbeta.com.tw/articles/tech/1590466.htm",
@@ -394,6 +435,19 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "cd85bcb7fa02288f537f1efa8018105418d6e364",
+   "title": "昇腾芯片涨价引关注，7500亿营收仅系市场测算",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVHFzcEh5ZzNoaFBFeHI1OW11TEVqYlJWQTFNd3NWaFR0OExCRnM0SEY5TjhjTFp4VXNoQWplU1VMQ2xabVNNeFpaT2pWX1pzVVdKUEFwMlE2OVNaYjBlRjJlLTB5SUc0Mmd5QTN1WS1MSG9tX0xraTZVbEVPYWROcUQtZGJaNzQ?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "logic",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "840c2603d8b3c03ac254795a993a966bb78229c4",
@@ -717,7 +771,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -4525,7 +4579,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -10913,7 +10967,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
@@ -11147,7 +11201,7 @@
    "published": "2026-11-28",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": [
     "长江存储"
@@ -13241,7 +13295,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
   },
