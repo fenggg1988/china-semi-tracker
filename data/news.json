@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12 23:15:00",
- "count": 3179,
+ "updated": "2026-12-12 23:24:33",
+ "count": 3180,
  "items": [
   {
    "id": "a5f32e74b37b507ec729cd0aa232883699261346",
@@ -364,6 +364,21 @@
    "last_seen": "2026-12-12",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "abee434325b82c623fbb25c8cf87121cfff1eb81",
+   "title": "社招！长鑫存储在西安招人了！还有宜家、京东集团热招职位",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yZm1VTjdCUVZjcHRQQWVxMHQ1SG9mYmRXR0huZHBzV1hCQmFEaXNCd080MXpfREhfLUtfWndLSHlWNzlxaG5BTExtZjI?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "2384f145bb29e9c353a48ab2cb22dfc96a217546",
@@ -12706,7 +12721,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": [
     "华为"
@@ -13140,7 +13155,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-12",
    "bt": 0,
    "co": [
     "华为"
