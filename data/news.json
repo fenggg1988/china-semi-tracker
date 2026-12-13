@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13 07:33:44",
- "count": 3188,
+ "updated": "2026-12-13 11:09:07",
+ "count": 3193,
  "items": [
   {
    "id": "edbda8f7cd3af2c02978d01726d91c05e8a19d0d",
@@ -16,6 +16,19 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "725cfbd3d7e4a3de9cef4771c9db4c27b989683b",
+   "title": "CPO与光学I/O：把光互连搬进芯片，突破电互连极限",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUllsQld1UnZla21tMGdvUmhDYmc0dmhPRGpVZzUxSEg4YjIwRm5mNnA0WXpoUndRdFJ5WTNSeXIzQjBKeERMSG5PdFRyRXp5RjQzaWg5c2s0TFBzaU1z?oc=5",
+   "source": "GoogleNews·CSDN",
+   "domain": "optical_comm",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "8f868f08b6ead0794029d3c928bcb9b88c598d09",
@@ -37,6 +50,60 @@
    "source": "GoogleNews·凤凰网财经",
    "domain": "optical_comm",
    "published": "2026-11-29",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0c4cac19e48d5594a6ac1321dfd737b467329314",
+   "title": "DeepSeek、Kimi、Minimax 等多家大模型厂商与华为昇腾达成合作",
+   "url": "https://www.ithome.com/1/041/108.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-13",
+   "summary": "IT之家 12 月 13 日现场消息，昨日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。IT之家在大会现场了解到，除了 DeepSeek 外，其他大模型厂商也在围绕算子、推理、训练适配及超节点等层面与昇腾开展合作",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "1bbfb3e45412c95d5817410d0003f0908f499c32",
+   "title": "IEEE批准1.6Tb/s以太网标准 800G传输光纤用量降至四分之一",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KT3dONmtWVnpaS29nQjFZeFl2bFlvQW9HbjhiYTJGUDZiajEzNjM0UTBpakVvOEJ4NDV1OEQxMUZuU296aFlFUHQ3UDk4TG9xbW9zM0Q1NU0?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "optical_comm",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "aef954abafb360ac041bdb10d8969e58fc8daf32",
+   "title": "晶艺半导体：以同步降压电源模块破解AI光模块高密度供电难题",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV04waUluV2dxRTllOU5wb1dDMUx3YXBpWUxJSG55ME5CSGNVempqVzM3XzNGcmZLcTdtX3FvTG8yb0w0U2EwNHRVOVVjTVFrNmQ1UWt6ak96Z3NOcW9fV0hweUFseDBaZ1hCMTh0Z3lwblZQMXlGY3hwcTNfTEZ2LWkxaG1qelU?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "optical_comm",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5b5f853708372d66cc0c8fbff86e010874db9496",
+   "title": "11.25周三早评：多只重点个股梳理，东山长鑫宇树科技一览",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iNmtpdjhTUlEwVVp1OWU2MlRUVkMxY2JSZGRDdFd2RmRleFpabldaU1dBbXB1U1lBeWlCTVZ2c2Q0WHd3QkU4YWQwM0pXelVL?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
@@ -868,7 +935,7 @@
    "published": "2026-12-11",
    "summary": "IT之家 12 月 11 日消息，据 @jukan05 援引摩根士丹利最新研究报告，随着 NAND Flash 闪存市场价格持续下跌，三星、SK 海力士、美光等主要存储厂商正在考虑削减资本支出（CapEx），并重新评估产能扩张计划以避免未来市场供应过剩。这一担忧已经反映在现货市场价格上。TrendForce 数据显示，",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -1218,7 +1285,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": -1,
    "co": []
   },
@@ -1427,7 +1494,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "bt": 2,
    "co": []
   },
@@ -2207,7 +2274,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 2,
    "co": []
   },
@@ -3123,7 +3190,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 2,
    "co": [
     "长鑫存储"
@@ -10932,7 +10999,7 @@
    "published": "2026-11-28",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-13",
    "bt": 2,
    "co": []
   },
@@ -11257,7 +11324,7 @@
    "published": "2026-11-28",
    "summary": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": [
     "长江存储"
@@ -36730,7 +36797,7 @@
    "published": "2026-10-19",
    "summary": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": [
     "长江存储"
@@ -41877,7 +41944,7 @@
    "published": "2026-10-05",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
