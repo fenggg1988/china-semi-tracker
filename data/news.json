@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13 22:24:10",
- "count": 3212,
+ "updated": "2026-12-13 23:25:22",
+ "count": 3216,
  "items": [
   {
    "id": "a6b5972f9c9b7f6fa4e50cbdfbfbe7584e349d38",
@@ -52,6 +52,19 @@
    "source": "GoogleNews·BT财经",
    "domain": "memory",
    "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "e7b563e7eda9ece665900b63b1a97ab1a338511e",
+   "title": "国产光刻胶从送样走向批量供货，EUV 光刻胶仍存在明显差距",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SbGF6TFVvUHliMW5uM2xBS295TktvSGJwWWpNbms3QkxCNEZaWE9NdXFPcWc4QUh6aWJiU1FTbFFTc0lGZDBtM2dpMjBMZzdyb08ycnZn?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "photoresist",
+   "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
@@ -369,6 +382,32 @@
    "co": []
   },
   {
+   "id": "1fe331bad0a2be08ea84eb95b1c37a8dc25d7d88",
+   "title": "记得申购，硅光集成芯片龙头IPO倒计时",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3RSa1REMU02UmJjRm5TX2RLZkRsc19KT3h3N1JMMXJDd3I3bERaNG13dnE1WUJ3Y0ZPTFBiWXQ0ZF8tUnhaQWl1VUsza0t0WnQtQkw5TDB1N0ZLcGZqTTlua0I3MzcxVFluOVhIdk9KTEFpLXZScFhWTFMtRmRrVFR0bG9zbklhdjlLSA?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "optical_comm",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c5fad436f054caf143e19c52dae72c07c23d05dc",
+   "title": "长鑫净流入 23.34 亿排第一反倒收跌，这份资金榜藏着盘面矛盾信号",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLTFCd1lJRHdyZDFpRy1kcjlIU25ycXR0dTdLZ3I0XzU4WW5VbWVYSVpwR1JIVFNwY0hRWkZ2N21YTmJYbklha3RoNmh3NlVySU1teEJjTEl0WUZsZmFvdTQtcjlScHBpUkxNUF9TQTdQeXc2RTlVVnBxLTlwbVBYbE1vSW5fRWRSM3prd1cxSjZpNGxXd1NuQzRMd25Bakp0T1BwWm43WVV1bk5DZS1IbHhmQ29GcW13alhabG41RkxhWlBETk1tdjlZVmVDRllEOUFqcmdpLUpETEEweG5hSlFQY1RHdlBsaFZOTTA3Um9wOTlZamVDNGY2Y3lQdkU?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "memory",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "168204be05cf69e842e015ab78f62bc4c6de2ffa",
    "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
    "url": "https://www.ithome.com/1/041/067.htm",
@@ -382,6 +421,19 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "e78de689fbb33e97e376f6e187fac2057080a9c2",
+   "title": "单日市值激增1500亿元：从800G到1.6T，光模块“易中天”暴涨背后的算力产业逻辑",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jdHM1V2dEVG1WRWJuM3FMT1pUYzcxOU4xMWRlZXZ1MXEwSXRpRWdwcFk5cXQ3X1JpOVlmSkJMdGJBd3I2Y1NKNEZQamhhQURpU1JtZTh3?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "optical_comm",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "a5f32e74b37b507ec729cd0aa232883699261346",
@@ -11080,7 +11132,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": [
     "长江存储"
@@ -13732,7 +13784,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -13877,7 +13929,7 @@
    "published": "2026-11-24",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-13",
    "bt": 4,
    "co": []
   },
@@ -14320,7 +14372,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
