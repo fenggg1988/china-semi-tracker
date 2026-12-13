@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-13 22:02:13",
- "count": 3196,
+ "updated": "2026-12-13 22:24:10",
+ "count": 3212,
  "items": [
+  {
+   "id": "a6b5972f9c9b7f6fa4e50cbdfbfbe7584e349d38",
+   "title": "华为自研HBM 技术突破与产业化分析|华为|HBM|HBM4E_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGa2cyWXVkZlZZaXZ4MWdJdUVCM2NvMjhTMnNNRTYxRnBPTVpDVUZTalljOWF2eEFPencxdDRPWG0yYnhWWXlldE9tV3FMczZmSjNnZWVXa1VoUGV3YVNKV0NHQQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-11-25",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 4,
+   "co": [
+    "华为"
+   ]
+  },
   {
    "id": "edbda8f7cd3af2c02978d01726d91c05e8a19d0d",
    "title": "AI需求激增重塑存储产业链！三星、SK海力士再遇基板涨价 长鑫存储HBM良率超预期加速追赶",
@@ -23,6 +38,19 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUllsQld1UnZla21tMGdvUmhDYmc0dmhPRGpVZzUxSEg4YjIwRm5mNnA0WXpoUndRdFJ5WTNSeXIzQjBKeERMSG5PdFRyRXp5RjQzaWg5c2s0TFBzaU1z?oc=5",
    "source": "GoogleNews·CSDN",
    "domain": "optical_comm",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "2f6a2ccb7584682fe621e849cc63de0f96b852dc",
+   "title": "NAND闪存暴跌两成：韩厂紧急踩刹车，中国巨头却在扩产- 科技商业",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTnBvSzAwMWZFNklsY3h6SEdjNGgtWm9uR3ZoV1BpQXA2T1REcVRlU0hVU2VlZ2hMVXhKQUh1U1AxWUtJYkFCU05QYkpYRGdZcGI0ZUViZFlNTHBm?oc=5",
+   "source": "GoogleNews·BT财经",
+   "domain": "memory",
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-13",
@@ -150,6 +178,195 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "3db304eeac49794018d703f760e817fabcbf77b2",
+   "title": "2026 年国力95%，为何说2030 年才是科技战转折？|曾大江|华为|鸿蒙系统|EUV 光刻机|中美科技战_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHa3MzUHB2UW1PcU9lX0dxbGpiWEFIMGQ2Ulo3aHhybVZsWEFBSHRCRWkyeXVZTnZwWVR6YWRaY2NMQjJKN3B4ZVlROFlyd0pORV9zNU1MMkZkWnpTcnpFR1JHaw?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "800ef5157b4625acfb155957aaed876a455deb9d",
+   "title": "中国六年造出原子弹，买台EUV光刻机咋就这么难？",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Sd3JlVTg1Zm5rcFJPMGxpSkFJckR6aEprZm9ERUFBZnFHcUVfUXNtSzBzNkpSLWd4UVIwNkxuVk56bnBVUXV4RGJURzZIVWJGMHdrQmtzMDlJZWRGZ0lLLUZNUWFJLUpIZGlTcVRWcw?oc=5",
+   "source": "GoogleNews·新浪财经_金融信息服务商",
+   "domain": "litho_machine",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "bb48baac299da300fde11a075dfa584eed18c11a",
+   "title": "日本捏着全球一半光刻胶，中国企业这次真急了，开始玩命砸钱突围",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04Sk5nV0pFMEs0N2hVQV9jbGZxWm9sRUExb0oydjE4aEU5ci1uT2psdnFrOFNHeDlkUkk1SWsyVzNWX1JMUE5YMnRTTGJsLVNTejhCbHlR?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "photoresist",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e6f92f670c25dcd1b3312750ab57c6a856cf15ee",
+   "title": "光电智造｜半导体产业链（八）：光掩膜版，芯片的 “底片”",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55aFdoUnRfZWFPY2tWek5MbENVZ1hmdmk5SnZEQWdjV3BTcHJuN0pNUUlHQ21MOFpmN3BTU0F2QXZUQ1FLZ19uQW1ZSkdmWGxuSzBn?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "photoresist",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a49a95f9a20460de5e6aa654b0c7853318ddfb71",
+   "title": "纳真科技公司研报：中美产研协同，光模块与光芯片有望加速放量",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mZmNueVVRWl9FbnE0UjhXVUw3WFpEc2E4RlNveXpPbjVwTnNuMm41LTdLZXllOUtJemMwZm1DNU1fQlJJLTZJeENWOERRWFMy?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "optical_comm",
+   "published": "2026-12-12",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9728c7803710e8f35e66683226b51b3d6b47a1bc",
+   "title": "1400亿苏州制造大厂，砸20亿搞光芯片",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQOVVTZFZlYWt6STNJWVNpQk9PMmdrR09TQWlocmM1aERKVlF0XzhQRDZGVU44SlR1dmp0THJQN25WZFFCZzhVZA?oc=5",
+   "source": "GoogleNews·智东西",
+   "domain": "optical_comm",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d6e5e09b1394cf0257c1cc3f1c9fbd7712385d34",
+   "title": "光电通信｜万亿参数大模型倒逼光互连升级，单片集成硅光发射引擎迈出关键一步",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mX2FENnc1VmttRU1QcTI0Sms3VFk5SUlpNHNuU0dqZjVQTlZUeU5sUmZoM2ZGNVZCUEFLMi1ZVEhEYnplU29HU0RnRF9vR3EyQURj?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "optical_comm",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a18d1409f0a3235d02095b58698d8e8c996d5439",
+   "title": "下周1只新股可申购，系AI硅光集成芯片龙头之一",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ01xbnY0X2JLLWI3Zmt0Q0hLNVBXdGFOSDdDWGw0LTlZVFFIcXBVcGxhRUtFcUd5TktMUXJfMnVTRHRSTzZXWlF3N2RkVzZ5RzA2cUpyMnE3bW4wQ3BHRkFwZi1qUUlBdjJyMjdfQmkwWnhVTnVjdU9LNGRKQ3p4QVRPTHBsU3pwU3FwcQ?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "optical_comm",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8300deec3f4b9c8b6e0dc93204304425fc1d20ea",
+   "title": "别急着抄底，中芯华虹日线死叉，绿柱放大前先观望|中芯国际|华虹宏力|半导体|科创板_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FQl9rZkt5UTJqOExhczVSOW5GYXo2R2xuUGNKNDNEZVo3TWQtbTRScF84ckRkN3lmRUh6bnE3cVBTLTZWelZ5VmpnUGJrNHhsVmdRYVJ6OUFGelFSREQyU2FZQQ?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "logic",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": [
+    "中芯国际",
+    "华虹"
+   ]
+  },
+  {
+   "id": "53457ebc0e79a117eb29393aa0dd83230e3b5d15",
+   "title": "NAND 闪存价格持续下跌，三星、SK 海力士、美光考虑削减资本支出 - https://core.dpangzi.com/",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hRDRRWUtVRXNTZ2JnbEpac0lfZmxqX1luTkZLRXBnb3ZzRlFJTWppT0ctQWFSN2F1X21ZWnpjUk8tb3h6b0k4VjhKbWRyMVh1U3piNUNHYk9iTjQyeFRzZ2tydldTYlNYM0ViQk1iajB5bTNZYlE?oc=5",
+   "source": "GoogleNews·https://core.dpangzi.com/",
+   "domain": "memory",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e18d1c5f979bb6e155e5ce61ea44898677a3613b",
+   "title": "三星38%领跑DRAM市场，长鑫存储份额9%",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qTVgzNHdOQlpVQ0NBeW16NTBMTVo3RmRWaWVzTk5WYzJwb1BaUDFqWXVqR2ZFSmVkVGZHYmt5eXVQdURqd0xmeXRkanJXNzZteTBycVJrQzdmMzQxdThmODlDZFpIbUJ5cV81NkxOdVhEQQ?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "memory",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "ffb08557be20fc7c3ec21c9ce59c2a173db9614b",
+   "title": "长鑫：感谢XX品牌的扶持[哈哈][哈哈][哈哈] ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HcGVFQXp6eUxXSzZ0bVloWGNnYTVNVVlWbEZmaUdsUjZVWEN0MDl1X2NqclF6WFRDMFptRWpUVzBHT2xEWE5VTWNtX1hVcklhcEJaYTdNdVgyTjU4SlJjUlRHRQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3e5e460087c00d1adbdfc146c90352801a1a8193",
+   "title": "尾盘30分钟TOP20:长鑫科技尾盘承接上亿，游资逆势低吸存储芯片",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPT0d6M19SWEQzaUVJOUZFQUFUcnpGaHVsTURLSnZsSjhtLXYwa29EZS14bC1VdDJnSkdaNmxRWEZfMXJTN1o0a2FxeWlyVVlTMEFuVTB1ZHl2QVFQSXZCdTZGUDhCOFB3Y3dzYjhvWS15RklPeVk3QWFWUVh5emwtTzZvLUtnQ08tTDRyaXNpWGJWcUN6MUZwU0ZYNlc3ZHpFRVUwYk5uSVJlUnNJQUtDamxjekhFUERlWVU3LWVDWjBaMTJRcGhsQjM5ajBXeU93VURsX3dTcmplSUdsUGdfQjZuWjV3MUdELTZQQnpnYy0xWFdyQW5oajNFeC1SR2NYWEk1SA?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "memory",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "6ea8b5129216446f0bc27403e24915aecefdc9f4",
+   "title": "长鑫科技一天成交87.8亿，这公司到底是干什么的",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wXzhMU21rWHRUMnBkSE9DWGdGYXV3dVk2Z09jdEZ1RnZ3dTFVMkhEckRuaU9uSXY0RVdRMFFTWllDNlBHMkhQLVliN1pFM2dw?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "memory",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "168204be05cf69e842e015ab78f62bc4c6de2ffa",
@@ -2185,7 +2402,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": -1,
    "co": []
   },
@@ -2198,7 +2415,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": -1,
    "co": []
   },
@@ -4650,7 +4867,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -7668,7 +7885,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -10329,7 +10546,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": [
     "长江存储"
@@ -10595,7 +10812,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -10893,7 +11110,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": [
     "兆易创新"
@@ -13973,7 +14190,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
@@ -14131,7 +14348,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-13",
    "bt": 0,
    "co": []
   },
