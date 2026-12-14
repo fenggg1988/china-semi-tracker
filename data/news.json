@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 23:05:07",
- "count": 3262,
+ "updated": "2026-12-14 23:19:39",
+ "count": 3263,
  "items": [
   {
    "id": "e13ebf45c95db34c781d2f805af3742a0d022059",
@@ -117,6 +117,19 @@
    "source": "GoogleNews·TradingView",
    "domain": "memory",
    "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "5c82f990dc57a44dae5b57beb54fdd6d45e29bd6",
+   "title": "羲禾科技：拟首发募资18.30亿元投向AI算力及数据中心硅光集成芯片等项目 12月16日申购",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40Zm45Q0FMQ3RtSWwyalo5UjgxbkpYMFRiQ3ViZzFzOTAwRXFOLVV0Z0lXQy1NaEw1UXFVTEZmTmNkaVUyalFoZE1TVGhGYlRRVXE1aGhOVU8xZjA1MHJJLW9oNjduQQ?oc=5",
+   "source": "GoogleNews·东方财富网",
+   "domain": "optical_comm",
+   "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
@@ -13370,7 +13383,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-14",
    "bt": 2,
    "co": []
   },
@@ -13959,7 +13972,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": [
     "上海微电子"
