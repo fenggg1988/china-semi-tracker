@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-14 12:08:27",
- "count": 3237,
+ "updated": "2026-12-14 23:02:15",
+ "count": 3262,
  "items": [
+  {
+   "id": "e13ebf45c95db34c781d2f805af3742a0d022059",
+   "title": "消息称三星电子将于明年 3 月全球首次量产 HBM4E",
+   "url": "https://www.ithome.com/1/041/635.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "IT之家 12 月 14 日消息，据韩媒 Sedaily 报道，三星电子将于明年 3 月成为全球首家量产第七代 HBM 产品 HBM4E 的存储半导体企业。为了配合英伟达下一代人工智能加速器“Vera Rubin Ultra”的上市，三星电子将原定于明年上半年的量产时间提前了约 3 个月。IT之家从报道获悉，三星电子已",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 4,
+   "co": []
+  },
   {
    "id": "1a748dfe4ed8b867f6c7e438c9762b4137d7dcdf",
    "title": "从400G量产到万卡互联，云豹智能打造国产DPU算力底座",
@@ -37,6 +50,73 @@
    "source": "GoogleNews·同花顺财经",
    "domain": "memory",
    "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "5e042d59c5795bb9d0a2aa93f7a8861af524e1ed",
+   "title": "三星HBM4E内存将于2027年3月量产 进度大幅提前",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590754.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "在向客户送样并完成HBM4E内存试产之后，三星正准备全面启动大规模量产。据韩国媒体SE Daily报道，三星计划于2027年3月开始量产HBM4E，届时每月将处理数万片晶圆。三星最初于今年5月向客户提供HBM4E样品，并在10月通过了英伟达即将推出的Vera Rubin NVL72计算机架的认证。 阅读全文",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "9b219df1f116e786f1823e58f3e55f5da0ba6b45",
+   "title": "宝山 | 【企业动态】近观科技亮相蚂蚁阿福，硅光芯片点亮健康新未来",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56TUNYakhrRHR0aC1BbUtLWFkyY1JSeFY5RGpIbGlJZnlGWlBNNzh3QkFuUGtPcWEteGJxbk1SZVF5X2ItTlVKUjN6Y1B3NkRvRk5FTWk3R0JMd1JZSUZTNW9OcDdIOGFURTlGaw?oc=5",
+   "source": "GoogleNews·上海国际人才网",
+   "domain": "optical_comm",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "b27b85c71cdefb5bc10d7cc6faf2cfb29ad748d2",
+   "title": "新易盛(300502.SZ)：目前1.6T光模块产品已进入持续放量阶段，预计出货节奏将持续加速",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVcExBX21PWHFGV1BxT2xYd2hXalpNeGVBNVpjQVZBbTcxaUhJNDYyMDlIX19tWjNhVm1KMkVtMVlvZFlnMF9fNjNmYXAwNWpVcUJpS0pXalhNbFpkUENzNGdpbWlEMy16eXc?oc=5",
+   "source": "GoogleNews·TradingView",
+   "domain": "optical_comm",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": [
+    "新易盛"
+   ]
+  },
+  {
+   "id": "48e3e0ba31cc6a1b0621cdd365a7fefabcd57006",
+   "title": "国产CPU与GPU组合首次跻身全球超算TOP500",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFZTNwblJmNVUzQXJzWFRKM0VCVFE1S1RpUEEzelRqQlUyR1MtTFB6a1VtSmttQWhtTF93V3JKdGxXajN4UERJLXlXbG0?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "logic",
+   "published": "2026-11-27",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "06d06628b9ef2ddd9e2cbf5e79a4a5bbc1131a00",
+   "title": "长鑫G5量产 通用DRAM工艺逼近国际一线",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VTWFTU01aT3hQc2VfVlFhRzdBSzJieVJQZDJINE5OUE9TR1BBRjB3NDhrR0F1UGVSc2p4YjBxaFJfNzVvSW0xN3JtRWFCUkZOcS1rZVR0MHo4R2tnUEdhTkJ4WmkxNVAxSEE?oc=5",
+   "source": "GoogleNews·TradingView",
+   "domain": "memory",
+   "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
@@ -293,6 +373,274 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "bt": 0,
+   "co": []
+  },
+  {
+   "id": "23b6c6c7255175fc71f4a1c5779e5436046eb618",
+   "title": "DeepSeek更新V4.1-Flash-1214模型 英伟达与昇腾950DT联合训练",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590742.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-14",
+   "summary": "12月14日，DeepSeek宣布DeepSeek V4.1 Flash已迭代至最新版本DeepSeek-V4.1-Flash-1214，官网网页端、APP与API模型已同步变更为新模型。官方表示，该版本通过英伟达与昇腾950DT联合训练，API调用方式与价格保持不变，仍使用deepseek-flash即可访问最新模型",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ad4d8d6c2faf8267704dc8f48d636dc1d02cf699",
+   "title": "上海微电子借壳上市？江化微回应未收到相关信息",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NaVEtTUc5a3pwOVFXT2JiMktWLU5iX29pTHMzZDFtdnY5TGpPUDJROVBvcWRwMDRFSmVjVGF2TWFWM0FMMW8xbkQweUdMWHJHWWNj?oc=5",
+   "source": "GoogleNews·大河财立方",
+   "domain": "litho_machine",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "上海微电子",
+    "江化微"
+   ]
+  },
+  {
+   "id": "654b45c2477fd2235f2669f5869494c408ba3074",
+   "title": "上海微电子借壳是否为真？江化微回应_7x24快讯_新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02aWZLZF94d2gxZWpuTEtDNGlwdVlRVjVEdHd4Tmc5dXI0aXpzVXBBU0c5eThQYm1LczZQSHZla1dIWHgzcVFUSDB4WQ?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "上海微电子",
+    "江化微"
+   ]
+  },
+  {
+   "id": "734d07c297e1c8f0f9620e1e80e09510b5dcbcbb",
+   "title": "安集科技(688019):申万宏源证券承销保荐有限责任公司关于安集微电子科技（上海）股份有限公司2027年度日常关联交易预计的核查意见- CFi.CN 中财网",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LTDgtQ1RnZUh6Ry1HWDRqTVNCUlhyeVNjaEVoZ0otVFdRcGRaWjNZTW1tVjcwSDN0Wko1dFMxWmNtcVdBSHpOeHhPWHY0NEZCd2puOGFR?oc=5",
+   "source": "GoogleNews·中财网",
+   "domain": "photoresist",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "安集科技"
+   ]
+  },
+  {
+   "id": "a2eaddcce840bedf53fc034611a02c011d128f2e",
+   "title": "上周公募调研热门股出炉：电子行业重回C位，茂莱光学最受青睐",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMbWtrOFUyaVlFNUtPaXJ2NVJSa28xOVZLbF9yNlBVSFM5MnFFYnF1V0dLay12YUNPczgwcXR3d2k0RHFqaFJna2JmUE82dmhQUTZ3bWpkYUxlS0RHNXhWRA?oc=5",
+   "source": "GoogleNews·ThePaper.cn",
+   "domain": "optics",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "21d6f0d34990cd038fa46d4af15d344bc20c2e79",
+   "title": "【券商聚焦】华福证券：磷化铟供给约束成CPO瓶颈关注上游标的_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54Z3dFSzBUX1BGemFhMkl5RmtMT1BzNHhJTWt0NGdackVBbUl2TjBrcHhxYXVkWWVsZlB5akpOc19SWHQ4eHQ3NC14cDZPbkxudVFyVl9Jc3J6QmJBUTZQTg?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f38d621c3f16faf8fd197a791da0e2a6942b5d41",
+   "title": "中芯国际联合创始人称中国先进制程落后台积电五六年",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qZEdsaGZsYVpYM1YwWEJRY2hJTFRxX1RpMnpCa3ZoeEgyYUV0a1VIUkR1dUtqZWRLSGVXYjU0NzdfOUtBeExzcGIxT29qS0dHc1A0WkF3?oc=5",
+   "source": "GoogleNews·news.qq.com",
+   "domain": "logic",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "20ace74b0f4d7fd6450f685429cfe4cac6f821db",
+   "title": "中芯国际共同创办人谢志峰：中国芯片制造落后台积电5至6年，且差距还在扩大",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqMTNIM2JBRUtHNDE1UEh2RkVCVWQ2b0N1X0ozc0cxdGJxYTB5RU5BRjkzaXoxWEx3N1VoUUg3VTNvcmp3VFFGMDRDU1NEb2ZtdlJid0JDb1AtMHhfNkp0MTZFeUFXQk9qZmpBR0p1dDNlZk1KZG9ObzdkLXVsTW8?oc=5",
+   "source": "GoogleNews·VOCO News",
+   "domain": "logic",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "9ceddeed800bad70fb828b1f0ad08d3da675cf12",
+   "title": "前CEO杨士宁退出长江存储董事",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XRU1yVkJTZk1QNFY0cVNBYUE4VTNiQl9qTXF6ck9PaVloeVRfVFpZUXNOa0VTOUhCUzhKYWZySEFfVkdrcUdlRDZuMzdnM0NMUDBGSkdUVWtIZFZ1M1VTTDlhUGs?oc=5",
+   "source": "GoogleNews·观察者网",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "e1ebe4b8de9b9726279fd51f6a92a18239dbcd70",
+   "title": "YMTC Is “Starting to Rapidly Take Share” in NAND, per Ankur Crawford. Sandisk Has a Chinese Problem",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVViZW1RQUhOZ2hXNWFoLXNYX0tUVUpEUjIwMTZKQXFDN0JtR3ZVcEVhUmJRUDNzbVFyYlREUi1ibzFVM2RkMHEtQ0t5aHJ2eVh6c0tIMjAwSTlRUi1MUVNha0Q0WUZBbGUxb1BhOHphSXZJdG1EY0RwOVF2eVRCM240bnVxeklYZEhxQUIxREEtNzgxcHJ0eHlmY29udVhIWUhuWmdhLTVzelpQaWJWV18wMlNycmNLcGVNUTNSbkIzdw?oc=5",
+   "source": "GoogleNews·TIKR.com",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e2a8206c019f17dffcf299e9e3210d645a61808a",
+   "title": "长鑫之外，合肥还有一颗“芯”",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlbGoyUGFQLTF3Q0JzSzBzT01FNUdvZWd3V1piM00zTjQ2bGRycnIxTlZYcUk2Snc0OVgyMndMUlpnaUh2T1NSdjZn?oc=5",
+   "source": "GoogleNews·凤凰网安徽",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a73624f2d8be976853015be9d124dd106e0f7be5",
+   "title": "上会之后不是马上落地，长鑫等待期怎么看？",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tMTJrUUo0YUlrWGRHNngwNlhhMXZUX2Y1eE1RRnkxS3djekJRbnhBZEZ3VDh0N203eVZFRXN3WWtabVlEaUNVRjhHVzJaM0pT?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9e1eaf076edf9a42a5d3b0a3deb1a4bf6badc0c8",
+   "title": "长鑫科技(688825.SH)：拟使用超募资金130亿元投资新建技术研发项目",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zUlV3Yl9ZcUN6OExpV1FjQ1NGeVhPbHZrb3RiZDVXRWpxZHplTFBPZmhncmVCSWxia0RGR3QxT1drb0pJckdsdFFkeDlYQ3dlN0xYTllwUV9jcXFKWndkbTV1UGNoRnpVQ2c?oc=5",
+   "source": "GoogleNews·TradingView",
+   "domain": "memory",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f9774c9080bbfc7c86c1eb4972bd1b0e19e125fd",
+   "title": "长鑫科技公布国际专利申请：“半导体结构及其制作方法”",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45akRtZmVoNFNwS0hGVGppTkltdTAxVzJxYVVxc2FRT2lwRS1Yblh4TXRyVjhwaXlmRUVWTzRsenpsRHpCMU9Nc1hDaFU?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-11-29",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d5379b944c9d42088771e12942eb0e38f8864617",
+   "title": "华为刚刚提交至ISSCC 2027的一份论文，关于HBM的研究。 ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DaHYtZklsYVlFWFd2ZnFmVGxieVJUY2J3ZW9MTng3MTVSN09Sdk80YklaT0pMX0JpeFEzdkZabEZyRkVWMGxzWHJrQzRKMDZ4TkpZMl9sQ2lnSkk0MmJ0MGxHTQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-11-25",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "ea59e9bf8e582d9b15c74e4d5ba23882171ff627",
+   "title": "上诠：硅光子占营收8%、毛利率11%，33.3 亿新台币先扩产- 光模块",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oWmlPeU1OZS1IT3lUY0lJX0ZmY1Bfd1JLS0JyNUdBT0hJczJEOTBiSzFGelhNd1o2bW9LZ0MtRGhLR2loYkZadTM2Si03Z1NQOUNDcA?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "optical_comm",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": -1,
+   "co": []
+  },
+  {
+   "id": "338c21353266b4e7df52197223a051ec9f6b86a3",
+   "title": "Beacon Photonics获2000万美元种子融资 研发芯片级激光器助力AI与量子计算",
+   "url": "https://www.cnbeta.com.tw/articles/science/1590656.htm",
+   "source": "cnBeta",
+   "domain": "litho_power",
+   "published": "2026-12-14",
+   "summary": "初创公司Beacon Photonics Inc.近日宣布完成2000万美元种子轮融资，由Playground Global领投，DCVC参投。该公司由一批曾在美国国防高级研究计划局（DARPA）担任团队负责人的专家和光子学行业资深人士领导，目标是让体积庞大、价格昂贵的台式激光系统实现小型化，并使其能够与可在现有半导体",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "6c961df771015d4b6cf9af144d4687ab13c5ed4d",
+   "title": "V观财报丨江化微回应“上海微电子借壳”：目前未收到相关信息",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxU1FBXzZuai1xQmlHNnNkS2c5U0J6NFRNMVZXZS1vWi1CVTBQRXNCNmZPV3ZaYUFNSENKX0lnLVMtcDlEV21FRkRUQzJWQ0hHY2Npd0VpT2hHVE9KeTVIZlMxVl8?oc=5",
+   "source": "GoogleNews·中新经纬",
+   "domain": "litho_machine",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": -3,
+   "co": [
+    "上海微电子",
+    "江化微"
+   ]
+  },
+  {
+   "id": "b922f4ffd480d5300f16994ed6cceae690edc675",
+   "title": "长鑫科技为什么能市值万亿？",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4WkFwcDdLdDgwakVZT29iMVM5LUJjUnhvejl3TUViQnFTVTlpX25SMGlxT0F0c3ZHdXlYc0NGTEZsUDBPcW5MT01nSGdIVUhl?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": -3,
    "co": []
   },
   {
@@ -1929,7 +2277,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 4,
    "co": []
   },
@@ -2585,7 +2933,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
@@ -3355,7 +3703,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
@@ -4753,7 +5101,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
@@ -8111,7 +8459,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-14",
    "bt": 2,
    "co": []
   },
@@ -10971,7 +11319,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
@@ -37400,7 +37748,7 @@
    "published": "2026-10-19",
    "summary": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": [
     "长江存储"
