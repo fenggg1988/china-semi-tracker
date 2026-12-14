@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-14 07:23:40",
- "count": 3222,
+ "updated": "2026-12-14 12:08:27",
+ "count": 3237,
  "items": [
+  {
+   "id": "1a748dfe4ed8b867f6c7e438c9762b4137d7dcdf",
+   "title": "从400G量产到万卡互联，云豹智能打造国产DPU算力底座",
+   "url": "https://www.laoyaoba.com/n/1155646",
+   "source": "集微网",
+   "domain": "optical_comm",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "496cf8b9579a8a1e52b6fc6d8b2089d50def82fa",
+   "title": "IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国内手机出货量同比降三成；日本相机对华出货量同比腰斩；曝魅族手机用 Flyme 一直需交钱...",
+   "url": "https://www.ithome.com/1/041/277.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-14",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 14 日星期一，今天的重要科技资讯有：1. DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作12 月 12 日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，华为副总裁",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "ba0eff380181414fb8a76a1e78d7a3ab8e4e1f8d",
+   "title": "2027年算力仍缺 HBM卡住国产芯片出货",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6OXBpMWtZM3hvelYtZDBFNXdVcUhyc1AydGtNUGJib2gxdURsTkdTNVNEem80Nnk2UU1oTUlxRVhRZllHWWN4N0J5LUM2VVJQUVgzTTdnUklfWG5sSGJoeQ?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 2,
+   "co": []
+  },
   {
    "id": "7e464c7f6e9c6cbb48b8bd01e1dd4775e10ac106",
    "title": "芯片巨头，疯抢光互连资产",
@@ -82,6 +123,172 @@
    "source": "GoogleNews·Sohu",
    "domain": "memory",
    "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3f1b0cd759d449753ce157cbd4c6dd51262a68c0",
+   "title": "小米米家智能洗碗机台式 6 套首销：号称一次能够洗净 46 件餐具，2704 元（国补后低至 2069.1 元）",
+   "url": "https://www.ithome.com/1/041/344.htm",
+   "source": "IT之家",
+   "domain": "stage",
+   "published": "2026-12-14",
+   "summary": "IT之家 12 月 14 日消息，小米旗下米家智能洗碗机台式 6 套现已在京东开启首销，该产品号称一次能够洗净 46 件餐具，支持碗锅同洗，定价为 2704 元，部分地区国补后低至 2069.1 元，晒单补贴后到手价低至 1969.1 元。京东小米米家智能洗碗机台式 6 套 2709 元点此访问官方强调，该产品采用薄机",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3b402337377ceea4c4103fd07b6ddf03dc06b8e4",
+   "title": "中芯国际联合创始人给出时间表：中国半导体有望2032年追平美国！",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uMllWaXA1dDAxd29HQ1JsNE84YUlwcmJuZVpwQjJkV0ZEVmpZOHR3RUtJcklCQWxQbnZqZ2w1elJtWE5oU1Ywd1lVT0Y2Z29BX3FXUFlQeGs?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "logic",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "d9192344619179839d53a5b957d68f07fc5437f4",
+   "title": "光刻机配套冷却+家电核心零部件：拆解全球第三方转子压缩机供应商",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pU0RMTlZ4THZtcFh3M1pKdWg4MzhwNXp2Z1A0ZEMwdW85emwxQ3BPelJ1TjhZbFd3Y3lDWVJDUDZ3dW5wNTNxQkVVWEFzSVpOTThiREZB?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "litho_machine",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b549f2ded413ff11c03613090c926ccd55af6a63",
+   "title": "鼎龙股份前三季高端晶圆光刻胶收入1025万元 10款获订单",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCazRycU9HcXBkQXloeUhBdFF2dkRUc2RrTi1SMkNsRmhQcE1qUGJ1R0VBeW90R2tmYXVDY0tFSnpTOTZRdEpPQWlLbGQ?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "photoresist",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "鼎龙股份"
+   ]
+  },
+  {
+   "id": "b5e3a926aeb0efbdf2e602b940f459b944f25da4",
+   "title": "IPO周报｜本周1只新股申购，全球硅光集成芯片头部厂商来了",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LM3ZaWVJxVENhcXFlQ2tpeWhpT2NpX3RRbWZXRFNNay1jWmtDdHB3S3lZUjZubzRCdG5KTGpaSnpIZ3JNSDU2OHQ5Z0ZUZ2x2MUNESzd5WlA1VUpVTlloTw?oc=5",
+   "source": "GoogleNews·ThePaper.cn",
+   "domain": "optical_comm",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f6c3312a9ce3faf8c33f2115a60530372609fd11",
+   "title": "本周打新来了！硅光芯片龙头，12月16日申购！",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94UlA0UUxLNlF0c21ydldKcmFhYjdzVmRVMDFRRE1rQ0RhMFhjY0RJekJUelFmaXlYSV9qVzBjQ1VOZGVLbWlVa1Q3bDhhSHhzVHZTZHphaDRNUE51SVhydA?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "bb94dc92604595005ec97cc8f5fef4bc95ae5ec5",
+   "title": "AI硅光集成芯片龙头，来了",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XTnpxR0QzY2JGNGc1VnYwZG11YzkyQU10NkNFbW1VQW1GTmlMOEp0dE0zQ08xX09GNkptYWh5bm9CSUhBUVZsWS1DNW9FbXcy?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "optical_comm",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2cf64c3f7f7cefc6069b1ffc16ec01f53830e227",
+   "title": "切入光通信测试赛道 思林杰拟2.16亿元现金收购深圳威湃90%股权",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wZGx0bWlMRDdiXy1nRFpCbjhzSVlEMmcxdnU3d2tTbmpxdkhaVHRIM1hhS1ZDc1RnR2loZFZqdDJTMFh0RkY0dXl2R3ZqUVFlNDExNEdZY2Q0RkdhNmRHaC1OWWd4QQ?oc=5",
+   "source": "GoogleNews·东方财富网",
+   "domain": "optical_comm",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "53ccc30e17d590e822ad58f84a255e2ec71741d2",
+   "title": "长江存储工商变更 杨士宁、任志安等退出董事监事",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84WGFqM1dlVDYwdGhiUjRTcHExY1RfVUVQNWNWRzhsR21jZkRjS0x5aEZvSVBtajdOSWtaLVJQSFZVTncyUk5ROFZtdXRwbUx0MWRZYi1rb0tsUmhxWVRPVndR?oc=5",
+   "source": "GoogleNews·观点网",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "98272adfaecf1678a99fa147960d9bd7deb33141",
+   "title": "长江存储高管变更_7x24快讯_新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBNWxHaWlvc3J4WGYzZzBIUi1ZNmJPZzlSekxyc0RLV1hzRTdmWG1wWUpuQVNZMW1iYjVRaUJwUXktWW8wb3FvMWJMYw?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "92270e38bef4d858091e3dc98a27e8859a8acb37",
+   "title": "长江存储高管变更",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hNWV2bGNDLTJoT3JUemVhQXZFaWFNaGRxcDVEOGl2cUhSWUhSdEcweko4Qk5qYy16TWJmcFdXOVFEeUtHeGJ0OHExSnF0WXh6YXlMU0RKR1MtTjRs?oc=5",
+   "source": "GoogleNews·www.caiwennews.com",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "ef576445cf292a656ceccb997034722c25bacf9b",
+   "title": "存储芯片一旦崩盘，不只三星慌，国产厂商长鑫、长存一样慌！",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2c2OTM5TEUwSy1CUURvejVLSFR1QkdQYWRheGhzLWVZSFBrcE12a01ld3ozYWYyZC1XMUhFWnV2SWgtRWRZUWJkeGRGeVAwV0VMaHU2UnEtVmZsWThFek9ZTUpGT3Y1S28wc1pHUzg2ZUVQNlNwSFVzUUpBb0MybVdIbnlnelBwWHBFVA?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
@@ -302,7 +509,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
@@ -450,7 +657,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
@@ -1262,7 +1469,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": [
     "长江存储"
@@ -1968,7 +2175,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
@@ -4468,7 +4675,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
@@ -8023,7 +8230,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "bt": 0,
    "co": []
   },
