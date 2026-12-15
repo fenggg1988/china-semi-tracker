@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 04:16:38",
- "count": 3317,
+ "updated": "2026-12-16 05:07:52",
+ "count": 3318,
  "items": [
   {
    "id": "acddc07adbf1a936dcbd924eda6f243ba6cacfb8",
@@ -83,6 +83,21 @@
    "last_seen": "2026-12-16",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "64b198506d190ffc124d14b991c283840d4ad186",
+   "title": "绕开EUV光刻机限制！长鑫存储4F2 DRAM架构突破：存储密度提高50%_大风号",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Kc2NQX0Y2eGlaNEx4bktqdEgwbDZzdzVMUlZSUlduaHd5d2lKUGtpbFNIeXRNbDlFWnRFZzE5b0l3Uy1mcmExQlpPcWg?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "277e54231204377f072647a68d2aad23f3654ce6",
@@ -4031,7 +4046,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "bt": 2,
    "co": [
     "中际旭创",
@@ -10023,7 +10038,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "bt": 0,
    "co": []
   },
@@ -10997,7 +11012,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-16",
    "bt": -1,
    "co": [
     "长江存储"
