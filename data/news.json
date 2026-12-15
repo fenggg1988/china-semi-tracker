@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 04:03:23",
- "count": 3316,
+ "updated": "2026-12-16 04:16:38",
+ "count": 3317,
  "items": [
   {
    "id": "acddc07adbf1a936dcbd924eda6f243ba6cacfb8",
@@ -70,6 +70,19 @@
    "co": [
     "长江存储"
    ]
+  },
+  {
+   "id": "276fd6419953a39dcf9fc67be2051f66df1ec3d4",
+   "title": "【时报财富资讯】2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；OpenAI发布GPT-6.3 Astra，提升机器人大脑强化机器人泛化能力",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hS0dGZ0pvS053TDJRLUVWRC1tWFgyZmpsbjhpajcwOTFWcUxjczFHYzJvWGVkWVIyOUNiQVlsMnFpMXRETlRwVm00T1VzVHQ3cW1NVTFR?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "logic",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "277e54231204377f072647a68d2aad23f3654ce6",
