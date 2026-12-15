@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 09:15:11",
- "count": 3273,
+ "updated": "2026-12-15 12:18:38",
+ "count": 3282,
  "items": [
   {
    "id": "79d290fbb98a221150df48d6c1fb18923732c013",
@@ -24,6 +24,34 @@
    "source": "GoogleNews·凤凰网",
    "domain": "optical_comm",
    "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "6dcdb67d73c44b4d444a5af676d0f2a8a9d632b5",
+   "title": "不只是光刻机！中芯国际联合创始人：中国芯片关键技术有望在2030年前突破",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wSGxNZ29LS19scGQ2SWdHaHpVamZJdHp2RHF1ZUUyS1NhQ3dYSXlMZ2I5eVdDWnUwOHlacnF3RUY3eDNiWl9iT1BHYlEybWpLWFVKQUZR?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "litho_machine",
+   "published": "2026-12-09",
+   "summary": "",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 2,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "0b38e5d89d66df7c543c4f159bed7980ea31cea2",
+   "title": "昇腾参与训练、深算四号发布，国产算力持续突破",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUzd6UXduQThXWDEyWkdlUzZCSDlpeXRneEswbHlYc1R5WGttbjlSVjhQSjc5a0ttZU5ja1hDMlpZUlB3cmp6Qk9UdDU1d1cwd1BVZlFIMjIxbFRoY3djOXlzcG9aa0trMHdNM0d5cldKMTRVX0pCOUpPSDdQR0FCSTRsbWh4d1Q1MjBrUA?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "logic",
+   "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
@@ -129,6 +157,105 @@
    "last_seen": "2026-12-15",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "23d65fd9608ef5bea4c4d0a6b469bdd252d7228c",
+   "title": "Origin Code Vortex EVO DDR5 内存模组上市：24GB×2 EXPO ULL 套条，5999 元",
+   "url": "https://www.ithome.com/1/041/918.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-15",
+   "summary": "IT之家 12 月 15 日消息，Origin Code 内存模组新品 Vortex EVO DDR5 现已上市。这一 24GB×2 套条符合 AMD EXPO ULL 规范，随附卡扣式三风扇散热模组，售价 5,999 元。Vortex EVO 基于“特挑”SK 海力士 24Gb M-Die DRAM，搭配 10 层低",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d5bb5e5d50d378a3f2e27d891648a472ff0b47c5",
+   "title": "多空辩论更新：茂莱光学调研弱化半导体标签，全年指引缺失成新分歧",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDV1RMalR6d1FDUFhWT0M2bURQeFdWS212emZCY2h4T3hQbnU5Vm85ZC1fWDBpR2l0THU1TTc5eFF6Y1VPUFdBMWxNOU5tMmpXaDVNa055OHRYbXpoSzhJb1dB?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optics",
+   "published": "2026-12-15",
+   "summary": "",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 0,
+   "co": [
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "97485476999fa4b81436a16f00550998f195fc14",
+   "title": "多空辩论更新：茂莱光学调研确认半导体为第一大下游，增收不增利分歧未解",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DQ1FfQ09fMW1ZOTJMejR6U2l5M0ZCN1BTRDYwRjFhRFVnbjNvU3pMYmNSdU5BUHhzRnV4a3VUMHlIRDJtQUJYam93bjBnRS1Cd2dMMWpJSlFBbDdiMWJjbm9B?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optics",
+   "published": "2026-12-15",
+   "summary": "",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 0,
+   "co": [
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "f98db7637e98519ea1e7b661b78714fe90b946f2",
+   "title": "IEEE批准1.6T以太网标准：AI集群互连带宽翻倍",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pZkZvS09TWWpnZzEtYjlHVXZxR0MwQVRoWDJXX3RoSnBCSHhHb2ZBNFN5VWtCaFlrczRZb3NzcUIxS29Td2llVlRZcXlYUQ?oc=5",
+   "source": "GoogleNews·EXPREVIEW",
+   "domain": "optical_comm",
+   "published": "2026-12-15",
+   "summary": "",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "efde00bec9a8ff448053ca30ae447699dc95baec",
+   "title": "长鑫强势崛起 美光3年前的噩梦恐再上演",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aYWs3Znc5bU5IcDNuQnc3bFYyVjZXTFN4b0E4blpHbWVBWVk3YjRObno4T3E0MTRRaTRid0VpVDN4ek10NENObDZDYk9QNk5RSDU4TENrREQ?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "memory",
+   "published": "2026-12-15",
+   "summary": "",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c8a76c880988f17c76d32f4136f042716f2e5d7b",
+   "title": "AI荣景隐忧浮现 美光面临存储器价格触顶与长鑫存储夹击",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSmpEVjBXRnFtLVZ1aVNGN1haTlZVVWZxT0RPb1YyRF9UQ0dobzN2c1NDeEN3bGJiR2ViNE9zZHVSbmxrYngyb0kydHJQZEJKS2Yyc3FMR2NfcWRidFpFejJCeWRMbkRZaVM5cEhQdEdQbUhlM1lPSG96NVk3ZTA2dzJxSUF4OVJYVVdSekRjeWtVcTA2TXRwcmNvVUZjcFhvVUJHakN3NDhvbWFvVUpJQg?oc=5",
+   "source": "GoogleNews·DIGITIMES",
+   "domain": "memory",
+   "published": "2026-12-15",
+   "summary": "",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "9f9cce165f97203784bbcc19521f26ed515396c1",
+   "title": "华为定制HBM方案曝光：4096个数据接口，五层混合键合",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EdDk4N2JRU0lGMUZyblFWZk5YWk9iSEt3ekV0MHRLUWozUVE5bE8wWlhncHBQZ29PVnQ0U1pRTXpqWHZBOW4zZDBWVjlwazBDZFhGYmV3?oc=5",
+   "source": "GoogleNews·news.qq.com",
+   "domain": "memory",
+   "published": "2026-11-26",
+   "summary": "",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "e13ebf45c95db34c781d2f805af3742a0d022059",
@@ -454,7 +581,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "bt": 0,
    "co": []
   },
@@ -1241,7 +1368,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "bt": 2,
    "co": [
     "容大感光"
@@ -4527,7 +4654,7 @@
    "published": "2026-12-08",
    "summary": "IT之家 12 月 8 日消息，MiniMax 正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "bt": 0,
    "co": [
     "华为"
@@ -10661,7 +10788,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-15",
    "bt": 0,
    "co": []
   },
@@ -13110,7 +13237,7 @@
    "published": "2026-11-25",
    "summary": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-15",
    "bt": 0,
    "co": [
     "华为"
@@ -39755,7 +39882,7 @@
    "published": "2026-10-16",
    "summary": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "bt": 2,
    "co": []
   },
