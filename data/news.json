@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 08:39:54",
- "count": 3326,
+ "updated": "2026-12-16 11:23:37",
+ "count": 3329,
  "items": [
   {
    "id": "acddc07adbf1a936dcbd924eda6f243ba6cacfb8",
@@ -111,6 +111,19 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "16be5ab0783e4a8f144fced16c167e814f5291fc",
+   "title": "国产化不足1%，只好进口“成熟”光刻机",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PQ3RVczhhUUsxemxsOEJyMjZrbVE0bkVYVkwtWjdwV2JDa2hyaEFya0NaRzctY1N1QUdVWlRBajBvbklXMTlBYlBuTWtZTVIwZjQ0czBVaWlMZXNZYkR2WFJCaEJ2UQ?oc=5",
+   "source": "GoogleNews·文学城",
+   "domain": "litho_machine",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "277e54231204377f072647a68d2aad23f3654ce6",
@@ -559,6 +572,32 @@
    "source": "GoogleNews·财联社电报",
    "domain": "memory",
    "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "94dca7eea0c726167d1cf6c048ab889d20af81bf",
+   "title": "硅光元年，国产芯片产业链机会来了？",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90U1BDMmw3Mm1jQ1ZjMHlZelMxN3ZySnRFZXliUU1lMWkyelduckEzSENwUHQwRFFpeVlDV2hzUTFFQ3dvVjZqMWZVNndyUQ?oc=5",
+   "source": "GoogleNews·36Kr",
+   "domain": "optical_comm",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2b4c13e2eaf0bc59bd3f8bf4af2df07681e25ddd",
+   "title": "硅光芯片股，今日申购",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aVWxYb2lKUU9QZ1o0Z0xtdG1kb0VwM2hmdlVCOFVKSnhNbnA4TmRMd3NhVDh3akhrSUJNMEREc2pidjgyNm13RzRJU3FINno4SkxGcVlUOE1WWTllZDZpWC1oU2VyZEVmVHlNRWtR?oc=5",
+   "source": "GoogleNews·中金在线",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
@@ -11567,7 +11606,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-16",
    "bt": 2,
    "co": []
   },
@@ -12256,7 +12295,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-16",
    "bt": -3,
    "co": []
   },
