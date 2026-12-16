@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 05:07:52",
- "count": 3318,
+ "updated": "2026-12-16 08:39:54",
+ "count": 3326,
  "items": [
   {
    "id": "acddc07adbf1a936dcbd924eda6f243ba6cacfb8",
@@ -23,6 +23,19 @@
    "domain": "optical_comm",
    "published": "2026-12-15",
    "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 4,
+   "co": []
+  },
+  {
+   "id": "53fe074e71279da5f71bf79bbb4578372a9ca4fe",
+   "title": "OpenAI自研AI芯片首次参加智能体推理测试 能效最高达英伟达最新旗舰17倍",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590958.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-16",
+   "summary": "12月16日，半导体研究机构SemiAnalysis当地时间12月15日在X上披露，OpenAI首次提交了自研AI推理芯片Jalapeño在智能体推理基准测试AgentX中的成绩。在运行Meta旗下8160亿参数的Muse Spark Open模型时，其在特定低延迟条件下的单位功耗吞吐量达到英伟达最新旗舰系统Vera ",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "bt": 4,
@@ -473,6 +486,86 @@
    "co": []
   },
   {
+   "id": "3307dddeabff3f0f8da3604c1b7e1d3f4703da12",
+   "title": "股市必读：茂莱光学新发布《关于“茂莱转债”预计满足赎回条件的提示性公告》",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fakptNzdvT0x0N2FHbXlSWVNsb1dJR1JDdC12UVp6YWJmVm5hTjF0TVlGVzJwYk5wdE1OUWM1dzNlcGQ2cVhIdmFLdDBrYzlNZ0dHUQ?oc=5",
+   "source": "GoogleNews·富途牛牛",
+   "domain": "optics",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": [
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "7ab9ffc535c541a1378c7f4f546ede288649a9fc",
+   "title": "超声电子12月15日回应光模块话题：800G、1.6T光模块配套PCB仍在研究跟进中_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iX1VwVlFuVFNPYlpyWkJDQTJYczFMaGpDUWZtOTlMU1ZjdmExQkFTekN1QkZENk83RXB0bHlHS1JZMVlhYXVpUnpjNFV6SDVtOVJtdnhnOVBybmJDUG5pWmhR?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a85cce11e8359f3fb9b6b0a46f72f00946829cf4",
+   "title": "肉签来了！硅光集成芯片龙头今日申购丨打新早知道",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2V1MXZtcnI0V2hCVGE4R2dDNUlvZWY0ZDJxc2hRZ0stRTVIX3JOamoxLTNHZlQ2NGhYSjhxeVZ0ZlljRU83Rnl5RlJVWWtUc2czTlJjX3VtWDZ0c3UtUXhNNG1PODBTNDVxZGd5VlkxcldHY0dsaTNWR3U4TTRDeDh4empCM0pOTVpxeA?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8aefe5c180a36dce8b91924c463c4f9a520b31bc",
+   "title": "又一大肉签！硅光芯片龙头羲禾科技今日申购",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBUlRhUUxqMEo3bGJtZlBzWFhVLUNwYVN4OTU1S05QRWZlWnJtd3QyS0ZSR1lMVjhyQm4taGpuaXJseWFTSG1YNHJ5Yml5b0h0YUp0bEZ5eG91UUNLbzQ3eXFR?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5d80c75d1beea5d88dfa784c25808f6325ddab2b",
+   "title": "A股申购 | 羲禾科技(688815.SH)开启申购 系全球头部硅光集成芯片厂商",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByNTRYWFp1UU9abU1haHZCY3RUT2l3VTg2N290WlNZaFRIQ1VqaEVOVHZBbEk2ckJJUnJxR3RzZk4teWxuVjd6LUxQRWJFOFYtX0dHb0JnRFh1NldQMjVidW9n?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c153834aa6f1c5c75a0a274b1f347a21dd02abe7",
+   "title": "全球存储市场Q3季报出炉：DRAM持续爆发式增长，NAND市场格局生变",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1BbmFFYWZUTGV0OFRHTkZKSFk2ZGJkRjVLLUMwN2RjaXhuY1htZnhLM0ZjcEQ1QUxaOVE3eUpkVmhORlZZcGc?oc=5",
+   "source": "GoogleNews·财联社电报",
+   "domain": "memory",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "02904699b9d5f2066dbba47536d4d876d725a7e9",
    "title": "用钻石给AI芯片降温 美国初创公司Kara获820万美元融资",
    "url": "https://www.cnbeta.com.tw/articles/tech/1590872.htm",
@@ -480,6 +573,19 @@
    "domain": "logic",
    "published": "2026-12-15",
    "summary": "据科技媒体TechCrunch报道，美国初创公司Kara宣布完成820万美元种子轮融资，由Initialized Capital领投，知名创业投资人保罗·格雷厄姆（Paul Graham）等参与投资。该公司试图利用人造钻石解决AI芯片面临的散热难题。 阅读全文",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "d6fdae7a4995127a7343428ece3767dc6c94b274",
+   "title": "又一高价股明日打新！硅光芯片龙头羲禾科技发行价88.70元/股，募资额较原计划超出8亿元，去年营收4.61亿扭亏大赚1.76亿",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ydm94T2hwNGpleGlsbkRTblItbTNPdWVPV3ExejBURHZRU0FMOURPR1g1Yl9OblVoNV9oWTdBZ2pPUG1HU0lNLXpaWVY3SUNj?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "optical_comm",
+   "published": "2026-12-15",
+   "summary": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "bt": -3,
@@ -1743,7 +1849,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "bt": 0,
    "co": []
   },
@@ -5150,7 +5256,7 @@
    "published": "2026-12-08",
    "summary": "IT之家 12 月 8 日消息，MiniMax 正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "bt": 0,
    "co": [
     "华为"
@@ -9958,7 +10064,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -12271,7 +12377,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-16",
    "bt": 0,
    "co": []
   },
@@ -42928,7 +43034,7 @@
    "published": "2026-09-28",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "bt": 0,
    "co": []
   },
