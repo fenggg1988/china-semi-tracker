@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 20:08:20",
- "count": 3351,
+ "updated": "2026-12-16 20:19:57",
+ "count": 3353,
  "items": [
   {
    "id": "acddc07adbf1a936dcbd924eda6f243ba6cacfb8",
@@ -882,6 +882,36 @@
    "last_seen": "2026-12-16",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "61fb9396a78bfb7d67d72c115193767095c1db6c",
+   "title": "工信部公开征求 Rust 编码规则行业标准报批意见，华为、统信、麒麟等参与起草",
+   "url": "https://www.ithome.com/1/043/090.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-16",
+   "summary": "IT之家 12 月 16 日消息，工信部于 12 月 11 日发布公示，宣布《信息技术程序设计语言 Rust 编码规则》等 8 项电子行业标准完成编制，自当日起公开征求报批意见，公示期至 2027 年 1 月 9 日。报批稿显示，该标准由全国信息技术标准化技术委员会（SAC / TC28）提出并归口，起草单位包括华为技",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "ff46103460ddc48e41df5fd3acdcba55965cb645",
+   "title": "是时候重估中芯国际了",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhazBlLVJfamEzdUtLWlNPTjFHWlVmMTd6M0JhN3d6VXpLOWJvYXlOV1BtbTNlQnBQWTZteElORlVlSmxQZVN2TTd5aUhfN2JMUEpR?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "logic",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
   },
   {
    "id": "02904699b9d5f2066dbba47536d4d876d725a7e9",
@@ -10749,7 +10779,7 @@
    "published": "2026-11-29",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-16",
    "bt": 2,
    "co": [
     "华为"
