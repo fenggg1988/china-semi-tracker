@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 20:07:01",
- "count": 3350,
+ "updated": "2026-12-16 20:08:20",
+ "count": 3351,
  "items": [
   {
    "id": "acddc07adbf1a936dcbd924eda6f243ba6cacfb8",
@@ -865,6 +865,19 @@
    "domain": "logic",
    "published": "2026-12-02",
    "summary": "",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "def004e27b9d95f66216e4ccbdaca311a2d230c5",
+   "title": "消息称 SK 海力士加入 12 英寸光罩 / 掩膜联盟，改善 High NA EUV 生产效率",
+   "url": "https://www.ithome.com/1/043/087.htm",
+   "source": "IT之家",
+   "domain": "litho_machine",
+   "published": "2026-12-16",
+   "summary": "IT之家 12 月 16 日消息，韩媒 THE ELEC 当地时间今日报道称，SK 海力士已正式加入 ASML 等企业共同牵头成立的 12 英寸（IT之家注：准确说是 12\" × 6\"）光罩 / 掩膜联盟，共同推进 High NA EUV 光刻系统生产效率的改进。半导体光刻领域长期使用 6\" × 6\" 光罩，这在光学系",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "bt": 0,
@@ -10917,7 +10930,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "bt": 0,
    "co": []
   },
@@ -12589,7 +12602,7 @@
    "published": "2026-11-26",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "bt": 6,
    "co": []
   },
