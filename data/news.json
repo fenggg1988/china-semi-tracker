@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 15:12:57",
- "count": 3443,
+ "updated": "2026-12-17 16:03:48",
+ "count": 3448,
  "items": [
   {
    "id": "6e1a598c4aebcef10a8949e02ffa118f142a3cfd",
@@ -106,6 +106,19 @@
    "source": "GoogleNews·财富号",
    "domain": "optical_comm",
    "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "f384cd22150123dc85a2ef2b85f41fa05338118e",
+   "title": "昇腾超节点交付 上游HBM与先进制程才是隐藏约束",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sTTQ0YkFfbzFzMnU4Q1FGX3UzTHpPeEVneldlc2I3MXdPUmFCRW1BWHM2Rk5vdENKbm5GdTJGRC1RcTJTNTN0eEZVaXh0Z2VPOEtyZTEyNDdFa2V2Z1BLUQ?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "logic",
+   "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
@@ -1081,6 +1094,60 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "ad2b9ab92a61b21c67e62088b51e3d756aa269c3",
+   "title": "存储龙头绑定算力！近23亿元入股中兴通讯，长鑫投资版图扩张",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONUhvS3ItMFpSOU1HNm1GQzhTOHhsQktqd1I4MTlkbTVwR0tncE9sT0tTV1ZTVU9GMHZJMktrRUpiZEdLZXIyY2dHcTBQOW9kak5hTHdpNjlhWDgyc3ZSd1IzT2tLTWpxR3ZzY25VTkJMNTR0X2hybkZqS2ZLeS1BYU5STzl4SmNHVG9jZg?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "46e641f805d3a8b2d72fe0264dfd090e5e0060e2",
+   "title": "中兴通讯引入长鑫存储作为战略投资者 募资约26.4亿港元投入算力研发",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54N2laWVZuZW9DdUFyTHY4WnRJRUFkSGxYQXRraVFlWkZ1S1ZhYllGQURjZlVXbEFPU1NjVF9Dd2tXYkpfakYybkU4TUF6MXQ2MkE?oc=5",
+   "source": "GoogleNews·C114通信网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "08d842f35212046e53d56124baaa6ae820e0b70f",
+   "title": "一图解码：长鑫入股中兴——存储×算力，从买卖到股东",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SbzEtWkZ5LWtZREE5a1pnMGJYZXZxSFpCSWRlckJraXFBRERsblE2bWx1YVZYUWhld3I3VFg1WnRLTS0wN1g4VHdzYm9nU3FMRFBHSkx5aW1DQUlSMzQzOFdjZjVtZmhGWXk0?oc=5",
+   "source": "GoogleNews·财华智库网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b3d6465badee641c815f16200b7f077c78d40439",
+   "title": "存储厂商入股通信企业，26 亿港元押注算力研发|中兴通讯|长鑫科技|算力产品_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YQ0JjMG9yZll0QUJtU1ZqbnhnYlBwek9qUzRtYU5iRFJZVE9KQ1Zmc2pFU2FnNURLV1NhWlVXWC1vNzJLcm9Ud19aV2Z6dHBqakxLZWhpelZicDFHMVpHMEczaw?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "7fb23d122c363f2f1c7cd8eef51d60eca0dc4040",
@@ -6665,7 +6732,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": []
   },
@@ -7820,7 +7887,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -8485,7 +8552,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -9131,7 +9198,7 @@
    "published": "2026-12-04",
    "summary": "IT之家 12 月 4 日消息，Counterpoint Research 今日发布《2026 年第三季度全球存储市场追踪报告》，三星（Samsung）以 24% 的比特出货量份额继续领跑，SK 海力士（SK hynix）以 21% 紧随其后。长江存储连续两个季度位居第三，市场份额为 16%，较去年同期提升近 4 个百",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": [
     "长江存储"
@@ -10867,7 +10934,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": []
   },
@@ -14323,7 +14390,7 @@
    "published": "2026-11-28",
    "summary": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
