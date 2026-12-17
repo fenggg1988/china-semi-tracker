@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 16:03:48",
- "count": 3448,
+ "updated": "2026-12-17 22:49:45",
+ "count": 3468,
  "items": [
   {
    "id": "6e1a598c4aebcef10a8949e02ffa118f142a3cfd",
@@ -119,6 +119,19 @@
    "source": "GoogleNews·同花顺财经",
    "domain": "logic",
    "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "16f87b0b47f47807a95e0b6aa3e0441fda2fce1f",
+   "title": "从第一性原理出发，昇腾的本质是NPU芯片！昇腾未来五年能否实现10倍增长，取决于关键物料、先进制程、底层装备",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNU0RVa0RjZXlQTTJiZEpTZ3dSaDhyWVVwMUk2YVk4a25Bb3BpeXM5aFVzNFFxYlU2NHdSdkdhRmFiTl9PQXpBXzJCMVBSc1dweVAxNHR3d2Z3Wi1SX3lWNW9VeXItcFlRWkxnX2tidWRCcTVCcTNGWDQwM0pEWE9CbHh5cF9fMlJoYkdfZ2N3NUZyNmVTR3JpY1dzbng3ejlzWXBBN20yMUw2bU5KVkphekZocDVTY3Y3UXFWd2dPZnRscDlrcm9BT3kwMktkVkRJRWtSQUttZFBEa2F6WnNVS2xJYXdpX0ZZbjBIaUVYVVp0ZkVaRXBRaVpQVk9mNDA?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "logic",
+   "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
@@ -1141,6 +1154,261 @@
    "title": "存储厂商入股通信企业，26 亿港元押注算力研发|中兴通讯|长鑫科技|算力产品_新浪新闻",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YQ0JjMG9yZll0QUJtU1ZqbnhnYlBwek9qUzRtYU5iRFJZVE9KQ1Zmc2pFU2FnNURLV1NhWlVXWC1vNzJLcm9Ud19aV2Z6dHBqakxLZWhpelZicDFHMVpHMEczaw?oc=5",
    "source": "GoogleNews·手机新浪网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c7ef2143427ec4230f54a1bf143f4ac02ec777ca",
+   "title": "【IC风云榜候选企业146】深耕端侧大模型算力赛道 智辰半导体释放边缘AI芯片成长势能",
+   "url": "https://www.laoyaoba.com/n/1157553",
+   "source": "集微网",
+   "domain": "logic",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fee53fef33c8565d6c8d1045c47469e10f3c3a04",
+   "title": "哈苏发布 3.19 万元 XCD 1,7/65E 定焦镜头：f/1.7 大光圈，等效 50mm",
+   "url": "https://www.ithome.com/1/043/737.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-17",
+   "summary": "IT之家 12 月 17 日消息，哈苏今日发布了 XCD 1,7/65E 大光圈标准定焦镜头，售价 3.19 万元。该镜头采用 65mm 焦距设计，等效 35mm 全画幅约 50mm 视角，最大光圈为 f/1.7，适用于人像、人文纪实、暗光及静物摄影。据哈苏介绍，XCD 1,7/65E 是 E 系列镜头，首次在 XCD",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ff00071d5a9a4d6d56259d49062ba0700f993459",
+   "title": "明年或超 5000 万新手机用上“二手芯”，曝部分厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围",
+   "url": "https://www.ithome.com/1/043/715.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "IT之家 12 月 17 日消息，据 21 世纪经济报道，新手机未拆封，内部存储芯片却可能已在旧手机上使用过。随着 AI 数据中心建设加速，HBM、DRAM 需求持续增长，存储厂商将先进产能优先投向服务器和 AI 应用，通用内存供应趋紧、价格上行。为控制物料成本、缓解供应风险，部分手机厂商开始把从废旧主板拆下的回收存储",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ae832562792058650e25f6edafda6c8ec453121c",
+   "title": "威刚 CES 2027 将展示 KV Cache 卸载方案：让 GPU 显存、DRAM 与 SSD 协同调度，AI 部署成本砍半",
+   "url": "https://www.ithome.com/1/043/676.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "IT之家 12 月 17 日消息，威刚科技宣布将参加 CES 2027 国际消费电子展，并公布多项 AI 及存储领域的展示计划。首先，威刚旗下 TRUSTA 将展出升级版 AI Scaler Toolkit 技术，通过 GPU 显存、DRAM 与 SSD 协同调度，以及 KV Cache 卸载技术，缓解本地部署大语言模",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2aba8dfd888d69385fbf56ca5116b3e2d364c0e0",
+   "title": "手机主频再破纪录：曝三星 Galaxy S27 系列将用 5.1GHz 骁龙芯片",
+   "url": "https://www.ithome.com/1/043/651.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-17",
+   "summary": "IT之家 12 月 17 日消息，消息源 @i冰宇宙 今天（12 月 17 日）发布博文，爆料称在 Galaxy S27 系列旗舰手机上，三星将为其装备高通第六代骁龙 8 超级至尊版 for Galaxy 芯片，主频达到 5.1GHz。IT之家附上微博内容如下：已独家确认，三星 Galaxy S27 系列搭载的骁龙 8",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "cbac614ec6953331dc2177cae54d8dbfd8a009c2",
+   "title": "中芯国际表示最新工艺“超越了英特尔”，审视其性能仍存在明显的局限",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWlvREN1YW5GcndreVQ4QmlXOVE1Z2hwV1ZBckxKakdXUndaSVVJUzdITkFXbGR6cUVsMjdraXBacFJoVXBNUzhCdVc2ZjJya0tSQ1ZpMmQ3dWxiVkhXb1FXUDJGb19BYmVBTVJhZkxnQm9BWWNfc2lpQmg4N2t5QTFMLVUtMkQzU0VZZkdB?oc=5",
+   "source": "GoogleNews·朝鮮日報中文版",
+   "domain": "logic",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "f15e27b604611079a945d586859a95f28705b218",
+   "title": "2026年全球超表面光学芯片市场规模锁定1.4亿美元",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaEdUbG9GUGZwLXJybC1jbmZWdDRjOXM4c3l5Rl9RVS1ITEoxT1p4aTBrSklZWEVZSVlVUUJQRGJBd0ExS215bXMwZDZlUWphb1NVSUNyMFZKRlZ4cFVGQlF5YVV6VWE5akJGcVlnNUw0RWdqVWtBdWRnVk9xYUhTcVNvVVNHRjQ?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "optics",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "53b87ec66c81e8d2c84ddff4f88d6066293c4f39",
+   "title": "【热点】红板科技：800G及1.6T高速光模块PCB已批量供货",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0WkhMLXdETVBBZ19QUkNaTGJlYlVMTDlrYjJEbVJBNFFqS1M5bVU0cThxZFY0MmJYN2pDdktsQzhxSG5KeGZYY0h5T0hyRXZwME13?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "optical_comm",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fb005d79a76d7e5d4f1e2699d86b971f6637b150",
+   "title": "独立第三方硅光芯片龙头羲禾科技启动招股 硅光“卖铲人”迈向资本市场新阶段",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XMHJDMXNSQ1lHZU1WeUM0Y1VnRG43cENUY1lfeEYtRG91UTJQTEVEdVA1NEZHcmhoeHdsQnhzcEoycE8tZVF2eHJwVFJvZ1RLQ3Qw?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "optical_comm",
+   "published": "2026-12-15",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8a2d78ddf2c1f868e4159b002aea1e6b0ac097c7",
+   "title": "又一科创板IPO网上中签结果出炉！AI硅光芯片厂商羲禾科技超募10.57亿元",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RQ25EMEI0bEdlNjk0UGJUMGxrY1hJYnd1cVdYYWYzd1BoNVJyX1Yyb0hrbk9qckh4TWVSdTZ2cTlramVYRkJVOWVCYmRrQ3ZKcldRZlo4dzhSTW9nckZDalhuVExMQQ?oc=5",
+   "source": "GoogleNews·www.mrjjxw.com",
+   "domain": "optical_comm",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2cf6e2e08a0e31ddf99a41d3680d1f0ba5d40b2c",
+   "title": "致态与张雪机车达成全球战略合作，长江存储旗下品牌加码赛事营销",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuSDlka0ZxZHpQdnFKdzJEZm9UeXZOYlBiSEZYQl9mVENWUEZlYmlNMk9TVjVLODFUMXV2TWwybzdLTTRsQUVjOW5uNm9rcDBxTkpZYkxDSHdHY3ZD?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "b71aaa2aa07d768b8e2a2a6595af1398e4001d39",
+   "title": "张雪官宣与长江存储子品牌达成冠名合作",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFJqTzZXYkp6VTN1OEUzVGU5Wkw5eGpWMDJYYk45ODBLUloybWFudUxncklFaXFER3YxYmE4aUtEU05kM2NPU0NMbGdhRjFYbzMySTltVHo4Vmt2cVFOcUszSUxMVnBfbGktakdBSkpXS2w2SWM5OU9xdVlTeWNBb3hKOGdreFBu?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "d64c6ec5e2a4bc695f57ac72653b03569ee6b4cc",
+   "title": "“面对中国追赶，NAND闪存市场已经完了吗？”……只有一半属实的原因 [半导体Plus]",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zcy1YWjUyZl9kRjhPVEo1ZEd1cnZ2TUNPaDI4N2FHTFdzWTA1ZW1ZM0RDWEdMY29Vam1YUDE2dWh2RlRGa3Y3NUZkWFI2ZnR0Q2c4?oc=5",
+   "source": "GoogleNews·매일경제",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "aa0aef97bba06053835fd9936002e5a8060b0102",
+   "title": "长鑫22.66亿元入股中兴通讯",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwcDA3R1FLMUtsTnp6Z0M1dnlEYTRncC1JaXRTY1RMOE9haklKM3pad0VTVTFCTFdCSHNreENuUEdZWnpMbmxQYkhBQ3VQa2NROUJaMWZSZ3o1dkFRdXdaTQ?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "160d95048b789019adc5a6870f8d620306bd3cac",
+   "title": "中兴参投长鑫IPO后，长鑫拟斥26亿港元反向入股",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nMkRHd1pGOFd5S2RxS1RrNlpVbUpubFNLV1NsdzFiSHZYZHpUazIxMWtvV003Nk40QkpXbnJUQWJEQ0pqVXdFbjgzNERZa1BJNy0zbHBpeUZUUnhKUFlOYk5MWjk?oc=5",
+   "source": "GoogleNews·新京报",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9c2259b80c3cdcbc5a309bdb4b5bd448290c2f9e",
+   "title": "长鑫科技战略入股中兴通讯 H 股",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40TjZBdnlQRkJsSE5wWkp3Rk02VWpxWldma2NYanZ4Z3hTclRrVzlWU1QxM1VfTy1fNHVjMi1RTE43S3BQeXlzMnJaU3ljZ3RHcU9R?oc=5",
+   "source": "GoogleNews·经理人网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4cc12e1f9dc0c7b808bca4daf91b1306676ffb54",
+   "title": "OR｜或者 | 长鑫的23 亿，投给中兴的算力",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE81MG5RTVpIcURmSzdUQWo2RVRpajR0aFU4WWV6dVJXMGhtanFlSUdXMklNOGxfS3FLb285UzlpVUxCN1Ja?oc=5",
+   "source": "GoogleNews·www.or100.cc",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2612faf84c547286deb709446cce7cae4f9c97a9",
+   "title": "中兴通讯(00763.HK)向长鑫存储技术(香港)发行新H股 筹26.44亿港元",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6c19pNjlYQmxrZjFFcHg1b3M1MHEwVUVLdnFBUjg4UEpJd1UxRU1DYVNIVk9nM2ZDOHdRd3dTeVMxQ3RyLW9aSE83SnFCTk9GVmp4TlZJNXpVWWx3aENDOEhvcUFLeG9uOGhz?oc=5",
+   "source": "GoogleNews·财华智库网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "3f7d27060cfca32dbb41e43b1565d1559a9bd1d2",
+   "title": "长鑫26.44亿港元入股中兴通讯，募资全部投向算力研发",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSFVEMzBCdVlaNWVlaXRJeUFQU292S1FjOWIzeHRnVWp3aXBPcXl0R0RlazBCM0JpWjR6VlNCb01kM01CU3VqbmJORjRYQVZSMEVlS2EtaFJVRGV4QmR4M3hqRFBBY01DZmlOYWpuaUgtb3Z6UUp5Z3J0SUk5Z3V2cnk2eW9JYWxxemNVNQ?oc=5",
+   "source": "GoogleNews·Sohu",
    "domain": "memory",
    "published": "2026-12-17",
    "summary": "",
@@ -2259,7 +2527,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "bt": 4,
    "co": [
     "天数智芯"
@@ -3466,7 +3734,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -6857,7 +7125,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": [
     "长江存储"
@@ -6887,7 +7155,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": [
     "长江存储"
@@ -6982,7 +7250,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -7377,7 +7645,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -7658,7 +7926,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -7768,7 +8036,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": []
   },
@@ -8433,7 +8701,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -9172,7 +9440,7 @@
    "published": "2026-12-05",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "bt": 4,
    "co": []
   },
@@ -9278,7 +9546,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": [
     "长江存储"
@@ -9338,7 +9606,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": [
     "长江存储"
@@ -11479,7 +11747,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -11790,7 +12058,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -21638,7 +21906,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": [
     "中芯国际"
