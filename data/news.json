@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 14:49:01",
- "count": 3432,
+ "updated": "2026-12-17 14:55:06",
+ "count": 3434,
  "items": [
   {
    "id": "6e1a598c4aebcef10a8949e02ffa118f142a3cfd",
@@ -947,6 +947,32 @@
    "co": [
     "沐曦"
    ]
+  },
+  {
+   "id": "bdd89dc6a6553a8348cc0c3908650b35814f636f",
+   "title": "羲禾科技上市分析：硅光“卖铲人”的高增长与高集中度隐忧",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ONy1SU3hHTmU3czBHRUNTaVlvQ1hKcHFlZ1ZvXy1lMExsY25VQWVzOEg2enN6X21PZmJLWkR3TnNlVlpBOUNBN0dEclphQjNE?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "59ab371e290051d2e6ca23d248bdd02681f1ef57",
+   "title": "长鑫科技子公司拟入股中兴通讯，募资投向算力研发",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRbzJjMTNtOGhUQ3FPZG5XZTRPYUNobGh4c0VqVlE5RmphRDhXd05lSmhzZFpwNlFLQmwzbnc3bGF5UTl1eEVwZVprT3JzaUVhblJB?oc=5",
+   "source": "GoogleNews·iheima",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "7fb23d122c363f2f1c7cd8eef51d60eca0dc4040",
@@ -3447,7 +3473,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "bt": 2,
    "co": []
   },
