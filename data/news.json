@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 14:30:20",
- "count": 3426,
+ "updated": "2026-12-17 14:46:37",
+ "count": 3430,
  "items": [
   {
    "id": "6e1a598c4aebcef10a8949e02ffa118f142a3cfd",
@@ -98,6 +98,19 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "0efbdf7bd0cda10acf4d240f4b3b1ef714282462",
+   "title": "野村最新研判：中国AI机会来了！未来两年，国产替代成核心主线，1.6T光模块需求持续爆发，PCB",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YNWk2eGxhZFgyclZOZXpBSmw0c3ZjZEJQQjc2bmV4alFhb080YjJwS0lKVFVtWlROS2hPeC1zeDFJcEdvM1FvbTJIMHNBTFUtY0JKMDhFQWlyT2x5NG9qM2RXdmlqU2h2d3RZ?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "optical_comm",
+   "published": "2026-12-02",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "9c355fd1e9038f2601e1cf907094792475c8bfb2",
@@ -860,6 +873,47 @@
    "source": "GoogleNews·腾讯云",
    "domain": "logic",
    "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "18b9588d45f70997c345ee73b98df4eef21ac246",
+   "title": "12.15早评：张江高科（光刻机）",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcF9xSm1PQmJKYXRMZXNFYlVXcXNfSXJDUzVhOHFUNF9jTnJja1RpbTV1cE8wSTNFdGRpeG15VVlqM2lvVE9uOURVbmgzUWtXUXZLaUJ2ZERJTzhZX1J0WjFVQUh6SWM2VjFqZ19XTzhqVlFNODlVV010WWdBZkZLZWN4TFc4TmtxMFdlZHkwMC1ZOXRDUnhjb0s0TzJxOHN6QXc4QWRnWUcwYWFBeU9vX3F5eTdEc3BuN3Joc2JFVG14bkNCcHR4T2dwcUI1Vng0Q01iVnFYcWg4R1JUV3pzVS1YN0ZSclVjWDlScnJiRGstVWpiOWwtMk1B?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "litho_machine",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "30ab143e701fa6b0e8d999c61a0eb57fce534430",
+   "title": "长江存储致态牛皮，YYDS，张雪机车值得赞助[坏笑]👏 ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ibl9OUWtzNzRfTWFGZzc4SDJXTURaRF84dlkxWVRRRUpkalZ6SHZxLTNrTERkOFZaOVQ0WHBwZjFGRW9GZ2xQU0NEZU5WNUhYUWNBTzZsZThnSFVIbXFrVmliWQ?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "2cdd6203e87c911f971bff53949b8707b58421a2",
+   "title": "海外算力供给收紧，国产HBM方案披露，科创创业人工智能ETF永赢（159141）布局算力产业链",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0JSckdsRWI1enYtTzdLTW9BU1F6VTJmUGpRNXBkckpxNHhnQnZrZDV0anV6MFkzaUZqY2NMaVBkMzBBWWlkN3ZHcVZBbmVTWWNSY3o4bjhFUjRQQTdUOWFqdG10RGl3T1JaQzNiS240LWVFN2dOYVFHdnZHTVRkdm13QnJ5YkRNTkN2Uk94QQ?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "memory",
+   "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
@@ -7888,7 +7942,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -12524,7 +12578,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-17",
    "bt": -3,
    "co": []
   },
@@ -13183,7 +13237,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
@@ -13328,7 +13382,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
