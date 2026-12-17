@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 03:07:38",
- "count": 3480,
+ "updated": "2026-12-18 03:17:56",
+ "count": 3482,
  "items": [
   {
    "id": "6f69ec9cda7b4e4077e93a320d9f9a578f10eaaf",
@@ -148,6 +148,34 @@
    "co": []
   },
   {
+   "id": "2a45a62d66d65a4acc34ec8c6e752bd0de1468d3",
+   "title": "零售DDR5价格持续上涨 服务器内存现货价却大幅回落",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591284.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "近几个月来，关于DRAM内存价格的报道出现了相互矛盾的说法，这并非没有原因。一方面，有报告指出DDR5价格仍在攀升；另一方面，也有迹象显示部分领域的价格已经开始下跌。这种分歧的关键，在于服务器内存与消费级零售内存所处的市场环节并不相同。 阅读全文",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c2637a482dc798e9da1ba7de0318e9a18c21210f",
+   "title": "三星、SK海力士被曝与长江存储达成Xtacking专利交叉授权",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DMkxjc3JEYzNJRUU4N3lvcmVwcjdBQ3JkRXppNGlMdkNhaldGOXNPYVdjRFZyOWRObE01RGYwaVpUVVpISkltZG53bU1EM2xtTEIzbVl3?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "memory",
+   "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
    "id": "82f41385b2d4c4bde01f31975c99a45c5070cc97",
    "title": "爆买长鑫科技之后 A股知名“牛散夫妻档”又大买沐曦股份 两笔持仓市值已达12亿元",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGE0VS02RnF2SzBFOWlHRE5wM3pTQkp1eU90THRNRF81enpuTV9WVkQ5UEYwU1lXU081dnlmSDJSaXNWbUZQVjJBQVFqUzNmNEdSQW9xdURxZWw5d2F2cFI2SkhkaWswQldPNjk1V3FsaHZETzQ0aW96QTBGUTRwSG13?oc=5",
@@ -253,7 +281,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 2,
    "co": [
     "华为"
@@ -1331,7 +1359,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -1545,7 +1573,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -1614,7 +1642,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": -3,
    "co": [
     "兆易创新"
@@ -2391,7 +2419,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -4897,7 +4925,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -9841,7 +9869,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 2,
    "co": [
     "长江存储"
@@ -10127,7 +10155,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -10520,7 +10548,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -11020,7 +11048,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -13164,7 +13192,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": -1,
    "co": []
   },
@@ -17775,7 +17803,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -22066,7 +22094,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -44140,7 +44168,7 @@
    "published": "2026-11-04",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 2,
    "co": []
   },
@@ -44838,7 +44866,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
