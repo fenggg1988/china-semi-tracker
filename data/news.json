@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 14:46:37",
- "count": 3430,
+ "updated": "2026-12-17 14:49:01",
+ "count": 3432,
  "items": [
   {
    "id": "6e1a598c4aebcef10a8949e02ffa118f142a3cfd",
@@ -921,6 +921,34 @@
    "co": []
   },
   {
+   "id": "2d0f3b4306e1d1121dfb2373f22177c06a0d6a23",
+   "title": "爆买百台光刻机？曝马斯克Terafab 晶圆厂拟向阿斯麦下达400 亿美元订单- 产业链",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfZHQxNDhhc1hnWVRqalk0aXNDUDBRX2dYQmtXaTRIUUF6MkJhOFlMTEdKbDM0aVAzSDZucWVtclJjQUx1ZWdWdkcwZUE3Q3VHYnc4NzBmSQ?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2779fc4e11a05d7dc7f4fd96c8452a49b05136c5",
+   "title": "女装品牌老板夫妇跻身沐曦股份前十大股东，同时持仓长鑫科技",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaMVhEZmNBdVFlU21xcFRCb05kVFIxVVhPLTV5bWRiaU5laFFVbWVGWUxHMU5EV3p2NTZZbVdWdTJjcDNhWmc?oc=5",
+   "source": "GoogleNews·财联社电报",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "沐曦"
+   ]
+  },
+  {
    "id": "7fb23d122c363f2f1c7cd8eef51d60eca0dc4040",
    "title": "一个月两度出手！爆买长鑫科技之后，A股知名“牛散夫妻档”又大买688802，两笔持仓市值已达12亿元",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tdG8yMTJKZVUwUzNHS3JsdzZ5N1FoTVJCcXVBT3RwWVZOQVhFQU9Ya3dBQzZZeldVc3I5ck9pcmpPYVp0RzZVQldhanFOTnlNZ2ZzdnExY0xEc2pPYUxiV3NnNUN4UQ?oc=5",
@@ -1449,7 +1477,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -12118,7 +12146,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": [
     "华为"
