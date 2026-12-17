@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 14:56:26",
- "count": 3435,
+ "updated": "2026-12-17 15:12:57",
+ "count": 3443,
  "items": [
   {
    "id": "6e1a598c4aebcef10a8949e02ffa118f142a3cfd",
@@ -988,6 +988,101 @@
    "co": []
   },
   {
+   "id": "af82d4cdc450f3b9a5a6d95b24cf2c577aa52652",
+   "title": "NAND 价格回调传导至终端产品：BUFFALO 三十款移动固态硬盘降价多达 60.1%",
+   "url": "https://www.ithome.com/1/043/461.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "IT之家 12 月 17 日消息，日本企业 BUFFALO（巴法络）当地时间昨日宣布下调 30 款移动固态硬盘的价格，其中 18 款建议零售价产品降价 0.9~58.4%、12 款公开价格产品降价 7.0~60.1%。IT之家注意到，BUFFALO 今年早些时候多次上调了移动固态硬盘的价格：1 月 20 日对 53 款",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9c79b85d3220454b7fa0730e7e03b7e681a5644b",
+   "title": "韩国初创公司 Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
+   "url": "https://www.ithome.com/1/043/447.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-17",
+   "summary": "IT之家 12 月 17 日消息，韩国初创公司 Scouter Lab 将在明年 1 月的 CES 2027 上演示一款重 23.5g 的夹片式 AI 显示器，夹在有度数的眼镜上就能显示实时译文、字幕和导航指引。原型机采用透明屏幕，没有摄像头，用户轻声耳语也能操控。只要镜架适配，佩戴者就能直接夹上使用，无须更换镜片。S",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d5816b71369f351e62992dffd73a5c6440ec0f5e",
+   "title": "张雪机车与长江存储致态官宣合作，携手征战 W2RC、WSBK",
+   "url": "https://www.ithome.com/1/043/439.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "IT之家 12 月 17 日消息，长江存储旗下零售存储品牌“致态”今日宣布与张雪机车达成全球战略合作，双方将携手征战 2027-2029 年世界拉力锦标赛（W2RC）、世界超级摩托车锦标赛（WSBK）两大国际赛事。IT之家注意到，张雪机车创始人张雪今日透露，2027 年 1 月 9 日，由致态赞助的张雪机车达喀尔拉力赛",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "83019858e0da17577a5c4f83055b570737f99108",
+   "title": "长鑫拟斥资22.65亿元入股中兴通讯",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591194.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "中兴通讯日前发布公告，拟向长鑫科技旗下全资子公司长鑫存储技术（香港）有限公司发行约1.48亿股新H股，交易总金额约26.44亿港元（约合人民币22.65亿元）。根据公告，长鑫存储将以现金方式认购上述股份，认购价格为每股17.87港元（约合人民币15.31元）。 阅读全文",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d269f85b68bb7d896869f38911d7af7ffdfcca2a",
+   "title": "存储芯片告别普涨 部分型号价格跌回一年前",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591190.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "持续一年多的存储芯片普涨行情，正转向“现货先行调整、合约价格分化、消费端加速去库存”的新阶段。近日，证券时报记者实地探访深圳华强北电子世界、赛格广场发现，近期存储芯片现货价格已出现回落，部分型号价格甚至已跌回一年前水平。同时，机构数据显示，NAND Flash（闪存）合约价已出现下跌，DRAM（动态随机存取存储器，常称",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4be533dd65a32b75f0aa9cdf9695191f925d6398",
+   "title": "折价获长鑫23亿战投，中兴全砸向算力",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YRVVnU3ZxU0RjREktRE5udWNlWWZ5bGwzd0g5SlhNYmo3RGZSZzVNOEZCWWJzTjFWSGpMMU85akFUWnJmVXJuQUZyUmV3ZXluQXpsTHJJdnI3RUN3ZUFVX3VZYXc?oc=5",
+   "source": "GoogleNews·观察者网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a87f0664c9df60e83c84f0e9611a965727d78ba7",
+   "title": "中兴通讯（00763）反复升逾2% 花旗指向长鑫存储技术配股属策略性配售-证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByZnQtS0x0eHdUNUZyVE1xYWJYWHBjb25zWHpOZ3g5RkRHaU9yQlpFaE54eFpZVUtGVUVCa3RsSTY3d1Vmc0NJZWtzTkpkZDFkV1B3WWFwUUpfMk5qUEE?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
    "id": "7fb23d122c363f2f1c7cd8eef51d60eca0dc4040",
    "title": "一个月两度出手！爆买长鑫科技之后，A股知名“牛散夫妻档”又大买688802，两笔持仓市值已达12亿元",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tdG8yMTJKZVUwUzNHS3JsdzZ5N1FoTVJCcXVBT3RwWVZOQVhFQU9Ya3dBQzZZeldVc3I5ck9pcmpPYVp0RzZVQldhanFOTnlNZ2ZzdnExY0xEc2pPYUxiV3NnNUN4UQ?oc=5",
@@ -1029,6 +1124,19 @@
    "co": [
     "兆易创新"
    ]
+  },
+  {
+   "id": "2d6066d28901971649831f61704077be4c8054ed",
+   "title": "站回光里！光通信模块概念四连涨多股获融资客抢筹(名单)_证券要闻",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xeHhfaWFGTXFnQ2JBeTM4MVQ1emZqaHlERWZjTjU4eHVOOWVTVjBMNmY1VnoxN3VBenFSZGdRVGxYazladmtaUU1vbFVPQ2l5X1FVLU90bjFYQXVHY2hIa1oySDlWeHNQSHhGWndVcw?oc=5",
+   "source": "GoogleNews·中金在线",
+   "domain": "optical_comm",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "acddc07adbf1a936dcbd924eda6f243ba6cacfb8",
@@ -4553,7 +4661,7 @@
    "published": "2026-11-27",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-17",
    "bt": 0,
    "co": []
   },
