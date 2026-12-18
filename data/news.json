@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 15:43:16",
- "count": 3519,
+ "updated": "2026-12-18 22:34:17",
+ "count": 3539,
  "items": [
   {
    "id": "e7a64b25b875f70991ad1c92eea7e50078d2d26c",
@@ -21,6 +21,45 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YVUpjUzlWLXZsYkFJOFdaaFhJUmZFUlpXdTVHTmZ1cWRlclJxd0g3VFFjcDA4dlA3aE91QW03SWtDUGVWd0VwQ29wWko1aGd2dnlQNGdQalVvcVVx?oc=5",
    "source": "GoogleNews·电子工程专辑EE Times China",
    "domain": "litho_machine",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 4,
+   "co": []
+  },
+  {
+   "id": "3fd482aa45824045d935bd130ec71babb6bcade4",
+   "title": "三星LPDDR6手机内存明年底才登场 国产长鑫已量产商用",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591380.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "据TrendForce报道，三星电子透露，受内存成本影响，面向移动设备的LPDDR6内存预计将于2027年底推出，并在2028年底至2029年底逐步扩大生产规模。三星电子存储产品规划团队负责人Choi Jang-seok表示，由于成本压力，移动端向LPDDR6内存过渡的速度将慢于服务器市场。 阅读全文",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 4,
+   "co": []
+  },
+  {
+   "id": "cb8b851ea152edc117df28dfbe3170f979b98835",
+   "title": "【理事动态】光芯片行业扩产提速，格创东智以光芯片CIM支撑规模化量产",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rcFVWU3hGa1VyNWpmODNjT25XZzlZeDBkZjVmcWV3MEFTWHBOSS02SHo5cHRlMzV0clFZamdGbjZJTk1SRk5YWWg3YVR0Sk5zY05yRUxXNUZBbVJQalhhS01n?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 4,
+   "co": []
+  },
+  {
+   "id": "307a24fa0bd6b7ebd6a7ebb53275b8ca4a1b2daa",
+   "title": "海光深算四号送样 国产算力交付卡在HBM",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KU1ZVcC1GS0w1dVcyOEJIZndUdDdGT18yRWNuVHF5a1VwWXJ5NE5GRE5fOGdYSURUUmRLcTAtYzNLNGoyaUZxbmM0Z1RyRnliU3RDZ2d1WElCbVliS3JzbA?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "memory",
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
@@ -109,6 +148,19 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "149655d2c1ee85b8fefb636dc5d9bcfe950c4e8d",
+   "title": "HBM国产突破先锋，补强国产AI链最薄弱环节_公司研究_研报",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VOEIzeHBWZmdJVnlhZXBEYm8zdzhyVmhuRUJac2RmdTFFMUEwb1FTd1pfeDUxakRZY0RHc2NlTkJOTkZMZXFPcjJ0aWEwUHNqcHk4cDdVbi0tZWRjVXY4aGVn?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "6f69ec9cda7b4e4077e93a320d9f9a578f10eaaf",
@@ -630,6 +682,226 @@
    "domain": "optics",
    "published": "2026-12-18",
    "summary": "IT之家 12 月 18 日消息，腾龙 16-50mm F2.8 A 镜头于 2026 年 10 月发布，首批发布了佳能 RF 卡口与索尼 E 卡口版本，后续还发布了尼康 Z 卡口版本。腾龙昨日宣布，该镜头的富士 X 卡口版本正式开售，售价 2649 元。该镜头具备防滴构造与抗污涂层，内部采用 10 组 14 片光学结",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c28754e37aebf8c70eccb7a8bbb1fe079a696c71",
+   "title": "价格显著上涨：美光 2027 年 HBM 内存产能已全部售罄，价格与供货规模均已敲定",
+   "url": "https://www.ithome.com/1/044/252.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "IT之家 12 月 18 日消息，当地时间 12 月 17 日，美光科技在 2027 财年第一财季（2026 年 9 月 4 日～2026 年 12 月 3 日）财报文件及电话会上宣布，其 2027 日历年的高带宽内存（HBM）产能已全部售罄，且价格与供货规模均已敲定。美光 CEO 桑杰 · 梅赫罗特拉（Sanjay ",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "298ca383a8deb17f3a08509f011071536c0e7d11",
+   "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
+   "url": "https://www.ithome.com/1/044/249.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "IT之家 12 月 18 日消息，Counterpoint Research 韩国当地时间今日发布预测：三星电子有望在 2026 年赢回按收入计的 DRAM 内存市占第一位置，而长鑫存储的全年整体市占将达到 9%。SK 海力士 2025 年凭借 HBM 业务的强势表现，以 35% 压过三星电子的 24% 首度拿下 DR",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0680e7ac0d3caec718abbb51135879920e20d4ba",
+   "title": "美国财长认为可以通过向中国出售性能相对较低的AI芯片赚取利润以支持后续研发",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591366.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "据报道，美国财政部长斯科特·贝森特近日在迈阿密举行的美国商业论坛上表示，美国可以通过向中国出售性能相对较低的AI芯片，将所得利润重新投入更先进芯片的研发，从而维持自身的技术领先优势。 阅读全文",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ab6bbc557bafa25eaec15fd13cbf92112e13e75c",
+   "title": "343台浸润式DUV，主力机落后海外10年，中国光刻机家底很清楚了",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yZDdYbjJTaVd0bkpGb3Fpd3hvT0lhY3ZZanQ0WGxJZEdlR29BWnUxYTZfWVRUWm1kTGZyMFdCYnh4TFlUNVVVWUVKVm1iOXpyemNV?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "litho_machine",
+   "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b1d008a2c581894bcb4b21c5ac42ff0299bc7fa2",
+   "title": "这台光刻机，凭啥值28亿？",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcXlQVmNyd3k3b0EzRlZwWWEwUFAxSHZtSy1fZjRKV2IyVWtxR0xiODkzbnlHRkYyWFNueDlla25UOEVUZGhmQTBwMWZLSHppYmFjWlRnOW84bmE3VGc1N2lleFIxdDdMRW9pNXl1LVkwSW1YU2VweWdaeXY4VkF6aHlEb3VPOFc4cVBWQw?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "litho_machine",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e59cd622167ad7c0be80cd0b3bf4c5f20eb20c38",
+   "title": "京东方背后的光刻胶供应商，启动IPO",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwV1d5SFJ4YWhMdmJWbUtQUFl0emNzTzUxRE9qRlJCUW1Ra2xfbmY3bnNDc2d4ZG9wWkJsNlc2LW81bVY1dkMxV1haeS1Mdw?oc=5",
+   "source": "GoogleNews·36氪",
+   "domain": "photoresist",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9d79307ec0fc7bc8bbcd7b52866afaa71475455f",
+   "title": "德龙激光：暂无开发生产光纤阵列单元（FAU）、光芯片等光通信元件相关计划",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iM0ZnbEFidlk0TmdjUGNfbXVUOGkwYlpLNGM0dDhNV2tMd19vTy1YZEFzUng2SllxUlN4MS1BRDNyMURsTmpIbGFYWE85S1B2aXRKY0lCT25rXzh2TmMtbk9R?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ab8afdaf369cc7a6d95b22385e6b7683c75379b0",
+   "title": "“肉签”潜力股来了？百亿硅光芯片黑马羲禾科技IPO超募58%，新易盛、立讯精密抢筹",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pc3hpQnVQc0JjVUc3d1FvTTBYUFlzUTAzcTVjbV9hc01CT01UVlUzYU13dEpjRFU3MDZpQm5VdFpYV0RRWV9yV2NyRmRfSzIwaXhVQlE1Yi1EMlQxU2ZJS09GTzYzd0dOVWRvUS13?oc=5",
+   "source": "GoogleNews·中金在线",
+   "domain": "optical_comm",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "新易盛"
+   ]
+  },
+  {
+   "id": "7e7978287767ab617b5758278d45515df4d71051",
+   "title": "专访英伟芯CEO聂辉：国产光引擎窗口期最多三年",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWRnR3JpSk92dTZleHk2OVZ5Ql9FZnFsWGpWWlZ0ejhFSmdlZEhnbGdxY1BKZ3ZReGlZX05ZdEVQcVYzbHZaM1pzcXhRNzY4UHlCTHlNQUNzNk1KUGtmMWEtVWdDcTdPbmk1Ykc0RW1lajh4VG5mUmZqR1JMdDBDWFhLT0R3c3c?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "optical_comm",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d427589686313cf15abb7e19de66495338709fe3",
+   "title": "高盛微升中芯国际H股目标价至157港元 维持买入评级",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vS1NTU0pZaXJDUkVfd1Mzc0ZjazZzc1VhYl9YSVJSQmdJWXRmTlIyRkxSaWZGYVl1U1h5ajktNXVvaGlCbEpWaXVLb2VvTHBLSzRKT0dvLXBxOGRWYnNLR0ZB?oc=5",
+   "source": "GoogleNews·观点网",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "9adce80d7c2ea3a52ae63143ba06b6bb0ca72d6e",
+   "title": "高盛：微升中芯国际目标价至157港元 AI需求支撑先进及成熟制程_7x24快讯_新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wOTNBcGU0VlgwenJxbC1IUm1ZenAzaHZGYU10OWNyMHVzb3ZzRmVaX3lPeW5ZRDFBbzFDRGNFU0NyVDg5SW9OVDNLSQ?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "59cc8ba6fe1a087c20068b4ff134cb9e152180bd",
+   "title": "高盛：微升中芯国际(00981)目标价至157港元 AI需求支撑先进及成熟制程_市场分析",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZYlVZVTB3MlZHbmRsbnE4blRWbmdhTTA2cDVQb0o1QW1xZHpoMU5QazM0Y3RDRGVaOEFXVXptX1gxdmNIMnVTYlNERTJWMnkzYUU1cWxEalJEa2h5dmFKbFFxMF9CVEtSZTNmYUkwdw?oc=5",
+   "source": "GoogleNews·中金在线",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "3b4b02d06e03059a2a80ea8588f428f188427b12",
+   "title": "高盛：微升中芯国际(00981.HK)目标价至157港元 AI需求支撑先进及成熟制程",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkotWjJRaUxpdGpieDV0M09CUmQ1dUFwQ1NMeWFnclp0MWxqQVhuMzRvbHk2N1FLUnNnNGd2eTExc1RLeHhGaFJkeGJ0M1N3VlNTZEdHcjBzTnFxTmxydTdkWG1DNTFfYTdzenprQWYzY1hwOTI3RUVOLUlmWDdrUDVIS25KWldDNjhLbw?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "e0ae36ab7fd775135630edbcc51c055a5b51794e",
+   "title": "全球DRAM市场重新洗牌！三星以38%份额有望重夺第一：长鑫存储市占率升至9%",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mdHYtaXlva1gxZWVjMDFwU1I5c3pQa0Z4M0hUaHZjRHMtMEJPVzNEWWluT0FycUZ3VzFQRUVtUG5WYnJFeWRydDB2cFpMeFZUeFN2Ym04dE0?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "bd48c90e7321a94de5235b38c0ce141e72747a5f",
+   "title": "“引战”万亿巨头长鑫科技，中兴通讯的算力新局成色几何？",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVngzbEVtRnJRenRDSnYxczZFSGloRWVMUnd6NHZSZUE1YVlkT09XdnA3UmZMRlAydHJwN2c3c2ROVGJaWkNCQ0pSTXZKSzRNMzFrTnBES0RMSWVwLTI1UGhPOEgwZ2VQZnRDZk1n?oc=5",
+   "source": "GoogleNews·中华网财经",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0d1e44fa5734330ac267f419d12ab644865944e4",
+   "title": "看懂MiniMax开源的MFlashKV：用国产SSD跑出99.3% HBM显存吞吐",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDTFBZQXVHRkdvNTk2ZjB6dElUQXg4N042NFBKVDRBRDBqSFhuU3IyaUpaN1VSYklzWndXdXlHT09XSmlkczRjWUhHdmVhYmZELVlLRjF3?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "bt": 0,
@@ -6436,7 +6708,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -11455,7 +11727,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -12358,7 +12630,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -40251,7 +40523,7 @@
    "published": "2026-10-05",
    "summary": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
