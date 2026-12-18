@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 14:04:13",
- "count": 3509,
+ "updated": "2026-12-18 14:18:56",
+ "count": 3513,
  "items": [
   {
    "id": "303e13ecf491bfc4b07cd76675cd1059d73c594d",
@@ -66,6 +66,21 @@
    "last_seen": "2026-12-18",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "c2ecbeb7dc7ab30462cc48a52372ea79883de75f",
+   "title": "新易盛：1.6T光模块已进入大规模放量阶段，NPO产品预计2027年批量出货",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zR0ZsZXdtNXBlUW13NWlreGR4WkxzOVBlZlh5MEl6Rl9CaERfMXkzTVVvTVptVVhkVFpHNm9KWk5jZy11VmlITkZXWQ?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "optical_comm",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 2,
+   "co": [
+    "新易盛"
+   ]
   },
   {
    "id": "6f69ec9cda7b4e4077e93a320d9f9a578f10eaaf",
@@ -506,6 +521,45 @@
    "source": "GoogleNews·雷达财经",
    "domain": "optical_comm",
    "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1770bc7c2da1fe81f094ff22b76d1974036e0a73",
+   "title": "马斯克拟采购上百台EUV光刻机，订单金额高达400亿美元- 产业链",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GSWgyWmJaaUtmZ19DRm1pa1lsVzNYMWV3dl9oYjVEc3NyUUNieHo2RklBLVhuR29KUFpmblRmemp3ZTBIOWh2eEhIZmFXdkE0bkFxNnRyMA?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "litho_machine",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8fb6d944cefe641e40db4cb9fcd132181b11e8af",
+   "title": "拆解DUV光刻机：卡在一套镜片上",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNmhoQ0gwYWdRZGlKOGE1d0R6ODBwUEphSjBqN2tvY3NLaHBDa1JqNmRCNjB6NW9GMDJyOUNVRWpyQ05aWTFQbjV6WjBzR2twVkI5bFNB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "aecf68aed3b72370f247d4f07ed2ab17cb158f3b",
+   "title": "猎奇智能发布上市发行结果公告：打破海外垄断，以封测设备筑牢光模块产业底座",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2s0a2QzYjNGRUg1eHpKU3AwMm9qa1A3UEI0d21sTGxZcVJQYU1fUFFDY2ZXZktpSG5tRXMzNm1SaEQzZ0cyMmFCUzJjOUs4Rkg5a2RrZk1DT2dpZWJwdlhvVDBVOENQandrWnlxZG5hZ1B2V0huT1hnd2M2WGswOEpzWUMxeExrXzJQUkRPbw?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "optical_comm",
+   "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -8079,7 +8133,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -8966,7 +9020,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -18917,7 +18971,7 @@
    "published": "2026-11-22",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
