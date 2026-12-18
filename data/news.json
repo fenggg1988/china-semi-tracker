@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-18 03:17:56",
- "count": 3482,
+ "updated": "2026-12-18 10:56:50",
+ "count": 3501,
  "items": [
+  {
+   "id": "a15f3a07e9ec56f3032d0d94c29360753f466d3c",
+   "title": "国产12寸CMOS硅光产线量产破局 孛璞半导体以全光交换OCS与NPO引擎解锁AI算力互连瓶颈",
+   "url": "https://www.laoyaoba.com/n/1157960",
+   "source": "集微网",
+   "domain": "optical_comm",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "b4edabbb1a9d4c548bcf1dd775a2b15dcf374c2b",
+   "title": "全国产硅光芯片与先进封装亮相CPO大会 助力AI光互连突破",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tMkVCOVVhY2k1V0oxSldoMlFqaGxpamJTMXJLUUxTUDBXUGJkYkQ0QmFSMzJVYmVOTFVLTXF0SEp1YzVjcWZfTGU3TGp1TndhVnk2bzktQ3VFQQ?oc=5",
+   "source": "GoogleNews·天脉财经",
+   "domain": "optical_comm",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 2,
+   "co": []
+  },
   {
    "id": "6f69ec9cda7b4e4077e93a320d9f9a578f10eaaf",
    "title": "彭博社：中国芯片企业换道新架构，绕开EUV封锁抢占海外市场",
@@ -176,6 +202,211 @@
    ]
   },
   {
+   "id": "c0110fd3a1ac73da23d56a92e62056aa311540b5",
+   "title": "目标中国！一颗美国激光器，如何卡住光刻机霸主阿斯麦的脖子？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuN05Eb1JJN05EUEpENGVoZHBnY1ZCbHB2SGxTaXF6MldQc0s4cHAxdlhhbWdrN1RBUjVwTk5meXl5M0ZkMHd4TVZsdE1tY2ZtZlhOWGRB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_power",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c74e76700d95bc550bb1c1cd822bbdcbc5efed31",
+   "title": "多空辩论更新：瑞联新材电子材料增速超110%，第二曲线与利润塌陷之争",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmaFJYLVNkMHRaazF6bVUxRU43ZzY4MXQ5ajlXU25LSDRlUEowZEFkcTJqRXlqN1R1NDRoVl8tbW5CelJuMGZkQ3RjNkowelVReWk3cGJxLUZKZ2g4Z1Vyd2dB?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "photoresist",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "05bd3cd5544225afa1feb77f459d9aadfc6a910a",
+   "title": "半导体材料谁在吃肉谁在啃骨头？这张图把梯队分清楚了|湿电子化学品|光刻胶|硅片|半导体材料_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pZkRzUkVpc1B4aV8xVEVwZFNIVjZ3ZHA1U01qT2phOGxScnhXR0RBNWxfRXdGRDBMSzdvaThBWHdNaTdsNzBMRW9JNGZiZlViMGF6ajlpem0wSWJ1UUR2QlhMYw?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "photoresist",
+   "published": "2026-12-12",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7ff65fb82e1aa67d65d5cbd86e2743904e07c804",
+   "title": "Yole预测：2031年硅光模块市场近2100亿美元，产能与封装决定产业节奏",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tZ3J4TjBlSVljU0JKNHlUaFpZcUowUFRnQS1XTHJEVm9UWWpmeDhiOEdDRm84MFlwckJaWWoyOHVmRVB3clFRRXYxOFh4UGxpa0w1SkVn?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "optical_comm",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f22a3fbbe59ed688cd940a9985f11c88f08f11bc",
+   "title": "先进制程新品放量、成熟制程涨价生效，3Q26全球前十大晶圆代工产值季增13.9%",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96aDBLTFNlYllWb21TZEJrei1PTFAzLVVtNnh0U0JmVXpsSFNHREhpdS11ZEtWZGh4U3VNNkZpVkNZVXpOQVlHVDFBUF9RYzVYZHBUcW1OTGRrUQ?oc=5",
+   "source": "GoogleNews·国际电子商情",
+   "domain": "logic",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ca55792e7469ad6623711dd01d1388c6e8e22b70",
+   "title": "存储品牌跨界机车？致态携手张雪机车征战世界拉力锦标赛|张雪机车|长江存储|致态|W2RC_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14OXB1TUhDVGI0X3NpVDg1cW14NHJNR01YSmNKaXB1S3RTXzNrMmE0Rjlwa0F3dEFjY01Ta2pmQkRWOURpTmdqRjdieTFUeXFMYTdyVktnZ3Z2YnlGUWlBNG9pZw?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "b5f02118081e609a01532f370ac18e6146f60d78",
+   "title": "长鑫科技26亿港元入股中兴通讯|长鑫存储|服务器|合作|H股|芯片",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBncnpjc0VTUEI0UFlrTktUUmVLa3dTMThDY21CeC12bzBvNXBldV9jUXowTElEeFphdjQ1RG92QkxHTW1mVmRTZHJ3M3k0M0dkYzkyRVNTVVA3S2N2dmh4TjlpMlYxRlVhZFNKWlVJa081TWo3Vm9ReQ?oc=5",
+   "source": "GoogleNews·新浪财经_金融信息服务商",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "bfc85a98e752f5984f515ea6125210676b19e9c6",
+   "title": "长鑫科技26.44亿港元入股中兴通讯跻身第三大股东，五个月前中兴曾战配长鑫IPO",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LR1B6eFVsdDd0OThmT05YQzZ4aWxQV0V2dmd1bE1MMkRGcTkxQnRISUVvdVVzT1ZqUmVITzVsdURQWV9sbF9BVXNFeUJOVGNWd3lMRDV2dXNnb0Q4?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "33ec368bd4ebec8c184196534001315836a0cd2a",
+   "title": "中兴通讯折价引入长鑫存储 募资约26亿港元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0RjZ2cVlGam1pTENMMWhQYUkwZGZ0SFBES0VFN0Y5ZkdpYWhjOEFlNWRfSGp5T1BCR0cxTTVXMXNLOGEzeDNRVi0xRkc?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "7b9d37f768073560a17d7c2845404e3058e0d47f",
+   "title": "中韩存储大战！三星前工程师在华获刑八年 另有人被指把18nm技术带给长鑫",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16cFVxejFVR2kzVGhYalpTYTM2TGE2cDA2MHFwUnhiQnJHNkUzWjZ2Y0ZGbzFNZmQ2SWM1ZFdueXA0ajV0MGNxR1BzZXBQRDY3MFR6SDJkNDBGaE9MSnNCMmx0ZXpmY2R0eWNsNVJCUG44LTFWX1RiSy1IU3Fqa2c?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9f59622076e03605b78648fcca4ae6588386af14",
+   "title": "多空辩论更新：中兴通讯拟向长鑫存储发行新H股，算力协同与摊薄分歧",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmZEs4Mm5Hbk55M3QyZ1kteF9vYXNQcFZQRlhGb0ZxdDZXOHJnaGx1TnhGd2JTeE0tUl9wT0haN1hkR2xiaUZMb2xJY29nRTFXbk9ldnEtWG4zOC1fQnBpa25B?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "3dd3922f9fb7c7fa33e4ac51ebc0b3ff9f4dce74",
+   "title": "长鑫科技拟斥资26.44亿港元入股中兴通讯",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LQmt1RFdUejVMenhVakpsWFBhdl9rdXV1VDVXLUM5UTJ0bG1DLU5vZU90bHkxbnctTF95bjlEU2Z3bm9GRmVNWmdJN1BHb1AtenV0MWQxeS11bWlFcVM4?oc=5",
+   "source": "GoogleNews·SEMI大半导体产业网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "beafa29f180af79a7308e50fd023e94968d87922",
+   "title": "报道称一名曾在三星电子和长鑫存储工作的韩国工程师因间谍罪在中国获刑，中方回应",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jekpzV1BvaGxyc2NKbGo5a1JGc3NfNldhZVBOUndYSWIwdjEzR0E5eEVNQjhoaDYyRFVFeUlRVHA4S2ZpMnplbXdXNlQ?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "2977b7e086585c0f33b4545fab352fa2169dc4f6",
+   "title": "长鑫科技26亿港元大动作，让力场君联想到此前被多家官媒“炮轰”的英伟达",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMWRaY09OZzNjQ1FvRThiWXE0eWpCMkUwaDlQTVNmT1d4QmhOZk90Q01vOU5GeWZGWkFDQnQwbnNPMHpuWXNWamd5YlByZ000UEw3a09MYVloLXZ5dEpILUZUdmF0MWxHQjVfbEx1MU5Nc2FlNjlBUGJsZGdyYkR0QUxOOFhSQQ?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7b29d090e23f03cd64d479f4c01eaa8e8b888069",
+   "title": "国产算力转超节点竞速 训练订单兑现卡在HBM",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYk54YTh0Z0FIM2JPX2dXMDJ3VkdVVmlPVDJSai1lcVVqb2NxdlJKTEhzaFZDWk0zVklGMTRsZktiZy1oeWlPNVlzUW9jZTZVS3VwTUFhU1NKS0NJOXJzbQ?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "82f41385b2d4c4bde01f31975c99a45c5070cc97",
    "title": "爆买长鑫科技之后 A股知名“牛散夫妻档”又大买沐曦股份 两笔持仓市值已达12亿元",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGE0VS02RnF2SzBFOWlHRE5wM3pTQkp1eU90THRNRF81enpuTV9WVkQ5UEYwU1lXU081dnlmSDJSaXNWbUZQVjJBQVFqUzNmNEdSQW9xdURxZWw5d2F2cFI2SkhkaWswQldPNjk1V3FsaHZETzQ0aW96QTBGUTRwSG13?oc=5",
@@ -188,6 +419,36 @@
    "bt": -3,
    "co": [
     "沐曦"
+   ]
+  },
+  {
+   "id": "91a330e419452d481a6578be0104b173d979402b",
+   "title": "鼎龙股份前三季度净利润预增62%—66%：半导体材料平台化布局初具雏形",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUbjNYOGZCYVE2dS1DbGx5VGRLVDFBZGtSRFlOREJkVzRCSDlrMVVaT21NbVdTUzBEczVjTjhQOUhyRjdKWXpv?oc=5",
+   "source": "GoogleNews·www.ijiwei.com",
+   "domain": "photoresist",
+   "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": -3,
+   "co": [
+    "鼎龙股份"
+   ]
+  },
+  {
+   "id": "9b936353475c58f83f7090f3c486f62c085fede7",
+   "title": "长鑫存储斥资26亿港元入股中兴通讯 后者港股市值925亿港元",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13WmVWU3FiRVpaTlpqN09tUUtTWlZHZW1tSDhBcGZ0MGo4ZnpvZHllZEpUS3FCTk9aV0hNNU5tQk1lSGFNVEJqTjZpM2taUTdzU1NObXVEaWRIYmhoRlhUREFSSWFVeGxEcjNZblFvZTVSdkE?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": -3,
+   "co": [
+    "长鑫存储"
    ]
   },
   {
@@ -659,7 +920,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "沐曦"
@@ -1236,7 +1497,7 @@
    "published": "2026-12-17",
    "summary": "IT之家 12 月 17 日消息，长江存储旗下零售存储品牌“致态”今日宣布与张雪机车达成全球战略合作，双方将携手征战 2027-2029 年世界拉力锦标赛（W2RC）、世界超级摩托车锦标赛（WSBK）两大国际赛事。IT之家注意到，张雪机车创始人张雪今日透露，2027 年 1 月 9 日，由致态赞助的张雪机车达喀尔拉力赛",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "长江存储"
@@ -1305,7 +1566,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -2927,7 +3188,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -3922,7 +4183,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -5236,7 +5497,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "bt": -3,
    "co": [
     "长鑫存储"
@@ -6322,7 +6583,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -6733,7 +6994,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -6979,7 +7240,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -7201,7 +7462,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "bt": 2,
    "co": [
     "长鑫存储"
@@ -7969,7 +8230,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -8904,7 +9165,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -10479,7 +10740,7 @@
    "published": "2026-12-05",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -11377,7 +11638,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-18",
    "bt": 2,
    "co": []
   },
@@ -12030,7 +12291,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
