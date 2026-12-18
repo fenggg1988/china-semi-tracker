@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18 14:18:56",
- "count": 3513,
+ "updated": "2026-12-18 14:30:42",
+ "count": 3517,
  "items": [
+  {
+   "id": "e7a64b25b875f70991ad1c92eea7e50078d2d26c",
+   "title": "俄罗斯首台量产型光刻机启动交付",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZamNqNWM3c3VLWUd3S24yUXR6WFRVd1FQSzBRLWFYRkt4RXk3QmUwNmdiUXpOd3ZjbmVPblpTdGRQRVM5aFk5OGFoNWFVLUQ0Wnc?oc=5",
+   "source": "GoogleNews·国际电子商情",
+   "domain": "litho_machine",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 6,
+   "co": []
+  },
   {
    "id": "303e13ecf491bfc4b07cd76675cd1059d73c594d",
    "title": "俄罗斯首批国产光刻机开始交付：Progress STP-350量产型350纳米设备落地，130纳米节点2026年推进",
@@ -80,6 +93,21 @@
    "bt": 2,
    "co": [
     "新易盛"
+   ]
+  },
+  {
+   "id": "4b5e0fb08aaa094dffa011b2664b5cf0737cae08",
+   "title": "华为瞄准2027年出货逾200万颗AI芯片 内存短缺成最大变数",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591342.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "据三位知情人士透露，中国科技巨头华为计划在2027年将其AI芯片出货量翻倍，达到200万颗以上，力图在中国这个全球第二大经济体中从美国竞争对手英伟达手中夺取更多市场份额。这一此前未被报道的目标，凸显了这家中国领先科技企业挑战英伟达的雄心。英伟达的处理器长期以来支撑着全球AI热潮，不过华为目前尚无法替代英伟达最顶级的AI",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 2,
+   "co": [
+    "华为"
    ]
   },
   {
@@ -565,6 +593,34 @@
    "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "eeb08395acdddca3c754af10febdf236a826c1ca",
+   "title": "全球前十大晶圆代工厂总产值再创新高，机构预期明年晶圆代工价格有望再次调涨丨机会前瞻",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HeEtEWGR2OXRyX3BlSi1tOTYxNHcycEJzMTZDdmVUa0Y4R2l6bDZPUlU2V3l3WFBKZWFBd0JzR2poeUlfMlN5Q0l2bTUyUmtEaWw4UW9BdzQ2RFJDUUxVcWFCNHdXYV9kOU5aM0tR?oc=5",
+   "source": "GoogleNews·新浪财经_金融信息服务商",
+   "domain": "logic",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "6b319e12f7e98c5555205152469cb5f37a70bbfa",
+   "title": "中兴通讯：拟向长鑫存储香港发行约1.48亿股H股 募资投入算力产品研发",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpNENPcmROR1kyMjFLTWxrSXg4bFc0ZnA4elljaUhaUWlJU3R6cEZrU2FZTnFFS1FGT0VzTmFoVzRwZEVmb1VpLW9DS1QwX2dZU25tTDQ1aHB2d2xCOGFCMWx3NWRCdw?oc=5",
+   "source": "GoogleNews·www.mrjjxw.com",
+   "domain": "memory",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "82f41385b2d4c4bde01f31975c99a45c5070cc97",
@@ -1618,7 +1674,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -5532,7 +5588,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "中芯国际"
