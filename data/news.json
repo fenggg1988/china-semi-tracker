@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 14:30:42",
- "count": 3517,
+ "updated": "2026-12-18 15:43:16",
+ "count": 3519,
  "items": [
   {
    "id": "e7a64b25b875f70991ad1c92eea7e50078d2d26c",
@@ -623,6 +623,19 @@
    ]
   },
   {
+   "id": "bbd713ef7f560d747f0eef89e7775836fb78a4eb",
+   "title": "腾龙 16-50mm F2.8 A 富士 X 卡口 APS-C 镜头开售，2649 元",
+   "url": "https://www.ithome.com/1/044/008.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-18",
+   "summary": "IT之家 12 月 18 日消息，腾龙 16-50mm F2.8 A 镜头于 2026 年 10 月发布，首批发布了佳能 RF 卡口与索尼 E 卡口版本，后续还发布了尼康 Z 卡口版本。腾龙昨日宣布，该镜头的富士 X 卡口版本正式开售，售价 2649 元。该镜头具备防滴构造与抗污涂层，内部采用 10 组 14 片光学结",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "82f41385b2d4c4bde01f31975c99a45c5070cc97",
    "title": "爆买长鑫科技之后 A股知名“牛散夫妻档”又大买沐曦股份 两笔持仓市值已达12亿元",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGE0VS02RnF2SzBFOWlHRE5wM3pTQkp1eU90THRNRF81enpuTV9WVkQ5UEYwU1lXU081dnlmSDJSaXNWbUZQVjJBQVFqUzNmNEdSQW9xdURxZWw5d2F2cFI2SkhkaWswQldPNjk1V3FsaHZETzQ0aW96QTBGUTRwSG13?oc=5",
@@ -666,6 +679,19 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "f712dd6d3960c3363ae6f888170bd767716c7924",
+   "title": "群益证券：下调长鑫科技目标价至55.0元，给予增持评级_券商研报_数据解析",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zb3Y4Q20zS2tnZlh1UjZudl9xbWRwcWh5OTlkWGxtb3pVblRZaVltUmg0TTFkcGhQYnBERG93cy1LV3ViTDRuYmo2ajk1a2xCRnVfcHhBeU1qU1RwZTR3dkJn?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "6e1a598c4aebcef10a8949e02ffa118f142a3cfd",
@@ -5350,7 +5376,7 @@
    "published": "2026-12-11",
    "summary": "IT之家 12 月 11 日消息，据 @jukan05 援引摩根士丹利最新研究报告，随着 NAND Flash 闪存市场价格持续下跌，三星、SK 海力士、美光等主要存储厂商正在考虑削减资本支出（CapEx），并重新评估产能扩张计划以避免未来市场供应过剩。这一担忧已经反映在现货市场价格上。TrendForce 数据显示，",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": []
   },
@@ -7605,7 +7631,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "bt": 2,
    "co": [
     "长鑫存储"
@@ -11092,7 +11118,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "bt": -1,
    "co": [
     "长江存储"
