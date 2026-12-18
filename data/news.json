@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18 10:56:50",
- "count": 3501,
+ "updated": "2026-12-18 14:01:50",
+ "count": 3509,
  "items": [
+  {
+   "id": "303e13ecf491bfc4b07cd76675cd1059d73c594d",
+   "title": "俄罗斯首批国产光刻机开始交付：Progress STP-350量产型350纳米设备落地，130纳米节点2026年推进",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YVUpjUzlWLXZsYkFJOFdaaFhJUmZFUlpXdTVHTmZ1cWRlclJxd0g3VFFjcDA4dlA3aE91QW03SWtDUGVWd0VwQ29wWko1aGd2dnlQNGdQalVvcVVx?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "litho_machine",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 4,
+   "co": []
+  },
   {
    "id": "a15f3a07e9ec56f3032d0d94c29360753f466d3c",
    "title": "国产12寸CMOS硅光产线量产破局 孛璞半导体以全光交换OCS与NPO引擎解锁AI算力互连瓶颈",
@@ -22,6 +35,32 @@
    "source": "GoogleNews·天脉财经",
    "domain": "optical_comm",
    "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "5af5d9138be3d7482cac5062a54278347b65cf71",
+   "title": "台积电2nm扩产落地 国产设备瓶颈仍在",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zWkRLUVBjcVRpcWstdC1QUDNGelh1WndLWU9Uem5IZTJUUUNXbWZWTlh0T0g0MlpQN1ZNYnljZmd6TWpJeU03clV4MkFRaXRxTC1aT1dPeXRBcVBTYWw4NQ?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "a66d2cf90b5c5cdc0dc0fccecf7cd10f9c1b304e",
+   "title": "俄罗斯交付首批国产光刻机：350纳米虽不强 意义却很关键",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kRmZNbXR2LTdjeDgyZVQ0QmNMRHlpVGROTWotN25PamJ2ZXRVNjJRUWZOTGFzaTI0XzJ1MmFSc0xGcVU4b1l3VmxNU2J1VnJyNDZId1dZenY?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -400,6 +439,73 @@
    "source": "GoogleNews·同花顺财经",
    "domain": "memory",
    "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "33a1d9962a1bed8348fd9aa24bc3252f60ed4ba0",
+   "title": "让大模型住进终端，瑞芯微锻造端侧AI芯片领军力量",
+   "url": "https://www.laoyaoba.com/n/1157975",
+   "source": "集微网",
+   "domain": "logic",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8965577a4debbc7e41d00790d0064ce2dedf0dc9",
+   "title": "时隔五年 HUAWEI 标回归：中国电信天翼终端麦芒 50 开售，麒麟 8020 加 8800mAh 电池，2599 元起",
+   "url": "https://www.ithome.com/1/043/937.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "IT之家 12 月 18 日消息，中国电信天翼终端旗下麦芒 50 手机现已正式发售，机身背面除了麦芒品牌标识，重新出现了“HUAWEI”标识，定价 2599 元起，国补到手价 2209.15 元起。256GB 版本 2599 元，国补到手价 2209.15 元512GB 版本 3099 元，国补到手价 2634.15 ",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b32df39c55a9c6aed4288662c00ecd356caa08c5",
+   "title": "ASML否认极紫外光刻机流入中国 美方担忧持续",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FZFpkbVNNZzh3dUc4Nkg3MFVNbmVqaGZ3ZHN6ZmRKVVlQNXZuOW15V012MDJNaWYzMk5yQTdnWFZ1QXpVbDJBTVdvb2JFUQ?oc=5",
+   "source": "GoogleNews·MNewsTV",
+   "domain": "litho_machine",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a3abf6b9a16cdca0e10b6a03651e3d08265f08c4",
+   "title": "新易盛：1.6T光模块已进入大规模放量阶段",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EM3pncEItV3NQOHRYcWNhcU82X2hvSG9rZVhFRnlhaEVsOHdObGdIc2FCV2Jvb0xaZUJ0UUpZd0RjRDk1VzZmSnRhS1Q4TjRWN2hIbkhTTzRUWUU?oc=5",
+   "source": "GoogleNews·36Kr",
+   "domain": "optical_comm",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "bt": 0,
+   "co": [
+    "新易盛"
+   ]
+  },
+  {
+   "id": "180160f39c7f4e7518ad20faf852c0c54a78e3f6",
+   "title": "常州硅光芯片“独角兽”，启动IPO辅导",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pQXotbXNFLVZtaXdBMUtsZzJKM1ljbDRmWGtwWmJkd1BLbDBXX1JINDVJTUoxUks5TUdVdFJxZGdFa2w0ZElSWktrV2pmUWM?oc=5",
+   "source": "GoogleNews·雷达财经",
+   "domain": "optical_comm",
+   "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
@@ -1054,7 +1160,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "兆易创新"
@@ -5417,7 +5523,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -9943,7 +10049,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "bt": 2,
    "co": []
   },
@@ -10485,7 +10591,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-18",
    "bt": 0,
    "co": [
     "长江存储"
