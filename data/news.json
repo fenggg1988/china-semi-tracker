@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19 15:22:49",
- "count": 3568,
+ "updated": "2026-12-19 21:47:37",
+ "count": 3577,
  "items": [
+  {
+   "id": "f53ede8556ce7d98d4154fbac2ff8419872a19df",
+   "title": "华创证券:《掩膜版行业深度研究报告：芯片制造之“底片”，国产替代渐入验证突破期》",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02QWF1dlF6SVhiSER0MzZNakJycG1aM0Q2UlpHNUpFRmJYRnRoa2RXWkJQZ2lCZVo2Um1FS1M4WVJDYk1VYzkwaU9qZkJiUzBm?oc=5",
+   "source": "GoogleNews·发现报告",
+   "domain": "photoresist",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 6,
+   "co": []
+  },
   {
    "id": "afb29aad1f3541ccc2405ed6c7f8a377a7f3a6d0",
    "title": "美国智库：要到2034年，中国自研光刻机，才能造7nm芯片",
@@ -68,6 +81,32 @@
    "domain": "litho_machine",
    "published": "2026-12-17",
    "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "86bbe720f725aac49b9ffa1452d917fa0469cd4b",
+   "title": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制",
+   "url": "https://zhidx.com/p/622080.html",
+   "source": "芯东西",
+   "domain": "optics",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "725a52cd64ad4bce171c042aff0ec4beaf2590ac",
+   "title": "七工匠繁花 23mm T2.9 电影镜头发售：兼容 PL-Z/E/L/R，首发 2190 元",
+   "url": "https://www.ithome.com/1/044/524.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-19",
+   "summary": "IT之家 12 月 19 日消息，七工匠繁花系列 23mm T2.9 炸焦电影镜头于今日正式发售，首发价 2190 元。七工匠繁花系列（FloralBloom）是一组主打炸焦、旋焦特效的全画幅定焦电影镜头组，涵盖 23mm、37mm、57mm 三个焦段，统一 T2.9 最大光圈，外壳采用辨识度极高的紫色阳极氧化铝合金材",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
    "bt": 2,
@@ -365,6 +404,86 @@
    "source": "GoogleNews·证券之星",
    "domain": "optical_comm",
    "published": "2026-12-19",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8099eedcba6110444da9d210ae1ae4eeabaea7be",
+   "title": "美国智库：以前中国光刻机，只落后3年，如今落后14年了",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEpyUjhSNWJhVkZqLWthV3BFaFAzaU5tamxjLTlfZUlDSlhCV2dDXzZWcVY1ZFh1UE95azRPV0hpQVd4NlViRUE1WXpjNkdDWWhhZ0lPY1VZaS1hZlRWYmJtVVZrYXNKY0FHYnQwLWtJTWV3N25kOVFDWHZrUm5uRzZRcw?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "litho_machine",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f49f231f6be8be0c35a7726420aad33bebcdfaab",
+   "title": "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcHFiOVFTSzNadHFxbkYzdVpBYnNGMHhqbTd0UFlKOHgwM2pPVHNPcWszY2piNkhxWWQzVzFHaXh4cW5uc1pBRmg5ZnY5VDVKRjRfYXRtbS1hM2ZTYzRYaW1NdVFsbjBoN0ctYmxUWURVZ2RRaC11VUlGM3pCbDNuZnVrUmpTR0ZSSHdBdmFJMUIwVF9Fa1RfWHZxOHJGVDFncXM5bFZkTEVoWDdCRGdyM0syNkhHQUV3MnFIMjZEZjZTVzQ0aGwyNWpqYTloS2JtalE?oc=5",
+   "source": "GoogleNews·TIKR.com",
+   "domain": "litho_machine",
+   "published": "2026-12-19",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "6b2c3bbcebbb696d037b15ed84777bf3b9d1f460",
+   "title": "敲响警钟！一台4亿光刻机竟被几美分零件扼住喉咙？荷兰付出代价",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZeUU2V3dNb0x1UFpBTWFfVVJ2dWdfZFdPeXp5MzdXZ1g4NzNIV2xIcE1MRWZLSWZqRGJJSEsxejhlMVNQUzBNbHVxaU96RmlZTVZF?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "litho_machine",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b3d14864c22eb9ecb9722e8b140dc203a9de7e51",
+   "title": "光电智造｜晶圆厂的第三大耗材：掩膜版难在 “进产线”，制造只是其中一部分",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0waVFka1QwcW56cWxLMlVRYzBqbnd4dlMyYXlsRy1fZXhacUJYLUdqMHlOemptU1VPOVo5YUNnNnVVTExfZWliVWRsQllnMEhmeDMw?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "photoresist",
+   "published": "2026-12-03",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b5e638655f497bc780e1ddb07f297edb6b13ab70",
+   "title": "上理工副教授做半导体设备，长鑫存储率先买单！",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ud3c0NWUyX0RZWHZyRzZqWHFJMEhmT1RXZV9NMU1Ob0FlVmVzeE9KSUhFWEE2NEk3N0g5VHlRNzJpYXpTc2dqQzVHRzNnV1Y5S1VLUmx5MXFLQUdYa0puYnJiWlZrVWdrbnNiSDBjaw?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "memory",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "6988f43736f599fa136b8de56b08a10b0b222fe8",
+   "title": "中兴通讯1.58亿元换来长鑫科技26亿港元！",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMUk1yQXBrblRXeUpYR1U0TUZOWWlhbmg2WlBHaXVpd3p0VmRLZTQzRTZNUEJOc1liSGtyVXlzWm0taWw2SGlFLUc5WjE2Vkpmbk8zVUNmbzVzZWlE?oc=5",
+   "source": "GoogleNews·Moomoo",
+   "domain": "memory",
+   "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -1829,7 +1948,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": [
     "沐曦"
@@ -2503,7 +2622,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -3192,7 +3311,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -3511,7 +3630,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -3641,7 +3760,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -4274,7 +4393,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -5053,7 +5172,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -6203,7 +6322,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -6667,7 +6786,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -12122,7 +12241,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -12904,7 +13023,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": [
     "长江存储"
@@ -13578,7 +13697,7 @@
    "published": "2026-12-01",
    "summary": "韩国存储芯片产业的领先地位正面临新的挑战。韩国工程院11月30日发布半导体产业竞争力评估报告，指出韩国在存储芯片领域仅剩1至2年的关键领先窗口，必须尽快应对中国的技术追赶。 阅读全文",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "bt": 2,
    "co": []
   },
@@ -14184,7 +14303,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
@@ -46306,7 +46425,7 @@
    "published": "2026-09-28",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
