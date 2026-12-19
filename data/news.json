@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 14:08:39",
- "count": 3567,
+ "updated": "2026-12-19 15:22:49",
+ "count": 3568,
  "items": [
   {
    "id": "afb29aad1f3541ccc2405ed6c7f8a377a7f3a6d0",
@@ -352,6 +352,19 @@
    "source": "GoogleNews·Forbes China",
    "domain": "logic",
    "published": "2026-12-04",
+   "summary": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "cc7a625ba10c09640e40de93580cd17f3489d0e9",
+   "title": "德龙激光12月18日回应光芯片话题：已布局多种材料体系光芯片加工设备_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UQjdVcDJnR09UZDhUd082WnNRWTk4VW1zejlCdXlXVk0xRmZlckRJRkFNZ3NOdEVaMW9udm1TV3NYVFR2ZzBjTjljM3M0TUQtUFd0Yl8yRDlMb1JLNVZlN3ZB?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
@@ -4084,7 +4097,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "bt": 0,
    "co": []
   },
