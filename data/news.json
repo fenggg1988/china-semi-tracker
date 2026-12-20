@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 15:32:56",
- "count": 3601,
+ "updated": "2026-12-20 22:00:42",
+ "count": 3612,
  "items": [
   {
    "id": "05f91f4e502badccf04bca3ecb9e3508f096b6e8",
@@ -74,6 +74,19 @@
    "source": "GoogleNews·中国激光杂志社",
    "domain": "optical_comm",
    "published": "2026-12-01",
+   "summary": "",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "d2e9deeb1c7b047b31f089ea4fc97c955c2c9a3a",
+   "title": "参观珠海航展有感：航空航天上美国已经卡不了我们的脖子，半导体上突破在即，就差一层窗户纸-光刻机，按任正非的预言，中国（半...",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52WGRsTFM0WksxTDRDTDdOcDhTdUdLdTAtb19wZlJVc1BVMm1aWV9oMVJGVHVKSm5ndks2akcxdVhZQk8yNkNNQ2ozWUgwdVp0?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "litho_machine",
+   "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
@@ -314,6 +327,127 @@
    ]
   },
   {
+   "id": "b180b5a08a0e80078cf11e054e16698758f4758f",
+   "title": "深光影像预告 HORIZON 中画幅镜头：等效全画幅焦距 45mm，12 月 31 日发布",
+   "url": "https://www.ithome.com/1/044/807.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-20",
+   "summary": "IT之家 12 月 20 日消息，深光影像今日在微博预告“深光 HORIZON”中画幅镜头，提供富士 GFX 卡口版本，该产品将在 12 月 31 日发布。据介绍，该镜头主打轻型设计，等效全画幅焦距 45mm，最大光圈 F2.0，内置 STM（步进马达），号称可实现“安静对焦”。镜头采用全金属设计，带有对焦环、光圈环等",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "73f4f7f2bd72add15716eec6aa476683d24c52fe",
+   "title": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变",
+   "url": "https://www.ithome.com/1/044/779.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-20",
+   "summary": "IT之家 12 月 20 日消息，据韩国经济新闻报道，当地时间 12 月 17 日，SK 海力士首席执行官郭鲁正在一场面向员工的内部在线活动表示：“尽管近期 DRAM 和 NAND 闪存的现货价格有所下滑，但我们的合约价格并未受到影响。”他解释称，虽然现货价格出现小幅回落，但公司包含长期供货协议（LTA）在内的固定交易",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "637e92fdacd80c013cdfd7c6b82b4e036914c3a4",
+   "title": "949 元起：ANBERNIC 安伯尼克 RG 47G1 竖版掌机开售，高通骁龙芯片、120Hz 屏幕",
+   "url": "https://www.ithome.com/1/044/728.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-20",
+   "summary": "IT之家 12 月 20 日消息，ANBERNIC 安伯尼克 RG 47G1 竖版掌机现已开售，新品采用高通第二代骁龙 G1 处理器，提供多种配置，售价 949 元起。据介绍，这款掌机搭载 4.7 英寸屏幕，分辨率为 1280*960，支持 120Hz 高刷。搭载骁龙 G1 Gen 2 处理器（SG4250P），采用八",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c42c55878dce1bd1e4107b9310f68981f1c57dd8",
+   "title": "蔡司预警，中国成熟EUV光刻机商业化，或还需15年一台EUV光刻机，重达180吨，由约10万个精密零件组成，从光源、光...",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TGRBWGJ4blU2cDJxMHVqUC1PdGc4QXBEcVBKNl9uZ0ZlQnVxLVRFdjQ5MTdZZ0l1aHRWMG4xVmR0b2gyTGxDVUNxTmdXWFFkNXgtVjZ3?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "litho_machine",
+   "published": "2026-12-19",
+   "summary": "",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4beb3b4b6c8869dc7f0933270903f11174929706",
+   "title": "美国智库建议将ASML浸没式DUV纳入对华管制，称光刻机是AI算力竞争最后防线",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yX25wSm9DNzlockdOOUVMYmlsUEYyTTYxRFUzMmE4RWlrZVRCNU1kUkpTQi0zS2VGWUw1MUxwOWpCRDZXamVjai1FUXpNQkZmM2M3Rw?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "litho_machine",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f6c98d0786103dc3c1a43f99b7c3442064db65a4",
+   "title": "没事在家手搓EUV光刻机：AI把全部流程都教给你了",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nZzd2emtMeVE2SVMwYjlHSVUxbzVJbGFuXzlQeEJveXZPSk9MSDFIcUhyRzVoeGV3cFFQZ2tLbjZaNTdKM085OEpoejFHTGk0ZUwydklxbkk?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-20",
+   "summary": "",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "060ee052f4bc20d4dbf7520bc01507be74df90cb",
+   "title": "21:34 电报 中际旭创公告披露近期生产经营情况：在手订单饱满 产品价格体系健康",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9URGhLU296SHhmZGZyM2xLX3pZcU9fT1hqN3NuUXl1aE1kaHRVMm96bnN3VUtVVkxIalIxUDJsRl83TnV6NG5VamtsMTNpQ0RSWlJvNThmNkw?oc=5",
+   "source": "GoogleNews·chinastarmarket.cn",
+   "domain": "optical_comm",
+   "published": "2026-12-20",
+   "summary": "",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": [
+    "中际旭创"
+   ]
+  },
+  {
+   "id": "a4c2a494811783fda707f10cb561f402493c592e",
+   "title": "长鑫科技出资5000万元，入股光谷一家存储设备企业",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jRHFURDU0WFV6SUdNeC1iTlp5a1o3eTZLS1B5Ym5oeGRwU0ZDbzF0QkdFbG55VDZwOEVpY3gzTGdNMUdYcUo2YTlESjZaVUZ3WG1ienZNS1hDbEttdUNNMWl3?oc=5",
+   "source": "GoogleNews·长江网",
+   "domain": "memory",
+   "published": "2026-12-20",
+   "summary": "",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b2a11a99e37ee24e60e2e5cc11654f223f49cba2",
+   "title": "法官“看穿”美光“围魏救赵”，长江存储胜",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCVDJwVXRieHYtX1g5cmlxLTJwVWREYkFTOGNZN0ZmbEVESFVUMllKTXN4MTViQXBDM3B4cEIyMHcwdHJrVnU3ajl1R19BSVJFOEE1ZXB3?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "memory",
+   "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
    "id": "e40aa6031e55a5a1d12ab918706bff5c739d3e3d",
    "title": "长鑫存储DRAM营收份额将升至9%，三星或重夺第一",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mNnVpcXRVcFR0RWlGb01RN1N0OXBFVFpEWnZKN3BHdTJDVDNjREFkTE5uWE1nSTBvc2lScTFJZFRsNHA5?oc=5",
@@ -327,6 +461,19 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "7381bbf08746b3c52c6edcb9c24563835b7d895c",
+   "title": "2026年国内存算一体芯片融资118亿元，小米美团滴滴等产业资本入局",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tSlhMT3lmMHhXeWxSZGw0aGR2U01oSHgyeVNBeUVWWHVxaTlxaV9GU3Zmd0FEdG1RRXVJeXNVU0JmN0FJeHEyMzlpLWdTb19jOE9rYw?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "f53ede8556ce7d98d4154fbac2ff8419872a19df",
@@ -1130,7 +1277,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "bt": 0,
    "co": []
   },
@@ -7869,7 +8016,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
    "bt": 2,
    "co": [
     "中际旭创",
@@ -9664,7 +9811,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-20",
    "bt": 0,
    "co": []
   },
@@ -10519,7 +10666,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "bt": 0,
    "co": []
   },
@@ -11484,7 +11631,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "bt": 2,
    "co": [
     "长江存储"
@@ -12580,7 +12727,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "bt": 0,
    "co": []
   },
@@ -14709,7 +14856,7 @@
    "published": "2026-12-01",
    "summary": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "bt": 0,
    "co": []
   },
