@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 15:13:15",
- "count": 3645,
+ "updated": "2026-12-21 16:20:44",
+ "count": 3648,
  "items": [
   {
    "id": "c748c2b9eeedd59d807bbb43fd60d83b6ba54dbe",
@@ -57,6 +57,34 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "f81cfe6648d6b5b20755cb99ec669fdb7c4cf00f",
+   "title": "德科立：公司1.6T光模块的各项性能指标按客户要求进行设计和验证",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OdUVPd3NBalVPN0ZmRktfd3h1akROQkU0amxSWW1vVTEybTdVQTZXMXZzZ3lEMHk3dnBzRElFYURWSEg2SHNUa2JCNA?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "optical_comm",
+   "published": "2026-12-21",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 2,
+   "co": [
+    "德科立"
+   ]
+  },
+  {
+   "id": "673ea98f154135d4d823ec84d28107ffd34842e3",
+   "title": "车企自研芯片卡壳？台积电暂停大陆先进制程订单|台积电|三星|先进芯片|智驾芯片_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52ZThEOEFfS2VPY3VjenVacWZQOTZ1QnR5WEQyUTJVS3hTVFlsMkhUU1dCYlVma0hLOHREUjB6cm1xckxNNHd2ajQ2WWhNa1hCbEJ2U3hlcGR6VkxvZ2M4TVlXTQ?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "logic",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "5936dd83b7262540550ae3d04469d74d8ae47512",
@@ -434,6 +462,19 @@
    "source": "GoogleNews·币海NEWS",
    "domain": "memory",
    "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c40c3165808dc192b2ebe672320c95b8e96a7f1e",
+   "title": "万亿“长鑫系”联姻通讯巨头，中兴女掌门押注算力",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CXzVsVU5rTE1HeWN4aThRMzFHMm81a2ptNkJycEZRa0g4MWhPTEREb0M5X01fZFpwZ0dlbFc3UEdIdlRCbzdQUTR0OVozTG1LM0JtdVdzamlWaWNmUlJ6d2hR?oc=5",
+   "source": "GoogleNews·野马财经",
+   "domain": "memory",
+   "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -4248,7 +4289,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -4502,7 +4543,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -7086,7 +7127,7 @@
    "published": "2026-12-11",
    "summary": "IT之家 12 月 11 日消息，据 @jukan05 援引摩根士丹利最新研究报告，随着 NAND Flash 闪存市场价格持续下跌，三星、SK 海力士、美光等主要存储厂商正在考虑削减资本支出（CapEx），并重新评估产能扩张计划以避免未来市场供应过剩。这一担忧已经反映在现货市场价格上。TrendForce 数据显示，",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
