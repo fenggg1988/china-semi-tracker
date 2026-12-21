@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 14:41:23",
- "count": 3640,
+ "updated": "2026-12-21 14:57:44",
+ "count": 3644,
  "items": [
   {
    "id": "c748c2b9eeedd59d807bbb43fd60d83b6ba54dbe",
@@ -29,6 +29,34 @@
    "last_seen": "2026-12-21",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "77a61a168c91e07b3aa4a785da27e02b2d754323",
+   "title": "CounterPoint：2027 年三星电子 HBM 出货份额预计达 40%，超越 SK 海力士登顶",
+   "url": "https://www.ithome.com/1/044/989.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-21",
+   "summary": "IT之家 12 月 21 日消息，根据 Counterpoint Research 最新预测，三星电子预计将在 2027 年以 40% 的 HBM（高带宽内存）出货份额超越 SK 海力士（37%），登顶全球第一。而在 2026 年，SK 海力士以 46% 的份额保持领先，三星电子以 31% 紧随其后。美光科技的份额预计",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "3d3cc334064a6c3e969d6d006d2af611f7f397af",
+   "title": "摩根士丹利称长鑫存储11月启动HBM3e量产",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mMl92Tlp1Z1FWQkV1Wlh1TzA3VndTRmx3SU1VTGVwVmt3Q3RZR1haaVVrT3BmbHpmd3VXZy1IUGZ5VkI4OVNraFBsLVg0dmZHd1JudDdBQ200M2RlWGs4Mg?oc=5",
+   "source": "GoogleNews·www.sdenews.cn",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "5936dd83b7262540550ae3d04469d74d8ae47512",
@@ -367,6 +395,32 @@
    "source": "GoogleNews·EXPREVIEW",
    "domain": "memory",
    "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "89a058c4e03a98c274991752c051d861624eec8e",
+   "title": "美国还是松口了！允许荷兰维修在华光刻机，荷兰却拒绝接下台阶",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TdUVJcXo3Mi1GdldHSTAyZ0phYU1oT2JkVzFSYUQyTlVGMzJRZG9DVDVQRjhBWGRsUUlWU2dMOUFwQm00UVhtMERHUzllT3kydVcxT21B?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "litho_machine",
+   "published": "2026-12-12",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e40ce0f5b9fc7947b727f733f074299ad17c952d",
+   "title": "长鑫再出手，5000万落子存储测试设备",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HZVIwR3EwaXYyd2RPQ3BjcDVTQzBCdHdQZUVER0Y2bFQzQ0R3eHRpcF9seGJLTlhhejlQbzY1M2VkN1QzVWtqVg?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -978,7 +1032,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -2673,7 +2727,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -2805,7 +2859,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": [
     "沐曦"
@@ -5073,7 +5127,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -8967,7 +9021,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -10383,7 +10437,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-21",
    "bt": 2,
    "co": []
   },
@@ -11050,7 +11104,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
