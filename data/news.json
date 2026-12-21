@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 00:07:13",
- "count": 3661,
+ "updated": "2026-12-22 01:28:42",
+ "count": 3663,
  "items": [
   {
    "id": "d24d704de5ff71b0cc4a065008c28766fd50d854",
@@ -18,6 +18,19 @@
     "天数智芯",
     "中芯国际"
    ]
+  },
+  {
+   "id": "9100bb92eb91e86353662f0089c0f88df4ac4b4c",
+   "title": "光通信“代际换挡”：1.6T规模出货，硅光成为默认路径，CPO从概念走向产线",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pWnU5Zkg5RFlLQVFvdUJtUlJ5SE1DUjVHVHlodHpobWFsOWsxMnJuOFZoWWgtbWxJcm5oLW9PMHBzRTdwTUt3VGhYcnlmSU5zTTJ3?oc=5",
+   "source": "GoogleNews·维科号",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "ee25ebf34cd42ffb03a69a348a405b5203afa1ea",
@@ -161,6 +174,19 @@
    "title": "26亿入股中兴后，长鑫再斥资5,000万入局上游测试设备",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55UFZOOHAyeHJodVE4SGpJcEZYbktsd3pueTlnZXp3WTRsR1lmaldFS2MwdTBWdWM2bW9zWlpQRTRWR0hnc2VHaHZmNWJiaFpFeXE0RWZPSQ?oc=5",
    "source": "GoogleNews·Forbes China",
+   "domain": "memory",
+   "published": "2026-12-21",
+   "summary": "",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5d27c41d7430d64bbfcfd7b0992b0ed4e015fafb",
+   "title": "长鑫科技5000万入股存储测试设备企业，年内投资出手超10笔 - https://www.caiwennews.com/",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00N0hKV2hOVG1fRVNTYmFQcWJKVlAzRXZZRXJCY2pRTnhzX1RkZ0hCWUJpa2tGX05IbXpmY0I3TXBXcmRTMllXUGRJM2RwUE1sQ1M4NGpRY0RSTm10?oc=5",
+   "source": "GoogleNews·https://www.caiwennews.com/",
    "domain": "memory",
    "published": "2026-12-21",
    "summary": "",
@@ -534,7 +560,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "bt": 0,
    "co": []
   },
@@ -1787,7 +1813,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "bt": 2,
    "co": [
     "新易盛"
@@ -4091,7 +4117,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "bt": -3,
    "co": []
   },
@@ -5908,7 +5934,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "bt": 0,
    "co": [
     "长江存储"
@@ -6278,7 +6304,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "bt": 0,
    "co": []
   },
@@ -7225,7 +7251,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "bt": 0,
    "co": []
   },
@@ -7238,7 +7264,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "bt": 0,
    "co": [
     "长江存储"
@@ -7793,7 +7819,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-22",
    "bt": 2,
    "co": [
     "华为"
@@ -12303,7 +12329,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "bt": 2,
    "co": [
     "长江存储"
