@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 13:31:21",
- "count": 3634,
+ "updated": "2026-12-21 14:39:16",
+ "count": 3640,
  "items": [
   {
    "id": "c748c2b9eeedd59d807bbb43fd60d83b6ba54dbe",
@@ -16,6 +16,19 @@
    "co": [
     "长江存储"
    ]
+  },
+  {
+   "id": "cf42e44f4f5347296df9d702b28892a709799efc",
+   "title": "以MEGA188端侧AI芯片破局内存墙瓶颈，迈特芯斩获“IC风云榜年度人工智能技术突破奖”",
+   "url": "https://www.laoyaoba.com/n/1158556",
+   "source": "集微网",
+   "domain": "logic",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "5936dd83b7262540550ae3d04469d74d8ae47512",
@@ -283,6 +296,77 @@
    "source": "GoogleNews·腾讯新闻",
    "domain": "optical_comm",
    "published": "2026-12-19",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5ae401f70dd2cbf801ea22e5340fcb1856297d6a",
+   "title": "光刻设备市场规模、份额、增长、分析，2034 年",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50aXh3amNxT2wxU0hkUkFpQUhxZFhUZ2YzVzh0ZWk1VFAzcmlSNE1rSGx4MkFEOVR2bHBtbmVHd0kwaERPMV83WGFLcnlMX3d3ekQwMXNwOHhHRnVLQTVtS0UtVUlOWm5yWjV1Tlc4LXljeG1ZVnFxVTZYNA?oc=5",
+   "source": "GoogleNews·Straits Research",
+   "domain": "litho_machine",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ef3909c128861c41f0c894f1ab0827ed90bfab16",
+   "title": "德科立拟发12亿元可转债，加码DCI、高速光模块与OCS",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPODdrNjFEOW00MUsyWV9pYlQxYXBGSXpxdHQzQy1JRHVZQVJkdEFQaVlCQVZrRjBzTXVfMEx6TnZTcXNDWl9lUFN2RENlTF95dTdGMTczTkpmcUdlbThKV1lteHc1cjhvSTlhYWlqdWkzM0UtNFl6LW5tSE9QdEV0aUZMWkxmYl9x?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-21",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 0,
+   "co": [
+    "德科立"
+   ]
+  },
+  {
+   "id": "f0488430f8b8e7a7fcdc4da53df06af495fb6a19",
+   "title": "高盛：中芯国际维持“买入”评级 目标价微升至157港元",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0xFSkFIN296b1BmcWtpdmNHSlF2ZGlZUDZTMWNtX2pkSWpHcFh0MlhWeUJYOWVRb0pqaHhnSElkazhjWVJtc19LM3N0R3ZQN0F0UFJ0bldzay1ESlFmVjVQNzhfNzJxQkF1bFFicDM1dXNybHU0Sl9sRWpyTWR4bnhqckxzaTNRVlhZ?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "logic",
+   "published": "2026-12-20",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "a2b87fb72e38e2f11cee65c81ae81923096b0e9f",
+   "title": "中兴通讯：拟向长鑫存储香港发行1.48亿股新H股",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55ZVlOY1VJWC1ORnJBZnoyRHVsS0xKTmU3ZGN4aGVGLXM4alM1R1pKekYxQTdSM2VFY29ZVkYyLXFETnpkYW1ReVl6d0hFOGlHMk1EXzJpQjNPd0hpYjJ2czVUaw?oc=5",
+   "source": "GoogleNews·东方财富网",
+   "domain": "memory",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "605d91f0dd8311f864ae95db1ba1cadcecb6101b",
+   "title": "长鑫26亿港元入股中兴：国产DRAM龙头与通信巨头深化产业协同",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41VGg0Z0VDSkduckxlVWtGaU5WVVhXa3hEN1p2OWZRNjJlWXJISkU3SzNRNG5aOUdVa2ZlVld3aGI0TW14UmdibmlNamp1UQ?oc=5",
+   "source": "GoogleNews·EXPREVIEW",
+   "domain": "memory",
+   "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
@@ -1054,7 +1138,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -2954,7 +3038,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -3110,7 +3194,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
@@ -3486,7 +3570,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -11856,7 +11940,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 2,
    "co": [
     "长江存储"
@@ -29156,7 +29240,7 @@
    "published": "2026-11-08",
    "summary": "",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-21",
    "bt": 2,
    "co": []
   },
@@ -47434,7 +47518,7 @@
    "published": "2026-10-12",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "bt": 0,
    "co": []
   },
