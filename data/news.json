@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 15:21:12",
- "count": 3690,
+ "updated": "2026-12-22 15:22:20",
+ "count": 3691,
  "items": [
   {
    "id": "e1ff26ce54e7c7df08e53048d39fb41f553ab7ad",
@@ -583,6 +583,21 @@
    ]
   },
   {
+   "id": "642c7422a6b1b58d2a937afe515ba255d4fa7b82",
+   "title": "徐直军曝华为2026营收破万亿，昇腾5年要翻10倍",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzUzdmZGhJdldBZWQyYWUyVWJGMWx6bkNSZDM2aXBHclhkR21sRHROX3k4ZmxMWUt3eXkweWtxeDZnckczeHVzd01BMThReW9MWC1NWE1uSENLeVlTMm1PS1J3dTdDMzBUNkNpdEVycw?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "logic",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "bt": -3,
+   "co": [
+    "华为"
+   ]
+  },
+  {
    "id": "c748c2b9eeedd59d807bbb43fd60d83b6ba54dbe",
    "title": "联想ThinkBook 14首次搭载长鑫内存与长江存储固态",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pUGJsZ2RqdllIQ2lpZnJYbmdIdjZvbkpOTUs3clVFa2ZxcGJmYlRFTjNrdDVESmhZeXR0VFBYV0QtMnRuaTcxbmdsT04?oc=5",
@@ -990,7 +1005,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "bt": 0,
    "co": [
     "长鑫存储"
