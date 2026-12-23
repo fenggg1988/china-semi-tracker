@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 14:46:25",
- "count": 3744,
+ "updated": "2026-12-23 14:47:59",
+ "count": 3747,
  "items": [
   {
    "id": "65c05843fb5a6af5bde3ecf01a9d28946639c21e",
@@ -407,6 +407,50 @@
    "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "7f9f30364b4fb14a106fe186ce8d9985a65c6d40",
+   "title": "$MINIMAX-W(00100)$昇腾升起！2026年AI产业链看美国，2027年要坚定看好国产算力基础设施建设和大模...",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JbWFRbXlGemRGTEtIZ3htenVqZ0ZMV1QwN05yQzFnakVCU3ExT3FXbEJWekZDcllSdUhWU0xRT01EOTR5NXNVLWhCRExpTG1nWEk1VVBR?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "logic",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "cd94c7c0e87eccd42015033d996c06abe6368b1c",
+   "title": "茂莱光学：拟使用不超过3.5亿元闲置可转债募集资金进行现金管理",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oLXhLQkVPWEl2QVpfYXNUMHU1WGg3djJabHN1bzVsZUVRdEZwZFd0SXlBRHVoZVdqdDAwODJFblIwbzBxVXJtZ2dIYU1ua3Z2N1hjNE9MR3dlVDJ4cndvZQ?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "optics",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": [
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "ab1c144e54f1ad96a72add211f26027e8c14c68b",
+   "title": "清华2026届毕业生去哪了？数据公布：京外就业率超过50%，出国（境）深造比例6.0%，华为、字节跳动、腾讯居签约前列，长鑫存储成新晋热门",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uWk1fOU1qUTY4WXVXMm15VHdSdG9zVktCd0duenkxTndOYVFTd21zYk5HS25pNGVBX2NrWThHT0lER29YNUFPVnJ3dVp2Y2pqUWdNMWY0bzM5S3ltMHVxam5R?oc=5",
+   "source": "GoogleNews·同花顺",
+   "domain": "memory",
+   "published": "2026-12-22",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": [
+    "长鑫存储",
+    "华为"
+   ]
   },
   {
    "id": "9a08ec1d4355d7b769d915be1ce6dcbb7d3b8ecc",
@@ -5879,7 +5923,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
