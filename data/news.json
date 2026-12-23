@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 15:11:39",
- "count": 3749,
+ "updated": "2026-12-23 16:15:36",
+ "count": 3753,
  "items": [
   {
    "id": "65c05843fb5a6af5bde3ecf01a9d28946639c21e",
@@ -82,6 +82,34 @@
    "bt": 2,
    "co": [
     "华为"
+   ]
+  },
+  {
+   "id": "cd8d9a649ea41d046030b8385f41bc78d5ef8520",
+   "title": "黄仁勋年终信：首批采用CPO技术的硅光产品已出货，通信ETF华夏（515050）近10日吸金5.34亿元",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmSjg4eHlHYjhoUGgtUHBEQzNITmZMbHpqNUJoSHpkeUpITkFvX05BaEl5c08tZWlSV0lsQVh1UUdfWk1pNlBIbnVWcU5qSUZuczVwcWRPQmRxTUg3SmtEM0Z3?oc=5",
+   "source": "GoogleNews·手机网易网",
+   "domain": "optical_comm",
+   "published": "2026-12-22",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "3111700e952fb2cd89e1d2606db4c533c59d01f7",
+   "title": "没有EUV光刻机也能突围！长鑫存储加速扩产：存储三巨头控产默契面临冲击",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiR0NtOVRvSDZ6OGZnb1h4SzNEM2Nxb2xBT0ROMTBwWS1xZjBDZXVpM0h6STNjS1RiQWUwd0FmWjFmbzVOWnc5Yy02TGx0ZDN1UEJsNlhCa0c?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 2,
+   "co": [
+    "长鑫存储"
    ]
   },
   {
@@ -481,6 +509,32 @@
    "co": [
     "新易盛"
    ]
+  },
+  {
+   "id": "adadff86e0e186987e38a4561179b6a15d97f299",
+   "title": "美国拟限制阿斯麦对华销售及维护光刻机",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWVaY0hLc1JvdkIwa3NmWXluVGFzMEVqLTF6UkhBdHJOd2dCN216T3BaREpoLXBKQXJpSzZydGUzbUhnanUwb1JmV21zdjM0T2g0R2JEMmk0RW9HVm5SQ2o1Qm9rSlZVWUJybDJmTDhJMHdnNl9mbF9sd05aNV9lazJFNC1rWlUwdVVoZERsRkJGcHdrTlh4ZG1jWDFSb2M1a3VwNUd1SXdPOTVQdUhZZmNaM2NBQ0xEN2Z3LXNn?oc=5",
+   "source": "GoogleNews·TradingKey",
+   "domain": "litho_machine",
+   "published": "2026-12-21",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d5fe0e2ba13981eb92a88c213cf1d03d6086826a",
+   "title": "打造中国版KLA服务先进制程芯片量产，芯率智能完成数千万B++轮融资",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5NN0o4YVpwZTFNVlZwd0k1WEV2OFh6c3dQQVNWRUtYSEpGeUxoLTNKREhJT0JtTE1BN1gzaUZ6aDRhODJu?oc=5",
+   "source": "GoogleNews·芯智讯",
+   "domain": "logic",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": -1,
+   "co": []
   },
   {
    "id": "9a08ec1d4355d7b769d915be1ce6dcbb7d3b8ecc",
@@ -10938,7 +10992,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-23",
    "bt": 2,
    "co": []
   },
@@ -13929,7 +13983,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
@@ -14590,7 +14644,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
