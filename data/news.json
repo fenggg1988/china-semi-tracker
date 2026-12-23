@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 14:57:02",
- "count": 3748,
+ "updated": "2026-12-23 15:11:39",
+ "count": 3749,
  "items": [
   {
    "id": "65c05843fb5a6af5bde3ecf01a9d28946639c21e",
@@ -68,6 +68,21 @@
    "last_seen": "2026-12-23",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "6f2ad81de1ab3d7e397ab0026c86c9569e00ac00",
+   "title": "华为 nova 17 系列手机处理器信息曝光，View 阔直板有望首发麒麟 9015S 芯片",
+   "url": "https://www.ithome.com/1/046/216.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-23",
+   "summary": "IT之家 12 月 23 日消息，本月早些时候，博主 @数码闲聊站 刚刚曝光了各品牌预计会在春节前登场的新机，包括小米（含 REDMI）、vivo（含 iQOO）、OPPO（含一加）、荣耀和华为（含星芒）。小米 18、REDMI Note 18 系列、REDMI Turbo 6 系列vivo S70 系列、iQOO 1",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "2ba4bae347ce7f8e756dd45e2261d8e66aef965b",
@@ -14534,7 +14549,7 @@
    "published": "2026-12-03",
    "summary": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
