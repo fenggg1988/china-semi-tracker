@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 09:53:31",
- "count": 3730,
+ "updated": "2026-12-23 14:46:25",
+ "count": 3744,
  "items": [
   {
    "id": "65c05843fb5a6af5bde3ecf01a9d28946639c21e",
@@ -37,6 +37,32 @@
    "source": "GoogleNews·手机新浪网",
    "domain": "litho_machine",
    "published": "2026-12-22",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "bf03301953432d1a1a270ba60e3a6e875a7f1b8e",
+   "title": "一则大消息！光刻机概念逆势走强 国产替代逻辑再强化(附股)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjWjhsOGlyUEd5YUJSV0lsaVN6cDBEU0M4RXdLdlktLURFcWx5Tzk2cDA3MWsyNHBKeHZBZFNmaHBxMkRLZWlqMTdQRmFuVmVtMlhfQUNiSVhSdkxpMG1hdUFFaWw0WFZTNkE?oc=5",
+   "source": "GoogleNews·中金在线",
+   "domain": "litho_machine",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "11f4fcf82d30e956862675c3d0cae80265b1a240",
+   "title": "美股芯片股大跌之夜，国产替代没有退路|中国半导体行业协会|英伟达|光刻机|国产替代_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xZDlNOFFDZGRNRmRER1VWQ214cjA1UDJYTGpMQmRCS1ZvNGY0UVJ2UjZwZWNmMW11Q3J2SFVNazVjaTIzMVhsbzlFNnFJdXZPbGVEZjlfQjRNREl4c2RfTUQ4QQ?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
@@ -232,6 +258,168 @@
    "co": [
     "长江存储"
    ]
+  },
+  {
+   "id": "4bd7aa05405361b8013014525357aab2d3851ad7",
+   "title": "AI芯片测试撞上“功耗墙”，爱德万测试V93000如何见招拆招？",
+   "url": "https://www.laoyaoba.com/n/1159928",
+   "source": "集微网",
+   "domain": "logic",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0d4f0f5793ff5959c68c792de2f40cdff6a9700b",
+   "title": "中船特气喜获年度半导体上市公司领航奖（电子特气），“电子特气+含氟新材料”双轮驱动格局清晰",
+   "url": "https://www.laoyaoba.com/n/1159891",
+   "source": "集微网",
+   "domain": "photoresist",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "905ea71c0768931193f03a0c699b2befaca0ca5d",
+   "title": "MATCH法案将落地，影响几何？科创芯片ETF汇添富(588750)指数跌超2%，国产芯片自主创新势在必行！源杰科技逆势涨超2%，接连斩获40亿元大单",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hcldveWRBbkg0YmphSDJOREFQVHBCRmI4RW8tT0VWMDVJUWtsS3NMRTl2TzFKaXloTlY0cEpQYlJtbG9hanBPTkZpbm5QbFczNjQwa2Vtamg?oc=5",
+   "source": "GoogleNews·Jiemian.com",
+   "domain": "optical_comm",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": [
+    "源杰科技"
+   ]
+  },
+  {
+   "id": "9220b47029fe4da4b11e66305d939c1e17c4a794",
+   "title": "美国光刻机禁令再升级，掐断售后，反送国产黄金窗口期",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtMUdSX29wS1hROEIzSURqeTFzbHo4LWdvdUo2aWFpalJxOTYzczZrbGxRVFlUSnROX1lGWHptdVBhXzZ6ek4tYWMwcUNFRGpGZmFr?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "litho_machine",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a980fb3821cb7ea6a9782bf0835687b393b13554",
+   "title": "茂莱光学(688502.SH)：使用不超3.5亿元闲置可转换公司债券募集资金进行现金管理",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVVp1UThQdDZ2ZkNCb0dpT1k5RHNEbGVtM3hVN3B6amJncS1zWFVTMlJyblJRZUljQU9QQlo0WWJIU3VucWpzSHdiWDFWMlp1YXFfT0xEcmNRS2wxWEwtMHg1TVFiZzAxYkVZMV8xeGZFWHdWZTc4RDRRekhiQ2U3WlY5UnFZSmZiWVJvY3Bad3FfRlpuTVZVcFNSTDR5SWlY?oc=5",
+   "source": "GoogleNews·AASTOCKS.com",
+   "domain": "optics",
+   "published": "2026-12-22",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": [
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "91d4ea1f1886397e02dfcaf6df561b76c55098fa",
+   "title": "光学光电子板块短线拉升，波长光电涨超10%_股市直击",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY3pxWW94OTdfVGdjZ2o5X28weW1WZGZLa0xnYlF5b2VET2s3RzZfdGtvU1NMcHZmbTdGYU1uUF9MY3RJSXhIaHpHem5vaEMxb2VKQlZfRUxrSEpITTF1V2h3?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optics",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": [
+    "波长光电"
+   ]
+  },
+  {
+   "id": "680185abd639a6b246ea810d36aa8bd6726cb195",
+   "title": "从622万元到11.77亿元，羲禾科技铸就独立第三方硅光芯片商的高增曲线",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZEpURkFpTDMtaTdOSVFqeTdfeUotY19mRVdDb3QyQWpMQy0tM1dIQ2ZWZkNxNXBvcXo2Tkc0WVlkWmxjbUthNVV6eXBReF8x?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "optical_comm",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3061aefd2875a71529a9a74b4dc572db53a95bc0",
+   "title": "IEEE：2027年，中国存储芯片制造商将走向世界舞台",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80bzlWWS1TOGxNUWN1TW9rX0kzbVltc3RyWXA5bWJuS2NqVFdjbFlycjZ5MU9lQ0hxSWtxcWJWNExsdWhueGlnU3lYbE5kQWxFSzJfQ0FtUUdUSjFWSDN2VQ?oc=5",
+   "source": "GoogleNews·信息化观察网",
+   "domain": "memory",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "51c4fa96f84bd9d65a4253aacd89f6215b8156d4",
+   "title": "2026长三角出圈城市年报丨长鑫造富神话背后的“合肥模式”",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02ZEpiY3VpY1pHYTI4RnFvaVlyLXd5VDFUUHpjM3JtZ2NQcHhsd3lUYlZvT3NveHF5Yk15RkJaVk40OTExcGJyS0hzZHVYeGhKS2xIdmZNZExxdw?oc=5",
+   "source": "GoogleNews·上观",
+   "domain": "memory",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "78c1dd0b223effff790cfd99bbb367012cdedf04",
+   "title": "武汉一企业，拟获长鑫科技5000万元入股",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzlxR2d1aWstVmJSVFpubGl3SGRyZWY5Zl9MOHdvLVZmTkxMNHhjODljRTdDQjBDdlN0Wkh4eW5OTWNVRFMyc2R3YnBVQUV1c1VncGMzTTlBdXoyNzQ0NEZScWNCa0FWcVNHQWgzM0ctLWRBM01KaG1ocXZYOEhvOUZJMVBaZ2l5Tllfdg?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2026-12-20",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "90be24181229e52a1362cbf1c25893e88b726cbd",
+   "title": "存储龙头、通信巨头突传重磅！长鑫香港22.65亿元入股中兴通讯 - https://www.mrjjxw.com/",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SWV9WUmxyWFZwd0MwdG5ITTdpdzBsU2Eyc3pBVjZweXd5TmZQUGJvUjZWMWpwUkp6dGRmTEVabVl5ZnVHN3Z2UUZOU0ZTb1Nyc2Z6NERsUHdLQ3dPczM4MXNZOWxpZw?oc=5",
+   "source": "GoogleNews·https://www.mrjjxw.com/",
+   "domain": "memory",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9a08ec1d4355d7b769d915be1ce6dcbb7d3b8ecc",
+   "title": "Counterpoint：Q3 全球“晶圆代工 2.0”营收 1094 亿美元，台积电吃下大部分增长",
+   "url": "https://www.ithome.com/1/046/189.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-23",
+   "summary": "IT之家 12 月 23 日消息，Counterpoint Research 发布最新 Foundry Market Supply Tracker 报告，2026 年第三季度全球“晶圆代工 2.0（Foundry 2.0）”市场营收同比增长 31.5% 至 1,094 亿美元（IT之家注：现汇率约合 7,343.37 ",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "e1ff26ce54e7c7df08e53048d39fb41f553ab7ad",
@@ -565,7 +753,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
@@ -1204,7 +1392,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 2,
    "co": []
   },
@@ -2027,7 +2215,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -2247,7 +2435,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
@@ -2288,7 +2476,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -3336,7 +3524,7 @@
    "published": "2026-12-05",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
@@ -3547,7 +3735,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": -3,
    "co": [
     "长鑫存储"
@@ -7030,7 +7218,7 @@
    "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-23",
    "bt": 2,
    "co": [
     "长鑫存储"
@@ -7729,7 +7917,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -7882,7 +8070,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": -3,
    "co": []
   },
@@ -9630,7 +9818,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "bt": 2,
    "co": [
     "中际旭创",
@@ -10290,7 +10478,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
@@ -10549,7 +10737,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 2,
    "co": [
     "茂莱光学"
@@ -13245,7 +13433,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 2,
    "co": [
     "长江存储"
@@ -13924,7 +14112,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
@@ -25524,7 +25712,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
