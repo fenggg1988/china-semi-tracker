@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 16:15:36",
- "count": 3753,
+ "updated": "2026-12-23 23:25:06",
+ "count": 3766,
  "items": [
   {
    "id": "65c05843fb5a6af5bde3ecf01a9d28946639c21e",
@@ -111,6 +111,45 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "7ab86e1ce71d455b47d4b06974598a16195f20aa",
+   "title": "前英特尔 CEO 基辛格谈中国半导体技术突破，提及自由电子激光器 FEL 路线",
+   "url": "https://www.ithome.com/1/046/582.htm",
+   "source": "IT之家",
+   "domain": "litho_power",
+   "published": "2026-12-23",
+   "summary": "IT之家 12 月 23 日消息，前英特尔 CEO 帕特 · 基辛格 12 月 16 日在 Semafor《Future Proof》播客节目中谈及中国半导体产业的发展时，提到了自由电子激光器（FEL）技术。他指出，中国企业很明白短期内难以追赶现有 EUV 光刻技术，因此可能通过新技术实现跨越式发展，并以中国自由电子激",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "3076ad308bf7d27623de803a6d1601622f66f4ce",
+   "title": "Intel前CEO谈中国半导体：追不上EUV但会寻求跨越性突破",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tVm1kS05SSm5wdkxnZERINDBtMGNLdHhfMW9SQm1WYy12bGJtb1E3VWswdkQ4bVR5UC1nY3Z2QUJVUG52LWhvNzcyX1dmY0RGUEoycldRTWY?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "8f53db2185b2fe8d21dc07e24b3bbceaa6f467af",
+   "title": "3.俄罗斯开始交付首批国产光刻机；",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJQ1A0alFYeEVkWG9GRDdYRVU1a3BKWE5xSXVBYzhPbEdmLXFNNklTdmc1NXo3V2JsdERoSGo2em9UQ2c?oc=5",
+   "source": "GoogleNews·集微网",
+   "domain": "litho_machine",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "2ba4bae347ce7f8e756dd45e2261d8e66aef965b",
@@ -524,6 +563,116 @@
    "co": []
   },
   {
+   "id": "963b03cc45a644f4a02a485a824c26e329d84887",
+   "title": "美光拟引入SiC解决HBM散热问题",
+   "url": "https://www.chinaflashmarket.com/a/184529",
+   "source": "闪存市场",
+   "domain": "memory",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5c55271298f74635bcc3d3e2645e136a440a0a7c",
+   "title": "[流言板]阿斯麦CEO：对华售光刻机13年前机型，谈对华光刻机出口策略",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xVTVydW1NaWJPcDdEOUI5OWQzSFZOQkx0cHBFRHk2LVBySU5MTi03Q2F1Xy1Fd0VidS1JUU45QU1IbGdhMzY0VmhaNEtLZw?oc=5",
+   "source": "GoogleNews·虎扑",
+   "domain": "litho_machine",
+   "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5fe012d4ec787246147713f8f4cbfdca5165b2cf",
+   "title": "美国加码AI芯片出口管制，影响如何？芯片ETF汇添富(516920)指数回调跌超2%，ETF昨日逆势吸金！源杰科技再获超24亿元激光器芯片大单",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zSm53LVJ0S3RKc2tFQ3FmejN1QlhVMUwwY1p3VXZmRXZyS09rOFhLZS1SV25mZXBOX1pudE43aHFObzZrZVl6djNHeDJjYm1oUGIyX2tSTXQ?oc=5",
+   "source": "GoogleNews·Jiemian.com",
+   "domain": "litho_power",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": [
+    "源杰科技"
+   ]
+  },
+  {
+   "id": "0df37b3da3eceb48f987cf283254a7620a2b4f8c",
+   "title": "猎奇智能上市加码光模块装备！通信ETF华夏（515050）表现强势-E点即通",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmbFJ0YnJMWGpVRTdNNEpCdGRFMUF2R1VKVVpBd1NVRHRHZE9kb1UwNFVKNlhTdGQwVGlpb0tTM1NyYkhaRU90YWwtVTFIYlZnQnh6MzFUNVVWSUpTUGxwME15M2stOW00azZZZHUxcGQ?oc=5",
+   "source": "GoogleNews·金融界",
+   "domain": "optical_comm",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e93f05ed5db508f665bafb86e18c0b171e41e1ee",
+   "title": "Q3全球晶圆代工：水涨船高，各渡其河",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIOWxJWFktc3BlNzlkNl9mS3lmOERpLW5SNlVsS0s2dFdMS2d6NjRVemFTdE12MW1QUHJmZmVLU1EwWWh1SnVxSExHVE14dw?oc=5",
+   "source": "GoogleNews·36Kr",
+   "domain": "logic",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d8c356ad7b2e3b783d71c0674355044ef5d30488",
+   "title": "资金动向 | 北水净卖出港股14.08亿港元，抛售中芯国际、腾讯",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQnRFdEpuUHFuTjhlN0R5RERwZ25acXBFZWQwN3ozQmozNEJlTDM2UTlvRGk5bGlHczB1ajVjcDZZcUhoV1Z1QUY5TVFyd3RXbUlXNkZSSzNBem11UVhPOGJjU3JsdmJfSVdfd1hRekxMS01EV0x0ZGZPSE1UWkV0RUZrMA?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "logic",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "e6c949fcbba9a20b8b07aaa82a5197b1c4a1e40a",
+   "title": "长江存储武汉岗位上新！还有天马微电子、TCL招人",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45RzlydzBxVUgyWGlmNVFDenphUDFLemRBTWRfRFZJSkR6VmJjeUR6dEs3YlFGZlVQUXVjZkhmWlpWdEI5UGY1OThwQmE?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "785bbf26326589c6f146f6ec92f5f2d9ce5fd537",
+   "title": "战投联讯仪器子公司，长鑫科技“补链”棋局再落一子",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jZmRPZmE5UU5BZ29LeVpvR1ZnNnE4a3J5TllyYjYwOFNfeUp4Q01MMndiTFhFRjZmLW03cXp0VEZ3QzdfVTltcElUb21JOUo3MFJaUTVfUkJ6dGxqU1RqbFdNbzQtaW4wNy16VjRR?oc=5",
+   "source": "GoogleNews·中华网财经",
+   "domain": "memory",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "d5fe0e2ba13981eb92a88c213cf1d03d6086826a",
    "title": "打造中国版KLA服务先进制程芯片量产，芯率智能完成数千万B++轮融资",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5NN0o4YVpwZTFNVlZwd0k1WEV2OFh6c3dQQVNWRUtYSEpGeUxoLTNKREhJT0JtTE1BN1gzaUZ6aDRhODJu?oc=5",
@@ -548,6 +697,36 @@
    "last_seen": "2026-12-23",
    "bt": -3,
    "co": []
+  },
+  {
+   "id": "7d31b44aff9d6944793723662eef70dc54fa746f",
+   "title": "新易盛 高速光模块放量提速 产能兑现迎估值修复",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbmVRWWNlQlBmTG1iOUtRWUV2VjdPTFJwcVpFOVpWakdBSmpQN3A3cnl1Ylg0MkF3Mmd4d3RfcEVONDJFbVBDaTI5Nm1wUjFXdHRKVE10a05Kbng3Vkx0aw?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-22",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": -3,
+   "co": [
+    "新易盛"
+   ]
+  },
+  {
+   "id": "1870e4dc1bc820e1f45a662548bb985e786c185c",
+   "title": "源杰科技再获17.8 亿元激光器芯片订单，两笔合计超前三季营收- 光模块",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yZDI1V3J4THNYSEpVVjRucU5sMU5TREtCVzBMTTZpamk5SldOUzNlSE1va3NsTWRiaE1RUjlPMjlNQ1pUMFUyOEl1MVY5cHg2ZWcweA?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "bt": -3,
+   "co": [
+    "源杰科技"
+   ]
   },
   {
    "id": "e1ff26ce54e7c7df08e53048d39fb41f553ab7ad",
@@ -2317,7 +2496,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": []
   },
@@ -2470,7 +2649,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 2,
    "co": [
     "华为"
@@ -3369,7 +3548,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -3397,7 +3576,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -5375,7 +5554,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-23",
    "bt": 4,
    "co": []
   },
@@ -45322,7 +45501,7 @@
    "published": "2026-10-16",
    "summary": "",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-12-23",
    "bt": 2,
    "co": [
     "鼎龙股份"
