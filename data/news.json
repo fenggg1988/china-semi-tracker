@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 09:04:31",
- "count": 3786,
+ "updated": "2026-12-24 09:17:21",
+ "count": 3789,
  "items": [
   {
    "id": "95f1b2cf5f03f84d660e07035313bae722edd374",
@@ -268,6 +268,47 @@
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
    "bt": 0,
+   "co": []
+  },
+  {
+   "id": "36a6f9bbde5c26a934a7f2e1c5b721562c7f9636",
+   "title": "临近尾盘想起来光刻机了？ ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DMVA4djZMUGFQMllkMzFsakpMWnhkZGNoUUFzRV8yRjF6TDlrM01neXp2R0RLMGJNUUJOM19WSEN3NXdUanBwNHJYQnRJNkgzMmR3ejlmZ0duT1NEWkNQZVo2MA?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "litho_machine",
+   "published": "2026-12-22",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "13f4fde5c26c7c4f3e27777b6d69dabf8e92b5bd",
+   "title": "国产算力迎来收获期，昇腾 950DT 接力，华为盈利曲线要向上跳",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTd29Zd2h3RjY2NEgyeGRRSXNRcFNoaVpReTRUQUpwVXVxUG10MVdacnRZLTdRbV9yZVJaSzVaalhuVm5SN2gyM3FrbjZfb3BHWmtYRTZn?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "logic",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "5c9d4d525637649d1ff789fbf987b1dd914540b9",
+   "title": "“亿元级”融资频现！光芯片真香了？",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CMG52LXdsTHZyNEwzcURrcWZaVUtpcU82T0xTVFpqaXF3T3JRanRsMG5tVGNFejBEV0p2cXhNUzJNampBRjdubndoWEVlcmlFTWow?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "optical_comm",
+   "published": "2026-12-05",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": -3,
    "co": []
   },
   {
@@ -880,7 +921,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": []
   },
@@ -2349,7 +2390,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": []
   },
@@ -3172,7 +3213,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": []
   },
@@ -3708,7 +3749,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": []
   },
@@ -3816,7 +3857,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -4947,7 +4988,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": [
     "剑桥科技"
@@ -8943,7 +8984,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": [
     "长江存储"
@@ -10986,7 +11027,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -12469,7 +12510,7 @@
    "published": "2026-12-06",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": []
   },
@@ -13860,7 +13901,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-24",
    "bt": 2,
    "co": []
   },
@@ -14810,7 +14851,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-24",
    "bt": -3,
    "co": []
   },
