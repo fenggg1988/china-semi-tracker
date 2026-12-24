@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 14:54:58",
- "count": 3797,
+ "updated": "2026-12-24 14:57:17",
+ "count": 3798,
  "items": [
   {
    "id": "95f1b2cf5f03f84d660e07035313bae722edd374",
@@ -9,6 +9,19 @@
    "source": "GoogleNews·DIGITIMES",
    "domain": "memory",
    "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 4,
+   "co": []
+  },
+  {
+   "id": "ed3020ccb806efd5125d643bb3f438e438193a34",
+   "title": "不靠先进制程也能拼算力！国产RISC-V芯片实现量产：12nm工艺",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RdnRBdEZMNURHUHFJZ2dtQTVVZzJ0TjBWci1qNk1TU2NObHJtWGdad20xZ0NUOW9qY3ZxZ2NmbGFuTTduRmhPcWJmQUZLNTAtRjl3?oc=5",
+   "source": "GoogleNews·Sohu",
+   "domain": "logic",
+   "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
