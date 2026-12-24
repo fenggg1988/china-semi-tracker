@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 09:17:21",
- "count": 3789,
+ "updated": "2026-12-24 14:54:58",
+ "count": 3797,
  "items": [
   {
    "id": "95f1b2cf5f03f84d660e07035313bae722edd374",
@@ -299,6 +299,84 @@
    ]
   },
   {
+   "id": "88f345f26592324002925e9a6f29213547886602",
+   "title": "三星 Galaxy XCover 8 三防手机曝光：配橙色镜头环，主打皮实耐用",
+   "url": "https://www.ithome.com/1/046/773.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-24",
+   "summary": "IT之家 12 月 24 日消息，科技媒体 SamMobile 昨日（12 月 23 日）发布博文，报道称三星 Galaxy XCover 8 三防手机通过蓝牙认证，并分享了一组渲染图。根据蓝牙技术联盟认证平台显示数据，共列出以下 3 款型号：SM-G586B：国际版SM-G586U：美国运营商定制版SM-G586U1",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "84f4e638edc799411468c7aff182e172301cb654",
+   "title": "消息称 SK 海力士不再投片 128 层 NAND 闪存，加速工艺升级",
+   "url": "https://www.ithome.com/1/046/655.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-24",
+   "summary": "IT之家 12 月 24 日消息，韩媒 the bell 当地时间 21 日报道称，SK 海力士已不再向其 128 层 V6 NAND 生产线投入新晶圆，生产线将在既有晶圆完成制造后停产。IT之家了解到，SK 海力士在 2019 年实现了 128 层 3D NAND 的量产，后续又分别在 2022、2023、2024 ",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ceeac55e4e35e5f466a8c525c9933868914bf29c",
+   "title": "我国光刻机曾从世界前列沦为落后世界20年，根源就四字：造不如买",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwazZYYkdVSHR1bkgxcHlGVHBER1F1UUZrX040bFhZaW1CQWZQMnVxTHVpSVV0MUk2Y1lrNnYxdWxJbWRmQ3ZUbEgxNWhJX3VuaVNJ?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "litho_machine",
+   "published": "2026-12-07",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "956b27e42aeb5a0d7e2cbc96c499e9246e5b9ff8",
+   "title": "阿斯麦拟游说美国国会，争取放宽对华光刻机出口限制",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdE1HUHZLQWFTZVdCZXI4NFNLSzZBdkc1d1ZEX0lSRE82ejZtMnFHR25HbXRvZ3FuOW9GSGRpMlR0ZXdob1BZTW51elhaXzVaX0x2dUpVOUZlREZKM2RZN2RyR2ZSN0NYcWFzTUJsd1lqT0VFMFRKckNmbHZtOFVWdkxxMG9sdWdWNGJWbllUVzRhWURwanNyNGhmajZodWhZX0hmdjJxSGg4anhHUE13SnhYVUlSZnAxNXpvQWdtaTFnLTNKQ0d0cA?oc=5",
+   "source": "GoogleNews·TradingKey",
+   "domain": "litho_machine",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0d93f08223d39b424df9f72cf4d4d7a43eb24164",
+   "title": "米莱芯程工商变更新增7家投资方 攻坚DUV投影式光刻机",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VVzdFUnhicWJHR2lBajVzR19rOS1nZUxqdFdicUJDUzlRVkVsb2VUbnpPVmluZjhnVnNwbkZYdnNHVThYZTBWekg5aDlTbE92T3BpeGluUHNwUURqMlVFcUl3?oc=5",
+   "source": "GoogleNews·观点网",
+   "domain": "litho_machine",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f8f4bf75354151de0610dd7a86286379e4de8ee5",
+   "title": "光模块供给瓶颈凸显，资金聚焦“先锁先得”龙头，创业板人工智能ETF招商（159243）标的指数盘中拉升",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NdmRFdEtiNnNlcWV2TkdBZXBMVVZvRXFla3JPNUdyTzdQVnhnc2N2dHdRdU14Wk5IMWNFZHhBZ2FxWExGd1hPTjkzVHdoMl9CeEF5UFk3bXl3a19wNERzQw?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "optical_comm",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "5c9d4d525637649d1ff789fbf987b1dd914540b9",
    "title": "“亿元级”融资频现！光芯片真香了？",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CMG52LXdsTHZyNEwzcURrcWZaVUtpcU82T0xTVFpqaXF3T3JRanRsMG5tVGNFejBEV0p2cXhNUzJNampBRjdubndoWEVlcmlFTWow?oc=5",
@@ -310,6 +388,34 @@
    "last_seen": "2026-12-24",
    "bt": -3,
    "co": []
+  },
+  {
+   "id": "39f2d0e28e5d23a2dae7403b070c5e622b80d019",
+   "title": "TrendForce 预测：三星电子 2027 年有望拿下四成 HBM 总营收，重返市占第一",
+   "url": "https://www.ithome.com/1/046/813.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-24",
+   "summary": "IT之家 12 月 24 日消息，TrendForce（集邦）今日发布 2027 年 HBM 市场营收份额预测：整体报价相对较高的三星电子和美光将实现更大市占，其中三星电子有望以 40% 重返 HBM 营收第一。制造商2026 年2027 年变化三星电子34%40%+6 个百分点SK 海力士45%32%-13 个百分点",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "148c64e4852421d38f08f6d9be0f0d9ac970683f",
+   "title": "新易盛 800G光互联需求提速 Q4产能兑现带动估值修复",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5saXJpMmYxSFk3eTRKRE1zT3RfbVJZSDlhb0hSdmFkQ1ViUU81QUdHNHJXVHYtUjM2TmY0Qy03aVVOeXQtNy16VmpZYU9HQkdzMy1wRDVldzB4MmY4aDZYbw?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": -3,
+   "co": [
+    "新易盛"
+   ]
   },
   {
    "id": "65c05843fb5a6af5bde3ecf01a9d28946639c21e",
@@ -947,7 +1053,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -1479,7 +1585,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -5781,7 +5887,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": []
   },
@@ -10418,7 +10524,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "bt": 2,
    "co": [
     "中际旭创",
@@ -14713,7 +14819,7 @@
    "published": "2026-12-04",
    "summary": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-24",
    "bt": 0,
    "co": [
     "长鑫存储"
