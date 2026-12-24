@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 15:21:59",
- "count": 3800,
+ "updated": "2026-12-24 16:12:36",
+ "count": 3805,
  "items": [
   {
    "id": "95f1b2cf5f03f84d660e07035313bae722edd374",
@@ -403,6 +403,71 @@
    "co": [
     "长江存储"
    ]
+  },
+  {
+   "id": "4763445e410193d5b2aacb69c7453c6e6968f9e2",
+   "title": "安孚科技12月23日回应光刻机供应链话题：华昇迈核心组件性能可等效替代原厂产品_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ISWp1bWlIQXJoNW5JVUdCcVkzd0NxbjhOdzBURVEyNkRVV1ByYVBkbkJIRzVsY0tkc2pNSTNZV0VJTks2STZJdURCblcyVTUxaGVkWWhYemRUVTBlT2J5M053?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "litho_machine",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1ca5f7a4fa141bb91d4f1c9811838048af33f919",
+   "title": "鑫巨宏：芯片基座全球市占率近三成 光通信元器件成主要增长引擎",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45RmFZWTRGLWx3ZmxIc3hwRXQ2OXhaMGFDNnY0ZmNKRW9vRjY3RGt5N25GVzVkY1BvMnhNX29sYURsODMxTnhXdHdEVjBQQ2tzbWEzN19kVUQ?oc=5",
+   "source": "GoogleNews·文轩新闻",
+   "domain": "optical_comm",
+   "published": "2026-12-22",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9954696c214f68801a3c7888d345cc0a4dcd5d69",
+   "title": "26亿入股中兴后，长鑫再斥资5,000万入局上游测试设备- 领导力",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sSk0xYldKaGp5dEQ1RXE0LTY3dmhQbzZldTlXenpia2JUMFVxN1BLNkRKazV5OVdpUzY1eTQ3eVNKWmVKdzgxVFh2eGJzQmcxeEs5UGNhQQ?oc=5",
+   "source": "GoogleNews·Forbes China",
+   "domain": "memory",
+   "published": "2026-12-21",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f7c6850bb4cad14ad3c43b8ae6edb333a70cad83",
+   "title": "长鑫科技，“看上”联讯仪器子公司",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zajEyTTY0VmpXM1FtX1Z1TU4wc1lPNXlFbmVPeDk0N0RhX2Z4a1lpZkFIRDFMUlNXMkw0bjdXUWxudlRSNHNQRmRUUnNTMktiVXhQVGI3RzBsejBEQ294aGw2UDg0Zw?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "memory",
+   "published": "2026-12-19",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9e56e174468594cc72644f925680344793aff052",
+   "title": "【活动报道】“智算新底座”-先进封装・光通信・存储支撑AI产业跃迁分论坛在杭州成功举办|求是缘半导体联盟",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLRkoxbE5GSjYzNFVYQVVYV0NoMjBNVENTSFdpb25abkZXNUgwVG1MMTlzX2lZWERfajRtb0pXcXZaSEMzMHlMc0t2aHdZeW4xOUhxTUl3?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "optical_comm",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "5c9d4d525637649d1ff789fbf987b1dd914540b9",
@@ -7042,7 +7107,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-24",
    "bt": 4,
    "co": [
     "天数智芯"
@@ -8444,7 +8509,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "bt": 2,
    "co": []
   },
@@ -9578,7 +9643,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-24",
    "bt": -3,
    "co": []
   },
