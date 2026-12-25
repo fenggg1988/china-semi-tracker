@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 15:38:06",
- "count": 3851,
+ "updated": "2026-12-25 16:30:53",
+ "count": 3856,
  "items": [
   {
    "id": "180154b38864acb79c7e7a6aa61d826a44f824b5",
@@ -83,6 +83,36 @@
    "last_seen": "2026-12-25",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "bb1dac147f6e9418abde651f91d7ddf6c79c2ce6",
+   "title": "华工科技：800G和1.6T光模块已批量交付",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41ZXlncnN3SlMxV2U0NHY5VEJLS2RJc0VsN1JmZ0ZEUTdMRkFHQWdDZVlyM0JQWmh4eml1MWZqTlRPSkFwUWZzYWZ5Wi1feXFvazZxMHRpemU1LVc4Z3Y4dA?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 2,
+   "co": [
+    "华工科技"
+   ]
+  },
+  {
+   "id": "90b9697403ed671e006ec8761353dbdfc30740eb",
+   "title": "德科立：公司1.6T光模块的各项性能指标按客户要求进行设计和验证_股市直击",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yRzltcHZGUDkzUHZld3RBbDJnLWtZSnJreDRRVURsNHVuV2F6M0VtQnRQZ3M2SEowTzdUSF9pTUowa2Y5SmtaYmQ4RXVhdmZ2SmphU3JhSkkwaVBHdUo4eDR3?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-21",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 2,
+   "co": [
+    "德科立"
+   ]
   },
   {
    "id": "cee4c3f3270adc6844332d28b2218d56266826c4",
@@ -431,6 +461,47 @@
    "co": [
     "茂莱光学"
    ]
+  },
+  {
+   "id": "33a1f0c6257df1d4ad79c39d00bda73439bddd16",
+   "title": "去电容 VS 垂直堆叠，DRAM 下一阶段怎么走？",
+   "url": "https://www.chinaflashmarket.com/a/184535",
+   "source": "闪存市场",
+   "domain": "memory",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e9353b6af7bc1ef3bd57b2c1374641fae0cc929a",
+   "title": "11.25早评：北方稀土、西陇科学、常山北明、赛力斯、巨轮智能、中际旭创、生益科技",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc0pwUFV1MlFRSzdTaUw2V1JqalEwSXhsTUJGMTM3M25nNWdQTjFIX1FmRGJjZThMRkJtLUlfdjFsTldBbXF5SlhLWmtnR3h3U3U4Ny1Ebkx3WGFBQlJvaWFaOW02N3BkUjNELUpQY2tlMnpYVklQSkRyTUFJbEQ5SGhkZnZ6ZmVwUUdhQlp1NEpGYWZ6UnJFMm5WcGdCOGRwREJfRno2dEhBZmc2ODhGd3RhdmxDaXBjNWFMVmlxcHVRbDFTTkpQbkRkdjF4MTJOWC1RQXJxaWFOQl9CQk5CbjBjMW11Y052TGdCYWZnd1JZR1ZXMnlPQ1kxX0FDbk0?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "optical_comm",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": [
+    "中际旭创"
+   ]
+  },
+  {
+   "id": "f47af2a0fed029aa08873e3dbd12cc586e2d4c55",
+   "title": "羲禾科技登陆科创板，嘉御资本不到100天连获两个光互联IPO",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXlSQ21kTUgtUDF6Qzc0b2xSNHZNdWRZeFNuaVdveF9CTHVtWG9QUkRmam5ZREZsSVpjS3NFNDc2cC1pdXhVZ1NseU40NzI4M3VnT0tSdXJCMWpMTHZ0ZHBOYW5ydmJlNV92YTVxLXpIQzNJSHpuMGRaeTFrMUlYLWMwT3VDX1pvQXZ2aA?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "65d88eb82381d6d338e2e53008dafec4af03ada2",
@@ -921,7 +992,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "bt": 0,
    "co": []
   },
