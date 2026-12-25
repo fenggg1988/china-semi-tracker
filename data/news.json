@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25 12:08:58",
- "count": 3840,
+ "updated": "2026-12-25 15:13:58",
+ "count": 3849,
  "items": [
+  {
+   "id": "180154b38864acb79c7e7a6aa61d826a44f824b5",
+   "title": "攻克磷化铟CMP抛光难题，意芯微荣膺“2027 IC风云榜年度技术突破奖”",
+   "url": "https://www.laoyaoba.com/n/1158542",
+   "source": "集微网",
+   "domain": "photoresist",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 4,
+   "co": []
+  },
   {
    "id": "95f97cedb3a57508d7df79e92f2e8e870d592fc2",
    "title": "5层混合键合堆叠！华为自研4096-bit超宽HBM内存，昇腾芯片一年一代、算力翻倍",
@@ -37,6 +50,34 @@
    "source": "GoogleNews·讯石光通讯网",
    "domain": "optical_comm",
    "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "744db85d8927e0949d6fbb10fd71a4da7ed287d3",
+   "title": "华为昇腾年出货超100万卡，其他国产芯片产能也在提升",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwenUxZ1JwQlpPYVVZQ1dSWXR6WlZfVWNlVjN6cDNmdER2SFJHYjlDR2Y2SXJCVU5XSmM2c2pJbVpCbGhIOUwzOWJTWjd2bEcxV1dF?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "logic",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "fdef260aae457453743228d9c9944ca2e2f839b9",
+   "title": "购德国Sicoya、800G 硅光已批量交付！熹联光芯：常州 10 亿基地在建，科创板辅导备案启动，中金公司入场",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeVlZc1NjMWJXMGZCNTBqcmVLVFVIYTlycDJ2TlRmaG9LRFlBWW1hTjRrOS1wNnZ5RVd5Y0tJd1BwX1ljSW5PckF0ZFdwSEg3QXdSZk4xUnpmM01PbXB3RDhsN0hKYVF5ZTVJTTFWVTB5eW01ajZLRTVOTXVVNXRlV2VRUHNtMFYzQS0yM1F2dW5SM3BtYUFEWm50WlZHOWlpS3RSTnVpVTZ5X1YyY3U0bDRDVjdGdTdiMGRzZE9ObWd2TmJZYjV0bnhKbldkSER1bk5ad09VanRXN0l1YnFLWWxmWXBGN3VKM1p6dWpSNllCVzBEZVdnVHV1OFVJNml3alE?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "optical_comm",
+   "published": "2026-12-07",
    "summary": "",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
@@ -284,6 +325,84 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "73dceb980f71e7dc8553f469d5035070f9851368",
+   "title": "先进EUV应用扩大，混合无机-有机光刻胶市场预计增长至2035年 - 新闻和统计",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdFZwLUhybzc0c3hrSWlTOEhKX01raDI3cEdvTFVEem8yWllxaUhxYUUxV01aZWJ1Rm1TVGtndVJlbzFpalhXNmpsbi1vbWowOFVEbEpVeER1a1dPb0EwQjZULW5oQWdWRkZ5SXctRnFmS2I4TlJWUHI2dDRpdDN2N1RqMGhCX2Jtd2w1eGlHOFVTNVhvSXZQUm5CUkxlaXlGb0M1b2ZrcjlWX1JVTFE5ZEN0allUUTMwUm1lZXVGOWYxaWViV1ZjeVhjdmVVZw?oc=5",
+   "source": "GoogleNews·IndexBox",
+   "domain": "photoresist",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2e2090e316b8c763b1dca515c351cdbcee4b918f",
+   "title": "如果把芯片制造比作在米粒上雕一座城，光刻机就是那支决定笔触下限的刻刀。",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82OTY1R0hwTFlUSmhadDkyMFBPSWZ3QnBiUG83alpEYUl5dEJYMEJ0dnBIM0czX0pwXy1mVzdSTGkxd003Z1JuRWQxeXJrQUg2bllPTXl3?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "litho_machine",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "971b1760eefa838e20411b564db696c80ebe5b06",
+   "title": "硅光芯片设计公司的困境：一个正在失去护城河的商业模式",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uN0FLN0tkb24xSUExM21OS3dmdFh6Z2JjUW5kWDhLT1NxaUtvTVJKV05FSU5JWFhUSmkyZ3Y2QzNRNDZqT3RDUzNBUWN0WEJSalhCZEF3?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "optical_comm",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c30a0fb8c2243c41fcee0ea7969db4c286250220",
+   "title": "羲禾科技登陆科创板，硅光芯片热度与客户集中风险并存",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UTFBCQVZNc3hZcGl0M2wyZmtCb3BWZEEwckFSd3R3cmhzdGtyUDRVNEpvenFvb0w4SGg1QlRsSHFSSWRzaVhHeWNtQnNVQUw3?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d634203b75145ec9fd9882fd26b9491306685013",
+   "title": "“大肉签”！硅光芯片黑马羲禾科技上市首日涨超200%，中一签赚超10万元",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZkp4clFMTUNwV29mNTdSbWJrdmx4eHNSTHN0Y2l3VlZhM3RoYW9Yd0s2cmpWLXEwNGphVFBrUm8wNWVpazJXRmZCUldKekozbjFmVGlzRm9TYUxlN1pVYVljQzVWQjdsd0NPc1JB?oc=5",
+   "source": "GoogleNews·中金在线",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "40d66e8d66f765dc44863b5e41209845f0290a19",
+   "title": "国产存储与算力巨头联手！长鑫拟斥资22.65亿元入股中兴通讯- 产业链",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuUlJSZk1rbnEtdUpzcWdQWUpBb2ZxWW9zSkROblJFT3hPNWw0ZHo5bDlybVMzd0Utc0FOd1hhVDlQbDE0aVhSaWhaUHVlVjBXa0xsNXY5Yw?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "65d88eb82381d6d338e2e53008dafec4af03ada2",
@@ -1407,7 +1526,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "bt": 0,
    "co": [
     "波长光电"
@@ -7574,7 +7693,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "bt": 4,
    "co": [
     "天数智芯"
