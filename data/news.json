@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 07:54:13",
- "count": 3831,
+ "updated": "2026-12-25 12:08:58",
+ "count": 3840,
  "items": [
   {
    "id": "95f97cedb3a57508d7df79e92f2e8e870d592fc2",
@@ -16,6 +16,32 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "b943a02d399d71622b5cb2c7f4e6401443e831ef",
+   "title": "国产屏幕重大突破，维信诺用上了光刻技术",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFhjcFItdHQ4TnBqT2NVdktGeGdtdzhiMTdmcjlDd2RXaVh0dldXNDdDSkR6MGFicGJ5NEJpSjJzUUVWT2dGQVZKdmg2SEt0cG5PblZwOUllTUREOXE5cHRaVnlZUUdZU2RzZFVfY3RJS0g0UU5HX3RjNGc3S2hvSnAyYVE5NlVMeFJhTw?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "litho_machine",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "bee0c397e550cb2992e7a383ee8eb50ea356d812",
+   "title": "出货量超1200万颗、市占率约13%，“A股光互联芯片第一股”羲禾科技今日上市",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82cVBrWWVZNFRDdWljRWZLNFlxN1hzTlBjaTBmbUhjWGp6RVhucEc0UGNKVmk1YmdaWlhzZDNZMHhZbkVGbGJuaFdIMXBXMmNibXUyYTZLLTBRNlVpUnRWaWJmeXRsNmlNTWowY1FCYzB0X3c0ay14NA?oc=5",
+   "source": "GoogleNews·讯石光通讯网",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "cee4c3f3270adc6844332d28b2218d56266826c4",
@@ -175,6 +201,101 @@
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "bt": 0,
+   "co": []
+  },
+  {
+   "id": "562efe811dd1e55cf7d9b13ec67351b77ca18144",
+   "title": "爱普生苏州工厂：加速布局AI光模块与北斗高端晶振",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Tbll4aEU2ekp4T0JfbU5TOUthOFRkMTVMSDNJYlg1VTlNNWpuaHl4OHRVMVN5NU1zeVpjaWo5ZWdnM0hod05hekNGc2ZzY29OR2VGaXQ5b3FtT3ZLT1ZEaG83OUFuaU1GV1FNNFdoVXQ?oc=5",
+   "source": "GoogleNews·中国科技网",
+   "domain": "optical_comm",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3705d0f145c841075dafdf1dcf8384d09ea8e910",
+   "title": "科创板“硅光芯片第一股”诞生，上海企业乘AI算力东风成功上市",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSEM2Mjk0ZEJXZUQ4SjVIa3N4bDlkeE5EbVNpVkVjT2lNbVJmWFhXRjdoRzBkUUFnYzlreXBGakxBY21Yeko0QndCb3BKOThvWjNodzZwRDhaTENGR2lZZTlvLUkwQmlDNWtJS1N2RjAtME1qU09qX2lNaHk3NDZMdHM2MWZUSmQ2eGtRZQ?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7e18c553b264ca37a9783c1f6599763ff941b9c3",
+   "title": "AI硅光集成芯片龙头今日上市 高价发行引关注",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MSDdTMGEtRnRlOG1SSkEwNDVtNExQY2JzM25Vd0FEMkxTOWc0cEJpTk1NSWRneWpsZzhEMVRVUmQ5TkxZQVpQQ2l2Vkg3aWxFN0VKRnl5RlloQWViaW9EcGlGWXBER3FlTHRrNlVSWEQ?oc=5",
+   "source": "GoogleNews·中华网",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "61e6cf3a4b0b7256b3b16b3428e51aad6f73bcf7",
+   "title": "中一签最高可赚超12万元！硅光芯片企业羲禾科技登陆科创板",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRnA3V194dXVEc3BKRE1DNzBLaFFzUWtKeUVNNDhyWWQ0RlB6WVdfT2Fvem5fRm9HZHcyMFRQT1BlVnQ0Wm90S0gwYXVkR1Jrc0ZGb2VhRTA5MlM3ZVlMa1BXZFBnRGVLdm5Xb3ZZbWhwMU14RHp5RVVkTkUxSjh1b2hkb1EtMXNMbUw5Zg?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "aa7d9d4afceca23d3cdaff091969822ed93991e4",
+   "title": "高盛：微升中芯国际目标价至157港元 AI需求支撑先进及成熟制程",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40OTZQUkxzTXZrVkVmMlhvLXYzNU5PTllkNjk4MGREZmRVNGJ5UUJZZ2tOZDZUcG9UWXRnX0tsMlZYTG0ybTdRV0ZFUzlkcm5jUEN6UTBn?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "logic",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "081ddecfe13e1ef72ff7f6565e635788e0b4a2de",
+   "title": "20家光谷科创公司今迎来“毕业季”，有的已进入长鑫存储供应链",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAybVNqQllpWVB1cDN1SzBFTmxJR2xhRVhHTGgwU2ZHSE9UdThjcmtJUnZQOTdiR2FrT3NiSzByUlUyNXpWbGVFZ0o0TXhDZ0NiMThDVFFhRlRRRjFDYkxOT08zbUhTOGJNNnhudkc0SVA?oc=5",
+   "source": "GoogleNews·武汉市人民政府",
+   "domain": "memory",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "65d88eb82381d6d338e2e53008dafec4af03ada2",
+   "title": "羲禾科技88.70元上市：六成营收靠一家自研客户，CPO改写议价权",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82Qk43Yk1ud3dzemhjTkRkSm1JMGIzQTVrbEFtWjJoeVoxalh3Rkdwd2lldWV5RldIOUpZWW1icm1WWlQ4Rm5WdDROckJrY25xYzRKWlM1MVV3ZHloMWNHXw?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "bt": -1,
    "co": []
   },
   {
@@ -1574,7 +1695,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "bt": -3,
    "co": [
     "新易盛"
@@ -2052,7 +2173,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "bt": 0,
    "co": [
     "长江存储"
@@ -3531,7 +3652,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "bt": 2,
    "co": []
   },
@@ -3758,7 +3879,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "bt": 0,
    "co": []
   },
@@ -10976,7 +11097,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "bt": 2,
    "co": [
     "中际旭创",
@@ -11732,7 +11853,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "bt": -3,
    "co": []
   },
@@ -11771,7 +11892,7 @@
    "published": "2026-12-08",
    "summary": "摩根士丹利的研究和供应链调查显示，尽管制造良率偏低，长鑫存储仍已开始量产HBM3E内存。此前外界预计其量产会在今年年底启动，而最新消息证实该进程已在11月顺利开始。预计到2027年第二季度，量产良率将提升至50%至70%，届时足以开始满足中国ASIC设计厂商及其应用的需求。 阅读全文",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "bt": 4,
    "co": []
   },
