@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 16:05:52",
- "count": 3913,
+ "updated": "2026-12-26 22:38:08",
+ "count": 3929,
  "items": [
   {
    "id": "340dd9e8730046bf613ebe648db3c7284e29ad3c",
@@ -188,6 +188,86 @@
    "domain": "optical_comm",
    "published": "2026-12-26",
    "summary": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。IT之家查询获悉，苏州星钥光子科技有限公司于 2025 年 5 月由长光华芯、亨通光电、东辉",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "e04c1197ab207bc67c268f9134c3888932606469",
+   "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+   "url": "https://www.ithome.com/1/047/902.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-26",
+   "summary": "IT之家 12 月 26 日消息，新紫光集团今日宣布，12 月 23 日，旗下智遨通自主研发的全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”在天津成功点亮，测试科目全部通过，达到预期目标。据介绍，“天胜一号”基于自主提出的“紫弦”三维近存计算 GPGPU 芯片架构设计，具备超大数据访存带宽、大容量、高计算效率",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "3008b9633019e1180f936667fc2804c63e5e9394",
+   "title": "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc01OVExQRU9vSVVCVmxSZERVMGpfYTAxdkxGRndnZmVNbDREeThMUG82RVk0NFNja0t3Rm9NQzhlUnV0T0pRbm00c2k5Y2ZhNm85bTI1aVhpTzVrVzlMZjNic0lPNlQtbTR2blVUYVNVVzBPbUJCNVMtZGp4ZlNqemNEUFJPUHVu?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "logic",
+   "published": "2026-12-12",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "1b5bced351e320931640018f57248df75e65c5d7",
+   "title": "国内首条8英寸硅光量产线在苏州高新区通线- 中国日报网",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ncHBYM1BxamNBZzBZR2VERzhXaVg3LWp0NGlDVmNZYnNpTGtSS0VKSGRha1Z3eU1BV1FVV05vWG5VYm9fMzRIa25aZmJRcWlvNF8yVnJKTjZULTR2STAxUnllMVAza19ETmthbldjUWNpNEZEX1BqR3NJcmU?oc=5",
+   "source": "GoogleNews·China Daily",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "9b3821d098ddbc8e6ed1bdfa8dcce2b1bce2dfc2",
+   "title": "国产硅光制造平台建设迈出关键一步 星钥光子8英寸硅光量产线通线",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaa3VIWk5RZUNndnEzTzF3OXVyWXo2Z2FhUGpHLXhSTGFpc0RsaFdJMHdrWjh4Rk1OemRxNFBPTHhkZ25pVXhlTg?oc=5",
+   "source": "GoogleNews·财联社",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "42e64c75e98038827e0354b0a6fd881b9a40e79f",
+   "title": "年产6万片晶圆 星钥光子8英寸硅光量产线通线",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjdILWxUQkh0dUNRb0t6NzJjdzRzNEZwcHpiLUM3d0k5NUFhUUlWRHVrZlR5ZGhDcGlidmpadDlvVEdndzd6cFFseHF3YXNvN1VZY0plMXFaNlJKczBmQk5HT2sxRkhlVExfWDVjdHo4MFk4X3ZfRlF2VXdRYXhQclF5dFhuWDhaYUZrVA?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "40a0fa70931de879dac85098fb73a6cf4bff683e",
+   "title": "$N羲禾(SH688815)$ 国内：自研自用硅光集成芯片PIC（模块龙头、云厂、设备商）",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSUFrbFlnbWt4cGZiRmd2eXg1RVJfNk1idkg2b0UwZ0FEVmZwN1plUlE5V3ZLTENybTB1aUF3aUpxeTZRbFc1WGpDRkpYT1Jja2lCMU5mLXFiUHZ3RTJOOHZOdVdaOW5tSEFJMG1KNzBmOUJnQmhTZ1lxMTg2Y3hic29IMklxZWYyVktBT2JNa192YlEzdTdKUlN6RXVhODdZckQ0SlRhN21xQkFjWHctaU1NWGdYcTZ2UXVHSG5rRDFLZkZPRnJFU2t6RndWQXBEMXY1TTJ0ZlFkTmthUm9nVXloZjYxODNGaVdPejE4UkZvaXZOWHlQY0lRUGhkR25sN1E?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26",
    "bt": 2,
@@ -518,6 +598,144 @@
    "source": "GoogleNews·创业邦",
    "domain": "optics",
    "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fd38759eacb34638a3c0635eed473398bb011224",
+   "title": "海思星闪 Mesh 正式开放：主打统一组网、调度和时间三大特性，干扰中断时长仅为传统方案 1/8",
+   "url": "https://www.ithome.com/1/047/953.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-26",
+   "summary": "IT之家 12 月 26 日消息，今日，上海海思举办首届开发者大会，正式面向开发者开放星闪 Mesh。该技术定位新一代无线空间总线，主打统一组网、统一调度和统一时间三大特性，目标是改善智能家居设备数量增多后出现的卡顿、断连和联动不同步问题。海思大会公布的数据显示，星闪 Mesh 提供 37 个候选信道，而传统 Mesh",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": [
+    "海思"
+   ]
+  },
+  {
+   "id": "f14838602c91c025d85f5415f62f7ab0f7f94411",
+   "title": "消息称某厂 2nm 旗舰阔直板工程机搭载 6.39 英寸 OLED 屏，预计为荣耀旗下",
+   "url": "https://www.ithome.com/1/047/923.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-26",
+   "summary": "IT之家 12 月 26 日消息，据博主 @数码闲聊站 今日爆料，某厂阔直板工程机的屏幕是 6.39 英寸京东方 OLED 屏，搭载 2nm 旗舰芯片。结合博主表情符号暗示及评论区讨论，该机预计归属荣耀旗下。此前爆料显示，某厂阔直板旗舰工程机正在测试 2nm 骁龙 8E6 系列旗舰芯片，屏幕尺寸 6.39 英寸，电池容",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c79bafa2bca7f6726053e9a084e9f190495df583",
+   "title": "羲禾科技今日科创板上市：全球独立第三方硅光芯片厂商排名第一",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3RYWGhzNEJCaHV0X1ZZdFo0NmJRdVhjVnNZeU5pM3pXRWRsSG1KWk1FRWVJQ1dqUWlJeXQtaWR6cVZ1N3hybENUbDhlZ3Q2VkJ1OVFpOXpaZGpDbk5YdWtUcC1hUm5rZEp6NGl3Y2UxM0tCOUw0aVZRQWZvUC1yX05mQVdsT1MxQm9GbHVoY3o0NnFJRVE?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ecec6bb033d8b72f170b313a0a2db79165c91f36",
+   "title": "华工科技：公司国内算力中心光模块客户覆盖头部互联网厂商和设备厂商",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmdVJVak5Jak9KbERRZHIxUU1rOWdYbFJ4a0Nfb0ZZQllITHMtR0pHQjN4OV9DZHQyazNKUjFKZTdtNUVyWjYtOWZxWnVwRHRpY1ZfU1hBTkJQOTl5?oc=5",
+   "source": "GoogleNews·www.caiwennews.com",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": [
+    "华工科技"
+   ]
+  },
+  {
+   "id": "d809e1df880a53676c5a0e78115b43e27532a60c",
+   "title": "昇腾950配套NPO光引擎，公司是否定点、测试或供货？华工科技回应",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14QWIyaEhJOFZzcWNiajBMVjZRbURTbERzb1ZWLUs1aDBFX25DSlFEbTRUQ0ZEZkU1QTlhekR0ZFNzb0pBbWN1T2h0U2lMa2JEMFdOQmpXN1ZIRl9O?oc=5",
+   "source": "GoogleNews·www.caiwennews.com",
+   "domain": "logic",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": [
+    "华工科技"
+   ]
+  },
+  {
+   "id": "7e4df7f8a6afa3fae2d111c9f38af8a75fd6db54",
+   "title": "一众VC/PE，又收获一个硅光芯片IPO",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5icnBhYUFVWlhNYmFoV3ViT2liWDVhYy14SHN4Y2ZlY0VRV2pvRXhhZVFibjFiU0JjY205YkVxMkdOWUVpdnFaSkFyT1Axazh1?oc=5",
+   "source": "GoogleNews·富途牛牛",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9b3dfe6a36659d1b0f0d685092a6deb203f28eb4",
+   "title": "海回科技发布 4 端口 1.6T 误码测试仪——BERTO 系列",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2MXlZRW44STBSRXd0TEtNUHJUQ3BNV3dMOFp4WXBsR2hNdFJnblFsN0psbHRvcmhBQXU0ZEFEUERYc3pxQlQtNWFpbmpXTHU1?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b8459b198f295a0d9a64f4270af67c1c8829d050",
+   "title": "长江存储YMTC UC260 UFS 2.2嵌入式存储荣获热点科技TEA 2026年度编辑推荐奖",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jM2hWRlYtNWVscFM4YzdvLU1BTW5Ya2lBUVA2WnFfN1J0TldlTUgxdlRNUkZfemlHc05xb2Jqc1NWU3F1a2stWFIyS0RwZjA?oc=5",
+   "source": "GoogleNews·热点科技",
+   "domain": "memory",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "d91d2c3c9b03964f6bb23e4bfe3fff27822f6ecc",
+   "title": "长鑫科技入股中兴通讯！斥资26亿港元，拟全投算力研发",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ndmQ5VWxvOTlvNmZhZnBKOTB3Vmpqc0p1MzdkZGVCZVhRZUFSOTRwdDdxMW9ENEFlRWhIWEZoY2Q3LW5xMkpmNU81XzBIVFg3bnJqTnFB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "48af737ead2630ae5b95b9d639f2c2c3576c3eff",
+   "title": "存储巨头牵手通信巨头，长鑫科技26亿港元入股中兴通讯，中兴拟将募资净额全投向算力产品研发",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TMnNfSjdER256YVN2MzBxUTJMbU1iVktNUkFrZm5FVTVsQWlKcE9qTnJyc2hjYS1sOFppU19tY2xobjgwcjBZN3BOaERORm9GUldRa1hxejVjSVJxQVE?oc=5",
+   "source": "GoogleNews·证券时报",
+   "domain": "memory",
+   "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26",
@@ -1564,7 +1782,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": []
   },
@@ -5190,7 +5408,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 2,
    "co": []
   },
@@ -6390,7 +6608,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": []
   },
@@ -6820,7 +7038,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": []
   },
@@ -7451,7 +7669,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": []
   },
@@ -14614,7 +14832,7 @@
    "published": "2026-12-05",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": [
     "长鑫存储"
