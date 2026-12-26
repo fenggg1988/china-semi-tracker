@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 15:12:57",
- "count": 3909,
+ "updated": "2026-12-26 16:05:52",
+ "count": 3913,
  "items": [
   {
    "id": "340dd9e8730046bf613ebe648db3c7284e29ad3c",
@@ -163,6 +163,35 @@
    "co": [
     "华工科技"
    ]
+  },
+  {
+   "id": "c9b6ef2a05f8cafec56409b453b2223f7762f4ae",
+   "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+   "url": "https://www.ithome.com/1/047/896.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-26",
+   "summary": "IT之家 12 月 26 日消息，今天（12 月 26 日）在武汉光谷希尔顿酒店举办的“2026 上海海思开发者大会”上，华为旗下上海海思面向轻智能终端，发布型号为 Hi3322V 的 RISC-V 芯片。IT之家查询华为海思官网，附上官方规格信息如下：模块规格与能力CPURISC-V LINX 双核架构：主核 MCP",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": [
+    "华为",
+    "海思"
+   ]
+  },
+  {
+   "id": "01a76a2952a6ed9074755089714aa48f4c1d5754",
+   "title": "全国首条 8 英寸硅光量产线在苏州通线，填补国内高端硅光集成制造领域空白",
+   "url": "https://www.ithome.com/1/047/891.htm",
+   "source": "IT之家",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。IT之家查询获悉，苏州星钥光子科技有限公司于 2025 年 5 月由长光华芯、亨通光电、东辉",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "52ed95a9bb2f404c66238b003b0b148ef064b44b",
@@ -463,6 +492,32 @@
    "source": "GoogleNews·虎嗅网",
    "domain": "logic",
    "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "dfd8e1270d270a0ba271ae47afdca896aca85d10",
+   "title": "俄总理向普京汇报成果，首批光刻设备到位，中国芯片走到哪一步？",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfMkc1cjNJT0RpYmp0b3VrelRSeFhkZ0RyNTFjSmFKX3RncE56cEk4N18xX1FpSzBCcXZzYWJ0ZlRaWTBvd2ZtUjBqckFFTVM3QjFr?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "litho_machine",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "03e1d1f6b52f946f49837dc91ed418311010abbf",
+   "title": "从光学元件到五大技术平台，迈时光电的十余年进阶",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kME9FNV9sVnlnT0dRek5LMlNJbVRFUU1hcTVZOENZOExuTGtEcWNSTndTeFJWcjRNVWZkeWpOM29QZEJpdmtORVdDd3RDM3Mz?oc=5",
+   "source": "GoogleNews·创业邦",
+   "domain": "optics",
+   "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26",
@@ -2343,7 +2398,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": [
     "波长光电"
@@ -9477,7 +9532,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-26",
    "bt": 2,
    "co": []
   },
@@ -12722,7 +12777,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": []
   },
