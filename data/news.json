@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 14:55:33",
- "count": 3903,
+ "updated": "2026-12-26 15:00:50",
+ "count": 3908,
  "items": [
   {
    "id": "340dd9e8730046bf613ebe648db3c7284e29ad3c",
@@ -135,6 +135,21 @@
    "last_seen": "2026-12-26",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "738fbdb1402285a42433fa701647f47f186b63c4",
+   "title": "华工科技12月25日回应AI算力话题：国内算力中心光模块客户覆盖头部厂商，800G和1.6T已批量交付",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RRG1JcDlYcm5MZXVhdC1wMkYxSV9ZUmx5VDFuMG1QT3lJTUdRbXpGOUtNMVg1UE1vRUpQUElMblFmT3dmN1ZBVTFzWE0wMTZWRDYxS0RVWDhXbFRvbHpzM3Zn?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 2,
+   "co": [
+    "华工科技"
+   ]
   },
   {
    "id": "52ed95a9bb2f404c66238b003b0b148ef064b44b",
@@ -383,6 +398,63 @@
     "长鑫存储",
     "华为"
    ]
+  },
+  {
+   "id": "f58e6729784526fd2175d099d5a795fd762f1713",
+   "title": "没有EUV光刻机，为何中国芯片出口额暴增72.6%",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pQUpLdnA4dFRLZDktbWlHTTJBVDVrdmlMTURNcGFpNGNpTU9qRC1aaWhYQjdVNHhFcUd5M1ZzVU9sMXhhUGw1Y2pkeUxBcW1vNEFKVm1ZaTdLZ3lDYTRpcUpqTGo?oc=5",
+   "source": "GoogleNews·网易新闻客户端",
+   "domain": "litho_machine",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a0e3b8b1283996f24fc78b0168229214868589bb",
+   "title": "中国国际金融股份有限公司关于南京茂莱光学科技股份有限公司使用部分闲置可转换公司债券募集资金进行现金管理的核查意见",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWZoMURfX3ZZR25jVmZZMXlrZXpyeU9sazh4VHNkRE5ydE84NnlSSGNUWGgwSnp1VnZGNEh3TVF1WXFmSDZhd05iZkdWcTBhcHpqa2VOUWlCemo5aExrczJHNndnUl94WWpRSmdUNTJEMWVaZzdhdEt4bnI1alZjYUhENW9TSF9ScHFVa3FyWnZDT3JqU0NITVlrbExGQ3VDbW5FVDg3Z1BOTjhYTldVWWR4YVBMcGpyMk81al9QNTBBeWFKeXc?oc=5",
+   "source": "GoogleNews·Moomoo",
+   "domain": "optics",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": [
+    "茂莱光学"
+   ]
+  },
+  {
+   "id": "493b6bae7ef95f1493626213e8813630841bde5e",
+   "title": "海思份额翻倍至6%背后：中芯国际先进制程产线跨过盈亏平衡并开始供血多家芯片",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GY0NxSGw3bFZTb0dkUzRFa0JNaVRJWWl0ZDZpY0J5bE1PaE9aWjcxVzhFNi1oYnlHNlNTdTk1cDAzdmR6M3hfYkJSWjl5N0FsMGw2aA?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "logic",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": [
+    "中芯国际",
+    "海思"
+   ]
+  },
+  {
+   "id": "95dc0127ee64ce81b712bb79526adef9c235114a",
+   "title": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rWUdfVklTbE1ZNmg0aEFiQng3b21TX2tSSmtCdC1BSzNTcmNmQ3ZKUWVNeVpYNFZ3N1BsV19aOXVQVGx3X1ZRRUZ1NGVYTFJaRjhXbg?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "logic",
+   "published": "2026-12-13",
+   "summary": "",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "34c20333e2a5b2232aca18cb5d9c6bfdb2deb22a",
@@ -1612,7 +1684,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": []
   },
@@ -2899,7 +2971,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": []
   },
@@ -4173,7 +4245,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -6304,7 +6376,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": []
   },
@@ -7216,7 +7288,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": [
     "长江存储"
@@ -8440,7 +8512,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "bt": 2,
    "co": []
   },
@@ -9279,7 +9351,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": [
     "长江存储"
@@ -10063,7 +10135,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -10946,7 +11018,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "bt": -3,
    "co": [
     "长鑫存储"
