@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 14:47:15",
- "count": 3946,
+ "updated": "2026-12-27 14:53:47",
+ "count": 3949,
  "items": [
   {
    "id": "5bcee8a84a768fad50fbfdb476da2b3fa86216b5",
@@ -219,6 +219,45 @@
    "source": "GoogleNews·DoNews",
    "domain": "memory",
    "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "981ed7b858420e2e4cbbc82d2b67e16c5ede7f23",
+   "title": "特朗普拟签署对华AI芯片限制法案，中方警告将坚决反制- 美南新闻- 全美最大亚裔多媒体集团",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KbW1uWlpjZUZ2NFhtaE0ydlJPb1RFdGNBQ0R1SDFraURVRzBBSDVOVkpPQ0hHb3FkcEZ5TUprYWFrYTZDN1BONWZLV3o0UQ?oc=5",
+   "source": "GoogleNews·美南新聞",
+   "domain": "logic",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d7733d4774833ed94accc4c4123223f3a05d9fb1",
+   "title": "光刻机巨头早料想到，中国造不成光刻机，但可以造一个光刻工厂？",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15NnZCNnlJQjhRUFB5UXZvWFJQemloQzFuVzhMSGp3VkN1RVl3T1hWUGR1d3VnN3lNaTRDMzlFekd3S2l0SHBELUdzcWFIY2IwWWVR?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "litho_machine",
+   "published": "2026-12-19",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a6f0fa6c66ef5854ae8750ad084bccc18f0e1a8e",
+   "title": "上海汇正财经：共封装光学(CPO)概念解读_共封装光学产业趋势展望",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FSlFIRWNOMVRKZGxUVEJBXzJtWEJjUG9yZTZyYlhQR19NZG9IamRvTDQ4Vk14RjdVMWx2eG9yT0ozRmJuNS1VcFBQbkFicWVKdHRHdnRn?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27",
@@ -2919,7 +2958,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
@@ -9006,7 +9045,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 4,
    "co": [
     "天数智芯"
@@ -10053,7 +10092,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
@@ -12100,7 +12139,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
