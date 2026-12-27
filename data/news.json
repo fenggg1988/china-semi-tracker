@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 16:13:19",
- "count": 3959,
+ "updated": "2026-12-27 23:01:29",
+ "count": 3972,
  "items": [
   {
    "id": "b26b585881fb372f34f9d6c0c10ef310a99d388c",
@@ -9,6 +9,34 @@
    "source": "GoogleNews·QQ News",
    "domain": "memory",
    "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 4,
+   "co": []
+  },
+  {
+   "id": "df6e5217f86b6eacf98d6867528326ecaab70c22",
+   "title": "长鑫存储HBM3E已量产 综合良率约四成",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zQWlCa2dFTVBxTXBKbjdMRldwRVVwVnZlcm5Kc3FGT2hNbW45R2xoeFZSU09IZGQ2M2NzcWo1YTZWUlpMUXFMV2JWcmg?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 4,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "1113e528860b48fc4623cc9cc961261679340f2b",
+   "title": "多客户端先进制程验证通过！国产CMP装备取得重大突破",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaUGp1cEpRNnJ2S3BpSEVnd1VWZTFlYnlGcEIyWm5YV0s3Szliai1MLUF6N20td2lqYjMyZmdPLUt6N0xmQ0g3MHBvSGNpMVotcTFibkJZQ29GSjg5b0tPUXlmWEhWbC1VUHQ3RjJpdTlLdmk0OGc?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "logic",
+   "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27",
@@ -170,6 +198,36 @@
    "last_seen": "2026-12-27",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "e816921997fee1435a99d96e974cc72fe0b5895c",
+   "title": "华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片",
+   "url": "https://www.ithome.com/1/048/252.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-27",
+   "summary": "IT之家 12 月 27 日消息，在脱不花主持的《长谈》最新一期节目中，华为董事、终端 BG CEO 何刚谈及了麒麟芯片的回归。▲ IT之家开箱：华为 Mate 60 Pro+「宣白」图赏据何刚回忆，2024 年，当时说启动鸿蒙应用适配时，华为选了十个头部的 App，一家一家跟他们去谈，一家一家去沟通。主要是谈鸿蒙的愿",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "5736e20049d495a8ef75ae2fb58782f0f9fe9798",
+   "title": "长江存储YMTC PC42Q商用消费级固态硬盘荣获热点科技TEA 2026年度编辑推荐奖",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Id1M2LXNQMmFsdHpoWUc0Y2ZSanFza09WRG01OE41Q2x6SFVQQ1NMLXlzYVpiV2o2TWhTaGM2REJKQmkxMUZzajZaTzhnQjQ?oc=5",
+   "source": "GoogleNews·热点科技",
+   "domain": "memory",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 2,
+   "co": [
+    "长江存储"
+   ]
   },
   {
    "id": "f9e1299bf16a4873eb521333f8d6cf01f21e6267",
@@ -377,6 +435,127 @@
    "source": "GoogleNews·电子工程专辑EE Times China",
    "domain": "memory",
    "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3f7f11d61f034738310e4f3574c790a1629b9016",
+   "title": "iPhone Air 2镜头玻璃曝光：升级双摄 长焦依旧缺席",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592782.htm",
+   "source": "cnBeta",
+   "domain": "optics",
+   "published": "2026-12-27",
+   "summary": "博主i冰宇宙曝光了iPhone Air 2的镜头保护玻璃，苹果新一代超薄手机由单摄升级为双摄。如图所示，iPhone Air 2延续了横向跑道式相机DECO设计，两颗摄像头并排位于模组左侧，右侧则预留了闪光灯等元器件的开孔。结合此前曝光的信息，iPhone Air 2新增的摄像头预计为超广角镜头，长焦镜头依然缺席。 阅",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7badeebf30227825639b0353e079b81a622cc017",
+   "title": "机构：HBM需求不再高度依赖英伟达 三星、海力士竞争将加剧",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592762.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-27",
+   "summary": "市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比，将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。Omdia称，近期英伟达管理层相关风波，加剧了市场对AI行业增长节奏的不确定性。 阅读全文",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e84359a78b870295ce5e7bdcfe1214144e632a4e",
+   "title": "研究机构称国产DUV光刻机今年产量仅5台 远低原目标",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41b01PbmdGOXp0dlNNdl9helFtc05YSk5MTDhSQ3BXQU5TSUVXQ0dMV0FrdGpYbGE4X0lsY2QxSDF3dTYxSER1LXpLd0I?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7d2b6118def31fb4e5d5e24d28137ed3c2d9c1f5",
+   "title": "佳先股份控股子公司签战略合作框架协议 供应光刻胶单体",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MaUloNERNcUNTMmhySWtqR3ZBaEd3SmVUTUZCOU8tOFJiRmtQd0w1ak11X1dBYUNhaTRWc2c0SGc0TWFva3pSS2ZnRWY?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "photoresist",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2233249b433121b473062d83ee893c6b0947d8c6",
+   "title": "科创板硅光芯片第一股羲禾科技今日上市_上观新闻",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43dno4QWNZdW05OTRLUC1JcURzUVhHZjlienpvU3lsalZYVXBqTUZYSHFrYnRtWTBQMFF5d0I4dzIwLVFtcEFIR183RDM3QU52RHJLbXp2ckY?oc=5",
+   "source": "GoogleNews·上观",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1376868fa9663154355ee081d80031ddaa2c262b",
+   "title": "源杰科技60亿订单卡在百万颗产能上",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vS1FXYWZqRFlxczVwZXowSWsxU0VVYU5pTGxJc2pJWk5yV3VXeUZBNTVjZTJxQUc1SFU1M29jQTZkVHQxWTljRlpnWGpqUEFDSnlBWk95eFBDQW1QNEp5SA?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-27",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": [
+    "源杰科技"
+   ]
+  },
+  {
+   "id": "ef93ebe4151e111725885c03b16f55292b0831a9",
+   "title": "中国科技巨头减少采购三星、SK海力士存储芯片？为何如此？[周末理财]",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jUWNwWmtiMzB1OWoza19qUnF6QWRYdkJ5anZJeGtOZTlfZ0lRbk00STNHai1YVk5CaVVUSTJvMlkySzI1eWRpd3pEVjhodFJNX3RQS0VRczBMQTN1UHc0RVQyWjY?oc=5",
+   "source": "GoogleNews·아시아경제",
+   "domain": "memory",
+   "published": "2026-12-27",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d30a270bd1a11eea94d4e84328a8b9b9a45231ba",
+   "title": "内存涨疯了，这笔账得算到三家巨头头上#长鑫存储 #国产存储",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwSUFqLWpJU0EyWVdFNEQ3R1RvdUI1TlNoQm8zQm5lNl9PRFJnXzdTUkR3ZldOeTBWRFRjLWE0aUE3SEZrNEdaclFrRVpPWWtiQmlv?oc=5",
+   "source": "GoogleNews·网易新闻客户端",
+   "domain": "memory",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "cbae3506e3719d653baafb19cc968210e787c79f",
+   "title": "AI数据中心挤占DRAM产能致手机内存成本上涨，8GB配置重回中端机型",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwZjhUN0xtSWhPcnhOUnhyVldlbVNZMUJRNXdJRmJTSUVZa0lnTEloRVMwcHBFMXRwaDBWVTNJMEdjYWlXQ2hjTW85cHhEbGhsMzl3aA?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "memory",
+   "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27",
@@ -754,7 +933,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": [
     "华卓精科"
@@ -1225,7 +1404,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "bt": 2,
    "co": []
   },
@@ -1337,7 +1516,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
@@ -1616,7 +1795,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
@@ -8445,7 +8624,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
