@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-27 15:07:01",
- "count": 3954,
+ "updated": "2026-12-27 16:13:19",
+ "count": 3959,
  "items": [
+  {
+   "id": "b26b585881fb372f34f9d6c0c10ef310a99d388c",
+   "title": "长鑫HBM3e进入量产爬坡；新能源渗透率突破70%；存储、面板价格变动向下游消费电子传导丨新质产研",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05NXJSOXJ1bTU5MWJWZmpYaTdpRUpKRXpZNWhQV0dVcnNFS3kxUnJJUDg4cnVwYXY0Sk5uUjlzX2x2VS1OMVpCb2tqakI3T3dKSmFYckxn?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "memory",
+   "published": "2026-12-08",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 4,
+   "co": []
+  },
   {
    "id": "5bcee8a84a768fad50fbfdb476da2b3fa86216b5",
    "title": "SK海力士完成“HBM4E”开发，启动量产",
@@ -126,6 +139,32 @@
    "source": "GoogleNews·https://www.parkworld.net/",
    "domain": "optical_comm",
    "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "360d2629c0a31751dfe31faea2877ba79b5e84ed",
+   "title": "SK海力士宣布完成HBM4E开发并提前启动量产 首批为8层32GB产品",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592758.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-27",
+   "summary": "SK海力士宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并正式开始量产。此次量产的是8层堆叠的HBM4E，由8颗32Gb(千兆比特)DRAM芯片堆叠而成，容量为32GB(千兆字节)。 阅读全文",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "faf6b3a7e4ab29f9cf7e0ab2f51815d6935ec2d3",
+   "title": "全国首条8英寸硅光量产线落地苏州",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwSHJmbmNHMWo0THA4VzkyT2hiSmdMMlhocUNzbVZTTnN3LWZidnI4WE9FVlJWY19WQ3pGYUg5TElWaVNUbS00UTZKX1pQblZVNUpkTl9takVZbG1lbFhESUtR?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27",
@@ -310,6 +349,34 @@
    "source": "GoogleNews·腾讯新闻",
    "domain": "optical_comm",
    "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "058afbd6bb6c5b0ef9d09e456ed70ecf58d3f449",
+   "title": "IPO动态：华卓精科拟在上交所科创板上市募资35亿元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WNXZNY013RE1aWW1LSGZZUWp6aHdtTHVVam84Qi15OXNNMF9UajJIMXVJanRyNDlEalRGU1lxaVYyLUNlcGZBX3RtMjQ?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "stage",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": [
+    "华卓精科"
+   ]
+  },
+  {
+   "id": "809dea35b20f9fb6ad690fb732db76bbec3b8115",
+   "title": "国产AI不再死磕昂贵HBM！MiniMax拿SSD当缓存：成本直降99.4%",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mbGVHeDUtbFl2Vnoyb0Q4LUZ4XzhPMEszZnJjdFktMDI1cW5Eb3lyTTJZYXR2a1JYWjltS2NRam1QREQza2pxc0xoLU82SlpET2N3?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "memory",
+   "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27",
@@ -841,7 +908,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": [
     "长鑫存储",
@@ -927,7 +994,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
@@ -2310,7 +2377,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
@@ -8585,7 +8652,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
@@ -10512,7 +10579,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "bt": 2,
    "co": []
   },
@@ -11726,7 +11793,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "bt": 2,
    "co": []
   },
