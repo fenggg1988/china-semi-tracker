@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 14:53:47",
- "count": 3949,
+ "updated": "2026-12-27 14:54:58",
+ "count": 3954,
  "items": [
   {
    "id": "5bcee8a84a768fad50fbfdb476da2b3fa86216b5",
@@ -111,6 +111,19 @@
    "title": "星钥光子8英寸硅光量产线正式通线，国内首条专业化硅光集成制造产线建成！",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRkVDWU9EcEplTXFsU2dZTGJORVRiUFlEazQzcVhFa3huSW0zYllaS2Y2THUtempqcTdMMTU4ZHMwcGpMRHZDMUp6azNEcE50Ql9YcDg1YmdLa0pORFN2bWZYWldkeGRrRkY2UlQ5dEVoTmdBQkZxVTF5andVUkF0NWRCZm8?oc=5",
    "source": "GoogleNews·新浪财经",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "59b2ad2c203be0b8d6f505811108b40f68700ace",
+   "title": "星钥光子8英寸硅光量产线在苏州高新区通线 - https://www.parkworld.net/",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15aW5FeWl5REtReEU3cWUzSkNOSXFMZjV2a0J1S3NPYjdPemtmNHFmdUttdXFodDhvZFBraHhrQm5HUm9yekcwRklxRTJrR3REVkNyN3h0Ukg2QQ?oc=5",
+   "source": "GoogleNews·https://www.parkworld.net/",
    "domain": "optical_comm",
    "published": "2026-12-26",
    "summary": "",
@@ -262,6 +275,58 @@
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27",
    "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b05a510a6423cf853973642ced0aa122197da2fb",
+   "title": "Omdia：2027 年 HBM 供应价格预计将比今年高出 50% 至 90%，英伟达市场份额预计降至 43%",
+   "url": "https://www.ithome.com/1/048/124.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-27",
+   "summary": "IT之家 12 月 27 日消息，市场研究机构 Omdia 近日发布报告称，英伟达在全球 HBM 总需求的占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%，两年间占比下降 28 个百分点。Omdia 认为，近期英伟达高管出现的变动，加剧了市场对 AI 产业增长的不确定性。但由于今明两年的 HBM 供应",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1d9208a8830d539e252069279f614b933cfeba03",
+   "title": "光刻机(BK0878)_光刻机怎么样 - 热门讨论",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lUGRVUDVuUmVPVmNXVFBkWE5td1dWMmNCaXV5UHU3WEFPLU41M1FfZVE1OXJNMml4NHpuZTdrcGFaTEhGOGRkVDFGUHM?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "litho_machine",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a11adae318445c44bd1ebfd0ae15ae7440060573",
+   "title": "大肉签潜力股来了！AI硅光集成芯片龙头今日上市",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41QlkwNmhKOUZ2VWU3UVdZOEduVmw2VTU4a0Yzd3l6M2tpaTJmRGFaQjdGRVNBX2VNbGxaR1pWUzBqVTVfY01sNjM1Y1M5T2drYWlWUHZn?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ee50d7bdb409a0fab8f076e3d126dd75ce1cf4d5",
+   "title": "2026年第三季度晶圆代工2.0营收达1090亿美元，AI推动整个产业链增长，台积电占据大部分增量 - Counterpoint Research",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXN5d3pReWJUdXhTRHZ0Vk1ndkpsWWU1U1JHTU1qZU5reVA1MjFVQkM3U2NicE9RMFlqTTVfQkFhalNBTVozSHRvUC1qMDI4Z1FhWmlfS2tiSDF2NjhsNWpxSnR1T3hheXJwNGhzT0NqT25aREhOb1c4eTVEVTNIOWlqWVJkMUF6YjE1TDUwcVBBSVdJcFI5bW9QVERPcGM4cmY3dnR6SXpLdW1JdFZwVFdFNEY0WDNkb1BQWnFSRXU?oc=5",
+   "source": "GoogleNews·Counterpoint Research",
+   "domain": "logic",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "bt": -3,
    "co": []
   },
   {
@@ -12291,7 +12356,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -12680,7 +12745,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-27",
    "bt": 0,
    "co": []
   },
