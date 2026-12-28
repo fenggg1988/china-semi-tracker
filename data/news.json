@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 15:36:22",
- "count": 3998,
+ "updated": "2026-12-28 15:37:50",
+ "count": 4005,
  "items": [
   {
    "id": "17647a4ea875940670fcc7796c09fdef8c4893fa",
@@ -9,6 +9,19 @@
    "source": "GoogleNews·超能网",
    "domain": "optical_comm",
    "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 4,
+   "co": []
+  },
+  {
+   "id": "38a461578684e242d2e7bfff048fd29acc15060a",
+   "title": "实在太贵！三星LPDDR6手机内存明年底才登场：国产长鑫已量产商用",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1McW01UkFhWURDYWticVl6Sk94Vk01aEtyYWZFTVdqWlJ4SmRtcU5WOWs2aVp4dUFRdlFyN1g1WnNKbVI2QzRsaTJfSG5EQl9qUlV2N3pIcTJYaERNSmVDMWs2bndmQXJDZzBpSXhES2FJNm9TQ0RCVGJLd0ljcFk?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "memory",
+   "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
@@ -120,6 +133,21 @@
    "last_seen": "2026-12-28",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "1ff77ed42659acc2f761b94099d74367a0e7795e",
+   "title": "三星又涨价！华为自研HBM！存储概念股梳理",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnc5S2E2LUlvTllHVEpoVnhRNkpKS1pDT1hhdk1OU2dJZG5MdGpNZGZ1bXpVTG1TMV96a19aYmJBV1V1b1pnNnBCVUlPQkRGY1RtempnWTZOY005cUhBc0dJTGY4WEpIMVl6blEtWHBsVGZfU0Z5U2hEbGt3Zm5HTHlRRzRQV0FpalJ6cw?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "memory",
+   "published": "2026-12-10",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "316213236d0c1fee31ff910b41d00ec2b3eaa900",
@@ -321,6 +349,71 @@
    "source": "GoogleNews·新浪网",
    "domain": "memory",
    "published": "2026-12-19",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "6404b6a0e24b22986e2da6b93bf1c1782a443da1",
+   "title": "FCC光模块监管预期升温，全球光互连供应链面临调整",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ReXIyVnY5SWNDclFCNXBod1RocEVnc1ZVcnoxM2g0cjF1V3RzNzV3RGVWMGp0SWhKU0JkR0lpREN1RnVmZlBJZVNWa1RoemZRbTMtalRR?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2b93a446d2fec3d013e34d4ad3d77c6642c47b0c",
+   "title": "联讯仪器全资子公司拟增资扩股引入长鑫芯越",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad0JsQ01MTjk2UHRFTm8yZmZPYk8xd2ZzcngxcHZJelJMV0VXdTRpU19JWmlja3VUb2NxSWtoMjFFcy10Ri1KTlg0OE00bUItb04yZndOUmMxZW9UYUlmXw?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7793e1418804fa0f8ef6c6587266617d1baa002e",
+   "title": "李斌回应蔚来现身长鑫科技IPO战投名单 认购金额1.58亿",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM3NYRnQ1RXNud1Y5VGhSWUx2QnYzUXRkX0tXNGQ4M2plZE9kUU1RM0lBSlJvd3NxMHNTX1dkRnNXbXgyaWJEUWo0b2FjdWFJQ0R6S3d4emlEMVVrOTVaV1FFaV9BYjQ?oc=5",
+   "source": "GoogleNews·汽车之家",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f018ca2bc2c73f5b0b1e2f20a64be1a6612a7287",
+   "title": "翱捷科技（688220.SH）脱水研报：引入长鑫科技9亿元战投ASIC平台，整合路径延伸至芯片定制资本化",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxaHREWGlyVnBkZS1rd01CZlFhLUhFa2lCZzBhdkZGcmppUnlCZV9BOThhc1ZHN0tzTUdnQmJXdDJOYnFkaHBkM1dPNWtIWEFzRjVPNUJYemJZeEVLT2JPYjVuUGEwMm5jS0lUMnlOeU51U2drdGQtQS1xMWJmUQ?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "memory",
+   "published": "2026-12-27",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ad41e9d6d109b3a057a79866df5e42ea9ab9a566",
+   "title": "高信资本曹斌：长鑫科技全球份额约8%，五年后有望升至15%-20%",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sWmNkRTZYekEtZlZaZS1WaVZkMUV3dGxZM3pibTdqV3BDSXhGNHVaRzVTb0d3cm9rWlFHMldEcEZUUTM1dS12TVpzem1JMnQweWc?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
@@ -1919,7 +2012,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -3594,7 +3687,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -8634,7 +8727,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "bt": -3,
    "co": [
     "兆易创新"
@@ -11109,7 +11202,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 2,
    "co": []
   },
@@ -12163,7 +12256,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
