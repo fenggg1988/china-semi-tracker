@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 15:07:06",
- "count": 3995,
+ "updated": "2026-12-28 15:25:07",
+ "count": 3996,
  "items": [
   {
    "id": "17647a4ea875940670fcc7796c09fdef8c4893fa",
@@ -102,6 +102,19 @@
    "source": "GoogleNews·新浪网",
    "domain": "memory",
    "published": "2026-12-27",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "a560620f0a540ce869f57bd5f057848c4d535a7c",
+   "title": "沈逸：要脱美限制，得先突破光刻机",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96Nk83VTlqY3ZRa3FkOXctcUR5MVVQVENqY0FrNXhhaHhvZHRjb1lKcFJfQ2Yyd1QzTkV0REFPVkhIYm4xWDFaaHEzaVpvWFFhTjRZeFJn?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
@@ -883,7 +896,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": -3,
    "co": []
   },
@@ -2920,7 +2933,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -3581,7 +3594,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -4196,7 +4209,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
