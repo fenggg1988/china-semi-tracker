@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 15:25:07",
- "count": 3996,
+ "updated": "2026-12-28 15:36:22",
+ "count": 3998,
  "items": [
   {
    "id": "17647a4ea875940670fcc7796c09fdef8c4893fa",
@@ -295,6 +295,32 @@
    "source": "GoogleNews·虎嗅网",
    "domain": "logic",
    "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e35793644c662b28f8936e303aa0daf5a6bae7ee",
+   "title": "A股昔日股王，子公司获长鑫科技入股",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdjhNSzZ0R0oxT0ZnQ3UwSWRfNVhmckhqZkNNek9QTlFiYkFkLXlqVWpxWmFnLVktaEJ2ZDIxUVljdXQ1N25mTFM0dUNZUFkxZnJfV3VERWhHYXZWX1Q2SnJvb1BmX2s1dUN6dWIwWGNyNkY2WFI5VExsSkx6VUpaemxOalBuQWpwa1VnUQ?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "memory",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "46523488a71e626c28dbf16965421f134b19e4f1",
+   "title": "联讯仪器不再全资控股，引入长鑫芯越共研存储测试设备_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1za1VKMU5zMk1kNm8zVlZoS1pnYVJ6X19VbDgwRVpiS0RQR3kxbnVqTkVFUktzTTVmOWMyQ2daUDdDUGp1bEdZaXBUa0c1S1YwSjNjbF92eGRPU19DeTRPUDdCQQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
@@ -814,7 +840,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -11334,7 +11360,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -13656,7 +13682,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -13893,7 +13919,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
