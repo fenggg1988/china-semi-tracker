@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 16:00:37",
- "count": 4013,
+ "updated": "2026-12-28 17:15:08",
+ "count": 4015,
  "items": [
   {
    "id": "17647a4ea875940670fcc7796c09fdef8c4893fa",
@@ -161,6 +161,21 @@
    "last_seen": "2026-12-28",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "e4d203800b77a342991bd832f28739253f2744d1",
+   "title": "华为昇腾明年冲刺200万颗出货，国产HBM短缺成最大瓶颈",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VSDJaYjlIVnBOQnlLT0RKMTA2Z3I4OU9nZVMwNlVPRzAtMnRDS3JVLTN5TDlIY0RoeS1JZjF6R3pvaUozYWJ6aFhKcHVGbEd1NVdqenB3?oc=5",
+   "source": "GoogleNews·news.qq.com",
+   "domain": "memory",
+   "published": "2026-12-22",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "316213236d0c1fee31ff910b41d00ec2b3eaa900",
@@ -492,6 +507,19 @@
    "source": "GoogleNews·手机新浪网",
    "domain": "memory",
    "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c8472edac432b4b72f96d6dffc5670d0e23e5f02",
+   "title": "华盛昌：旗下伽蓝特推出面向800G、1.6T光模块测试的多款高速光通信测试系列仪器",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yNGNtNUFoUmNDYVF6aS15cUFtc05ob0JyRnNsb1l5d3V6Sm1fTWMySGpPMUVhOTZfd3FZZlBua19KN2RLTEpiY3BRNkFKdHNOOVV6LTJDVXdXckpXNWUtTzJR?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
@@ -2438,7 +2466,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -4629,7 +4657,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -13297,7 +13325,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-28",
    "bt": -1,
    "co": []
   },
