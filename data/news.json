@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 15:48:02",
- "count": 4008,
+ "updated": "2026-12-28 16:00:37",
+ "count": 4013,
  "items": [
   {
    "id": "17647a4ea875940670fcc7796c09fdef8c4893fa",
@@ -148,6 +148,19 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "2c91670fbf67761d3ee636d28e8ca5d2ae8da098",
+   "title": "高端仍依赖进口，国产半导体材料真实进度在这|半导体材料|光刻胶|硅片|国产替代_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkYUg1NnB5ZGp1OWtGSDVVMjBPMG8xN29QMnVxYlBURXIxT3NFcmtGQ3Y4QUpaY1JJbUhQUUhuUVAwbVB5d3NvSkVzWXRSV2ZJM2JIWUs5SzZrNjVSdXB1Y3BFSQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "photoresist",
+   "published": "2026-12-27",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "316213236d0c1fee31ff910b41d00ec2b3eaa900",
@@ -447,6 +460,45 @@
    "co": []
   },
   {
+   "id": "57521ef230e01451c831066977e5c8df44668a72",
+   "title": "光模块龙头港股路演纪要0722",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTckJqbGJuS1pPcDg4M0EzbFo4NVhIVHhmMGxGRElLdmZTY0hraFU1QnhPaXBOV1VqaFdKZnNDTjVWb3FIXzlaQW5RcHBEb1Bid2dEdzZ3?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "2317922e8c39e9c26d36069a8358e63712749cdd",
+   "title": "長鑫DRAM全球市占衝9% 穩居全球第四",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzVzhJM0t1aVh6SzN4c0lTdzlON2E0NEt4cTBzOTNKNGR1bVJscC1uUFNLVDlGd0czTVFuSVBScUlscGU2alpNUHFWeUVqUzQ1UU5vUFNUb1VKeWt4TVBjS25JVHJGWUJ0UkHSAWdBVV95cUxORTM1eGlENml3Z09kVXZIaER1aHJiZzE3MDJIdHZnQ3AzaUJEMU1yeGFwNVBqSkRkc3BoWFVQYkp5d1dwRjNKa0hMUG9la3puSkRsU1NFRDlzcTVGN1JQRGo0SnhpZU1r?oc=5",
+   "source": "GoogleNews·世界新聞網",
+   "domain": "memory",
+   "published": "2026-12-21",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ac6aed65d506f99892f6461894fa1570f22ca001",
+   "title": "中兴通讯拟向长鑫香港发行新H 股，募资加码算力研发_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FclpYLVdfRC1FUjdEYV9maEUtcDJjcXVuMTdVc3k0NENWQUlETnFMbE9ncG1qSTQ3bzI1YUd5VUtQUVlJMXc1Y1kxXzMyTldzc0dIQ21sU2VwV3RFT0Z0SjlBcw?oc=5",
+   "source": "GoogleNews·手机新浪网",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "6d89aa7cd046e20366363bf41703c86be1490056",
    "title": "国产光刻机厂商获3.61亿元融资，中芯聚源入局！",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBuakJQeXd5a0NvYXh6MjRlSElMbHNSc2RmVlduLUgydHJTOElXREthMVg1TC03MTFhdWg5YmRreDNBeFJ0?oc=5",
@@ -479,6 +531,19 @@
    "source": "GoogleNews·21财经",
    "domain": "memory",
    "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "6a20aa54d8c84233f36fd2cf22ad041b594be059",
+   "title": "长鑫科技、中国平安居前，2026年融资净买入TOP10出炉",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFVNLU1JOVV2dHpHSU1LU1pNUk84Y3QtWDVidGRtOVNiMDBJS1JMY0xLVXpzbDd4YWJqRS1OUzAtbFd1ajJ6eU9KOUFLZTIxbnBtVm51c0JZRW1XTnNIOUlVcFZsYTJRX1plTnFiRS1tTzdVRHE0RTV5eTl3UW8wSlFSOUFtLU94UkRyUA?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
@@ -827,7 +892,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -8958,7 +9023,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-28",
    "bt": 2,
    "co": []
   },
@@ -13958,7 +14023,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": []
   },
@@ -26015,7 +26080,7 @@
    "published": "2026-11-23",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-28",
    "bt": 0,
    "co": [
     "中芯国际"
