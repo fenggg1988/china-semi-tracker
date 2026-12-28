@@ -1,7 +1,357 @@
 {
- "updated": "2026-12-28 17:15:08",
- "count": 4015,
+ "updated": "2026-12-29 02:24:02",
+ "count": 4041,
  "items": [
+  {
+   "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
+   "title": "国内高端超精密光学迈入新阶段：从单点技术突破转向工程化批量落地竞争重心转向工艺稳定与平台复用",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE83ZWpIZGc5c19sa0N0ZmszbWxuQ08xeFRzTGZUTEZJc3ZIMUkwek53UnRKOVo4UVlHc0phSVZNeU81b1FaUGc?oc=5",
+   "source": "GoogleNews·财联社电报",
+   "domain": "optics",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "91a5a98ed984123b4b46c25f94e3f71556a3924a",
+   "title": "华为专利披露无EUV路径 1.4nm级芯片互连浸润式DUV即可实现",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HLVk3am1oaUdqU0N1UlRJZXE3bDZLNkxZaE5QVWFKbUp1ZVp0c3hmWEhVNTZ4UEZ6R3E5bnZweGNZcnB1RXJHNGg2ZnE?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "f1a073d58ad2103d94fe08603506e7d10f7890e0",
+   "title": "量产节奏超预期！HBM4E落地引爆AI存储，产业链迎来价值重估窗口！",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hZmRCSjRPY1BScmVNUzJqWHhXaVVfOWMzVlZMZFRVMlpOY0tWTW1selloRU1sTjctWHJ1eVlnSnZ4cGlGRVRpOHF1R3lOTVVyUkt0WGZn?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "memory",
+   "published": "2026-12-27",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "6ffab65ab6a1a69b42e1f19d193af8bd92826afa",
+   "title": "江苏苏州：全国首条8英寸硅光量产线在苏州通线",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZ05udl9nalU2VXVsaFBta1pYakNDS2V0RDI0d0luYnZvV0xDbVR0SHI1d0dIRzBocXZ3bnJrOWwxM1B0VlpVZHRZVkZnY2ZSS285UW1HWUE4VzV6a3lhaVV3?oc=5",
+   "source": "GoogleNews·苏州新闻",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "9c45062fcfc1335041c53396b3b5c7f57909a3ff",
+   "title": "【盘中特供】全国首条8英寸硅光芯片产线通线，将为硅光产业链发展提供关键支撑，两家产业链公司已在相关领域有领先布局",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbXpwU053MW1wZ25tVVRRamx2THdTUTkyLWtHYWNCLU9MNm9uV3pEa2JjcUlyYmdPbEhIbjY0M1ZJUzVnYmRfV1VaQ3NkS0NpLVNZeVBB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "08bf6b1fa1b7f5a5c69971adf8752e9bd80c73c0",
+   "title": "星钥光子：8 英寸硅光通线，月产能5000 片，良率没披露- 光模块",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GLW1JTkJGcFJFM21zRnJTWVF6UGQ1U01RdEMySGJ5WmxBWGhNMExEZExLLWdVbVo3U3gwZGt5dklzeldQVkJaRTNuam1xSG9aQkNlUg?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "54f554cfa7728d9aef54b9cc975189f8c92eba6f",
+   "title": "2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzT3Bhb25wRXBnM2tUT2lXbG5mQnk0VU5mbkdkWU1oY2YzaDhWZXRpMGJwNjJoZ29qTnFINXFfWG03a09NQWRybC1lZjVIMm1RZGFhTFE1UGJycFZ2?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "logic",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "6e59122162b541c44ead742fe8c4a09d1c9ab367",
+   "title": "近千万颗存算一体芯片跑出来的硬道理——炬芯怎样引领低功耗端侧AI",
+   "url": "https://www.laoyaoba.com/n/1162145",
+   "source": "集微网",
+   "domain": "memory",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fdfed845d5116c2d30fb28a4e11676c0739b28dd",
+   "title": "直击上海海思首届开发者大会：轻智能时代，如何让AI走进百亿IoT终端？",
+   "url": "https://zhidx.com/p/624355.html",
+   "source": "芯东西",
+   "domain": "logic",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "海思"
+   ]
+  },
+  {
+   "id": "e09cc2fc9e8d72cda7cf80a51f0d4bb0ed1be998",
+   "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+   "url": "https://www.ithome.com/1/048/808.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-28",
+   "summary": "IT之家 12 月 28 日消息，据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。CES",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0a1d067329679f582e145db1e85a70597600a63a",
+   "title": "松典展出 14-100mm F2.8-4.5 M4/3 卡口大变焦镜头",
+   "url": "https://www.ithome.com/1/048/786.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-28",
+   "summary": "IT之家 12 月 28 日消息，索达数码（松典母公司） 20 周年庆典暨松典相机新品推介今日举行。据博主 @SteveN 分享，松典今日展出了 14-100mm F2.8-4.5 M4/3 卡口 7.1 倍光学变焦镜头（等效全画幅视角 28-200mm），工作人员称预计在 2027 年推出。据介绍，这款镜头采用 12",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "71f71c4990dfbe972870e543cdf32828ba54746f",
+   "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
+   "url": "https://www.ithome.com/1/048/777.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "IT之家 12 月 28 日消息，据韩国经济新闻今日报道，在存储半导体行业的领先地位之争中，焦点正从高带宽内存（HBM）转向“3D 堆叠 DRAM”。继三星电子和美光科技之后，SK 海力士也加入了该技术的研发竞争。这项技术的核心在于将 DRAM 直接堆叠在 GPU 之上。业内人士 28 日透露，SK 海力士将其 3D ",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a5a7b1a773d0f4bdad3449cddf359f99e0b758bf",
+   "title": "深光发布中画幅镜头 AF 55mm F2.0：富士 GFX 卡口，预售 1980 元",
+   "url": "https://www.ithome.com/1/048/762.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-28",
+   "summary": "IT之家 12 月 28 日消息，深光影像今日发布中画幅镜头 AF 55mm F2.0 GFX，现已开始预售，预售到手价 1980 元。这是深光 Horizon（地平线）系列面向富士中画幅系统推出的首款自动对焦镜头，等效全画幅约 45mm 视角；镜身采用全金属材质，重量约 393g，滤镜口径 58mm，最近对焦距离 0",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4c925e14e1d970ab389a5df9b448337641743da6",
+   "title": "Netflix悄然修正芬奇新片中明显的AI穿帮镜头",
+   "url": "https://www.cnbeta.com.tw/articles/movie/1592988.htm",
+   "source": "cnBeta",
+   "domain": "optics",
+   "published": "2026-12-29",
+   "summary": "奈飞（Netflix）近日悄悄剪辑了大卫·芬奇执导的新片《克利夫·布斯的更多奇遇》中一处疑似由AI生成、画面明显出错的场景。对于不愿在观影时看到粗糙AI“垃圾内容”的观众来说，这算是一个好消息。 阅读全文",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "700108fa52143dd91dd6b953b5cee74f9f00cbed",
+   "title": "SK Hynix探索将3D DRAM直接堆叠于计算芯片之上 HBM后继技术浮出水面",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592980.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "SK hynix 已开发出高带宽内存（HBM）技术的后继方案。这项被称为 sHBM 的新技术是把垂直堆叠的3D DRAM直接放置在GPU等传统计算芯片之上，并通过数以千计的引脚互连，以尽可能提升带宽。 阅读全文",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "dc16dd2f12b37fd7f9913461b3002731d21f7b24",
+   "title": "长鑫存储被移出美国防部“中国军事企业”清单",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592962.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "美东时间2026年12月28日，美国国防部向《联邦公报》提交公告，决定将中国存储芯片制造商长鑫存储技术有限公司（ChangXin Memory Technologies, Inc.，简称CXMT）从“在美国运营的中国军事企业”名单（即1260H清单）中移除。该公告文件号为2026-26493，计划于12月29日正式刊登",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "0c95ed853da36cce2113c98a147ca4171a3ad453",
+   "title": "美国不准光刻机卖给中国 中国能卡光刻机里的稀土磁铁:ASML左右为难很痛苦",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1Qbm95QkJJSXFib2VOQ3NsYXBVankyN0tCcE5FODRVbUt0MURqcmk3UWgxYzdWSnNKZEtoTmpvMXB1UW9Q?oc=5",
+   "source": "GoogleNews·加拿大新闻网",
+   "domain": "litho_machine",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0c3934d716e40da6a97d49cc93dfb38975467f83",
+   "title": "A股午评：创业板指半日跌超1%，光刻机概念股表现活跃",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Bb0JvYnUwdkREREt2VXowTFlVR01fcXZOR3ZRNTRnWFNpZU16VVl2UHJnaHg4bVZPbUNidWdESHNlVzYtZXFPYnE3RFF0YXJmYTlGT3g3bUxScFh0WWc?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "litho_machine",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fae7b5ba4f163117b0f1c6158062d4a68b7e604e",
+   "title": "羲禾科技：AI 算力背后，跑出一家硅光芯片黑马",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tNkJHYW1vUmVBdklLWUl6a2VoLVk4c1BKM2xNUmtQMjZBOXMzTGVjM1VQYzJ2NGFrYjZHemhGVkZMTjNjeF85b2hNaXgwUjNs?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "04f67256e4672432870f9e1e55e34449ef7b04a0",
+   "title": "台积电 2027 年涨价5-10%，A 股哪些环节能吃到外溢红利？|台积电|中芯国际|先进制程|涨价_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zUjNQbkc3VEdDekJYQ3VNVm85d08xXzVrckNBN2dPVW50Z0twYkhBVVpkaUdwREMwQmUzek8wM05OYXVNLVE2eHJ0MTdzeHlBR3VIeGlqT0VVcmliNUJxeE1IOA?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "logic",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "c67a0451769167ed3bf000996a0875e970c27c0d",
+   "title": "512Gb TLC NAND晶圆现货两个多月跌超一半，SSD渠道与零售价未同步腰斩",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SaDVCY2F0eUJ2WVZfWnNpUTlQWXFnVGJCVzZsSE9oUHlMN3NxZUZsTjJDRzM2VUFaWWh0NHRfV3NwYmMzTExPSXZsRXcxa2M1eEl2SQ?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c41151c4acb857cf57953e36b7dd73fe1686fac1",
+   "title": "DRAM时代翻页 NAND闪存新时代正式开启",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01WnJUMjZIa3NBb0RkVlZYa3F5N29xc3Q1SG5tYXYwVk5JMm1BVmtKWGp5S19tZHdQZG5tUmg3UXNVbGczSGZfRngzdHU5bG5HTklj?oc=5",
+   "source": "GoogleNews·36Kr",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "92dd5be341bf1b8592e45a70afa2d1b4f33c50d0",
+   "title": "刚刚，长鑫存储被美国移出1260H名单！",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iQzQ2bUgxcURqcGNhVmNyT3Y4MFV3S2V0UUhlZGwtdEJ6RW1DNUhZVEFaMU9JaHZ5bnFkLXJoSHIzQVRh?oc=5",
+   "source": "GoogleNews·芯智讯",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "2bc1cdb39d7ec1600991c0e55b9a6d272db003d9",
+   "title": "五角大楼将长鑫存储从1260H名单移除，存储股集体下挫 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pVzVESWF3Q1JHSElfQ2JLOEVDbGx1Z0NhQmgxLXBNNV9NZ2wxLS1STXV4NzBVSUxqVnJiMXgwZFhUa3hnTGNydk5MUklVM1F2ZUpLdjduYVVqSDdLNmVZZGg0OVNzUVoyZ1hmaU5WWFI?oc=5",
+   "source": "GoogleNews·英为财情 Investing.com",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "20606ae0de228b245bce9820d00e5ecc1a102a89",
+   "title": "全球AI浪潮下的内存芯片供应挑战与应对策略",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHJOSXk1aGE5RHNOTFNNajhJUDV4SVFSX0UyODBJdzZvOGtvQk5MbWhsSFVob0Radkp2NS1CS3M5LUZrTUVLUFRHdkV6X3FKN3liRkdWZnE0NjQ?oc=5",
+   "source": "GoogleNews·Baidu AI Cloud",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "86f1b11e28ea924287fabf2002dc9c13e1d654fa",
+   "title": "长鑫科技居首！2026融资净买入TOP10出炉",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SSmpPVEkzNXRNS0JJZ04xRzI0bGEwbldCQWtYRTRacWhhcFdPel9ITzZuMUpxMndtdHhHZHczM01YbFNFMFZCZEQ5V1RjUkdMZnR1S0RwMlFuR0p6LTFkSw?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "memory",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": -3,
+   "co": []
+  },
   {
    "id": "17647a4ea875940670fcc7796c09fdef8c4893fa",
    "title": "国内首条8英寸硅光量产线正式通线：采用90nm工艺，自主可控平台",
@@ -11,7 +361,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 4,
    "co": []
   },
@@ -63,7 +413,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -76,7 +426,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "华工科技"
@@ -91,7 +441,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -104,7 +454,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -117,7 +467,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -130,7 +480,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -158,7 +508,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -186,7 +536,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -199,7 +549,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -212,7 +562,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -256,7 +606,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -269,7 +619,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -282,7 +632,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -297,7 +647,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -323,7 +673,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -338,7 +688,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储"
@@ -353,7 +703,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -366,7 +716,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -379,7 +729,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -418,7 +768,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -431,7 +781,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -444,7 +794,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -457,7 +807,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -483,7 +833,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -522,7 +872,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -535,7 +885,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -548,7 +898,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -615,7 +965,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 4,
    "co": []
   },
@@ -628,7 +978,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -654,7 +1004,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -680,7 +1030,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -693,7 +1043,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -706,7 +1056,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -732,7 +1082,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -745,7 +1095,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -771,7 +1121,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -799,7 +1149,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "长江存储"
@@ -814,7 +1164,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -840,7 +1190,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "剑桥科技"
@@ -855,7 +1205,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -868,7 +1218,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -881,7 +1231,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -894,7 +1244,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -907,7 +1257,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -920,7 +1270,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -933,7 +1283,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -946,7 +1296,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -972,7 +1322,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -985,7 +1335,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -998,7 +1348,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "华卓精科"
@@ -1078,7 +1428,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1106,7 +1456,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1134,7 +1484,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1147,7 +1497,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -1160,7 +1510,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 4,
    "co": []
   },
@@ -1186,7 +1536,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1199,7 +1549,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "华工科技"
@@ -1214,7 +1564,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1227,7 +1577,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1255,7 +1605,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1281,7 +1631,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1307,7 +1657,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "华工科技"
@@ -1338,7 +1688,7 @@
    "published": "2026-12-26",
    "summary": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。IT之家查询获悉，苏州星钥光子科技有限公司于 2025 年 5 月由长光华芯、亨通光电、东辉",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1364,7 +1714,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "华为"
@@ -1379,7 +1729,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1392,7 +1742,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1405,7 +1755,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1418,7 +1768,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1431,7 +1781,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1444,7 +1794,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1457,7 +1807,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1470,7 +1820,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1483,7 +1833,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1496,7 +1846,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1509,7 +1859,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "华卓精科"
@@ -1552,7 +1902,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1565,7 +1915,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1578,7 +1928,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1591,7 +1941,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1604,7 +1954,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1617,7 +1967,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -1632,7 +1982,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储",
@@ -1663,7 +2013,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储",
@@ -1723,7 +2073,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1736,7 +2086,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1749,7 +2099,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1833,7 +2183,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1846,7 +2196,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1900,7 +2250,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -1926,7 +2276,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -1967,7 +2317,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -1980,7 +2330,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -2021,7 +2371,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "华工科技"
@@ -2105,7 +2455,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2237,7 +2587,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2263,7 +2613,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2291,7 +2641,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -2345,7 +2695,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2358,7 +2708,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2371,7 +2721,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2412,7 +2762,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2425,7 +2775,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -2440,7 +2790,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2453,7 +2803,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2466,7 +2816,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2492,7 +2842,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2505,7 +2855,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2518,7 +2868,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2557,7 +2907,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -2572,7 +2922,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -2587,7 +2937,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2639,7 +2989,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -2652,7 +3002,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -2665,7 +3015,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 4,
    "co": []
   },
@@ -2691,7 +3041,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 4,
    "co": []
   },
@@ -2769,7 +3119,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -2808,7 +3158,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2821,7 +3171,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2931,7 +3281,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -2944,7 +3294,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -2985,7 +3335,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "华为"
@@ -3039,7 +3389,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3065,7 +3415,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3145,7 +3495,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3184,7 +3534,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3197,7 +3547,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3223,7 +3573,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3236,7 +3586,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3249,7 +3599,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储"
@@ -3264,7 +3614,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3398,7 +3748,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -3452,7 +3802,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "长鑫存储"
@@ -3480,7 +3830,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -3532,7 +3882,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3722,7 +4072,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "源杰科技"
@@ -3737,7 +4087,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3793,7 +4143,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3806,7 +4156,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3819,7 +4169,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3832,7 +4182,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3845,7 +4195,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3889,7 +4239,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "新易盛"
@@ -3917,7 +4267,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3958,7 +4308,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3971,7 +4321,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -3999,7 +4349,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储"
@@ -4014,7 +4364,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4113,7 +4463,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -4126,7 +4476,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -4152,7 +4502,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -4178,7 +4528,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -4191,7 +4541,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -4286,7 +4636,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储",
@@ -4354,7 +4704,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4367,7 +4717,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4393,7 +4743,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4406,7 +4756,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4501,7 +4851,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -4516,7 +4866,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -4562,7 +4912,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -4603,7 +4953,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4644,7 +4994,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4670,7 +5020,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4683,7 +5033,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4709,7 +5059,7 @@
    "published": "2026-12-22",
    "summary": "12月22日，据美国电气和电子工程师协会旗下杂志《IEEE Spectrum》报道，随着AI热潮推动全球存储芯片需求激增，中国存储芯片厂商将在2027年迎来挑战全球行业巨头的机会。不过，即便中国厂商大幅扩产，也难以彻底解决AI热潮引发的全球存储芯片短缺问题。 阅读全文",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4748,7 +5098,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4789,7 +5139,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4817,7 +5167,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4830,7 +5180,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4843,7 +5193,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储",
@@ -4859,7 +5209,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4872,7 +5222,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储",
@@ -4916,7 +5266,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -4974,7 +5324,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "长江存储"
@@ -5123,7 +5473,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5330,7 +5680,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5343,7 +5693,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "德科立"
@@ -5401,7 +5751,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5427,7 +5777,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5665,7 +6015,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储"
@@ -5695,7 +6045,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -5710,7 +6060,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5723,7 +6073,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5762,7 +6112,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5829,7 +6179,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5855,7 +6205,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5965,7 +6315,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "容大感光"
@@ -6360,7 +6710,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -6399,7 +6749,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -6427,7 +6777,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -1,
    "co": []
   },
@@ -6570,7 +6920,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "新易盛"
@@ -6909,7 +7259,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -6965,7 +7315,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -7097,7 +7447,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -7203,7 +7553,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -7257,7 +7607,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -7429,7 +7779,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "长江存储"
@@ -7686,7 +8036,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -7716,7 +8066,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -7757,7 +8107,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -7811,7 +8161,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -7863,7 +8213,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -8010,7 +8360,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "兆易创新"
@@ -8135,7 +8485,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -8161,7 +8511,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -8293,7 +8643,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -8494,7 +8844,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -8641,7 +8991,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -8738,7 +9088,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -8764,7 +9114,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -8818,7 +9168,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -8831,7 +9181,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -9051,7 +9401,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -9200,7 +9550,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -9278,7 +9628,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -9293,7 +9643,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -9493,7 +9843,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -9558,7 +9908,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -9865,7 +10215,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -10144,7 +10494,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -10321,7 +10671,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -10420,7 +10770,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -10463,7 +10813,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -10502,7 +10852,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -10560,7 +10910,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -10633,7 +10983,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -10706,7 +11056,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -10899,7 +11249,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -10966,7 +11316,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -10979,7 +11329,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -11100,7 +11450,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -11113,7 +11463,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -11168,7 +11518,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -11304,7 +11654,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "华为"
@@ -11334,7 +11684,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -11373,7 +11723,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -11613,7 +11963,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -11723,7 +12073,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -11803,7 +12153,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -11816,7 +12166,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -11829,7 +12179,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -11855,7 +12205,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -11898,7 +12248,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -11967,7 +12317,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -12008,7 +12358,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -12090,7 +12440,7 @@
    "published": "2026-12-11",
    "summary": "IT之家 12 月 11 日消息，据 @jukan05 援引摩根士丹利最新研究报告，随着 NAND Flash 闪存市场价格持续下跌，三星、SK 海力士、美光等主要存储厂商正在考虑削减资本支出（CapEx），并重新评估产能扩张计划以避免未来市场供应过剩。这一担忧已经反映在现货市场价格上。TrendForce 数据显示，",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -12185,7 +12535,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -12250,7 +12600,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -12328,7 +12678,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -12343,7 +12693,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储"
@@ -12373,7 +12723,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -12604,7 +12954,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "长江存储"
@@ -12714,7 +13064,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -12766,7 +13116,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -12935,7 +13285,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -13082,7 +13432,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储",
@@ -13178,7 +13528,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -13416,7 +13766,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -13455,7 +13805,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "中际旭创",
@@ -13658,7 +14008,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -13829,7 +14179,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -13855,7 +14205,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -13868,7 +14218,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -13935,7 +14285,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -13950,7 +14300,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -14131,7 +14481,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -14196,7 +14546,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -14211,7 +14561,7 @@
    "published": "2026-12-09",
    "summary": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
   },
@@ -14916,7 +15266,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -18469,7 +18819,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -19072,7 +19422,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -26108,7 +26458,7 @@
    "published": "2026-11-23",
    "summary": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -26467,7 +26817,7 @@
    "published": "2026-11-22",
    "summary": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -27915,7 +28265,7 @@
    "published": "2026-11-17",
    "summary": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -29365,7 +29715,7 @@
    "published": "2026-11-18",
    "summary": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -32273,7 +32623,7 @@
    "published": "2026-11-10",
    "summary": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -48847,7 +49197,7 @@
    "published": "2026-10-16",
    "summary": "",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "鼎龙股份"
@@ -49803,7 +50153,7 @@
    "published": "2026-10-16",
    "summary": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -51385,7 +51735,7 @@
    "published": "2026-11-04",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -51839,7 +52189,7 @@
    "published": "2026-10-11",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "长鑫存储"
@@ -52083,7 +52433,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -52135,7 +52485,7 @@
    "published": "",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -52589,7 +52939,7 @@
    "published": "2026-10-12",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -52790,7 +53140,7 @@
    "published": "2026-10-11",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -53684,7 +54034,7 @@
    "published": "2026-10-11",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -54585,7 +54935,7 @@
    "published": "2026-09-29",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -3,
    "co": [
     "长鑫存储"
