@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 15:51:43",
- "count": 4115,
+ "updated": "2026-12-29 15:55:23",
+ "count": 4116,
  "items": [
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -1367,6 +1367,21 @@
    "co": []
   },
   {
+   "id": "692538a19f99955c43db58201c8ed8b94f4ae34d",
+   "title": "长鑫存储被移出“黑名单”！苹果此前一直在测试长鑫存储的芯片",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzczdndpOC1lZlM0Q2UtUG5LOWN3TEdENEtYbV95dG0tYVR4ckFxTXR4ajRoUkxMeDdYcjBoNFByQnZLa3VTVmtoOEhDY3RIQ1pJR2pBQWotUW1kTGl0VW1xc1VuTUhMdF9XVjdSM2kxc3pnS0lhNTBSZTdialJTRWFXTDM4RDcyZHJTUXdjZXdkWmpFbnd2ejVSaG0zclU1RDlFVEY5X1BKNGM5Zjk2THlRUkZjelB5X0hyaDk0cm9tRWs?oc=5",
+   "source": "GoogleNews·WEEX",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
    "id": "86f1b11e28ea924287fabf2002dc9c13e1d654fa",
    "title": "长鑫科技居首！2026融资净买入TOP10出炉",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SSmpPVEkzNXRNS0JJZ04xRzI0bGEwbldCQWtYRTRacWhhcFdPel9ITzZuMUpxMndtdHhHZHczM01YbFNFMFZCZEQ5V1RjUkdMZnR1S0RwMlFuR0p6LTFkSw?oc=5",
@@ -1647,7 +1662,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "中芯国际",
