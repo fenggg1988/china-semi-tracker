@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 15:57:14",
- "count": 4117,
+ "updated": "2026-12-29 16:16:08",
+ "count": 4118,
  "items": [
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -1388,6 +1388,19 @@
    "source": "GoogleNews·Straits Research",
    "domain": "litho_machine",
    "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7254e03963c311cfb71b85cb28aa8082767e3b4f",
+   "title": "今晚7点直播 | 不靠HBM也能跑万亿参数大模型？FPGA正在打开端侧推理新空间",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHdzc0M2l4NjRmSk9JVWxyMkV2c0VkTnFvVXBKVTBoMkNKaVlhNXNYa1NxUDNHeF9HUllXbVAtdUNxb2p3c2RscmowZFdUQUo4NlFr?oc=5",
+   "source": "GoogleNews·电子工程专辑EE Times China",
+   "domain": "memory",
+   "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
