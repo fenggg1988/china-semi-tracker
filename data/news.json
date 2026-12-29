@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 02:24:02",
- "count": 4041,
+ "updated": "2026-12-29 14:06:13",
+ "count": 4100,
  "items": [
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -87,6 +87,32 @@
    "title": "2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzT3Bhb25wRXBnM2tUT2lXbG5mQnk0VU5mbkdkWU1oY2YzaDhWZXRpMGJwNjJoZ29qTnFINXFfWG03a09NQWRybC1lZjVIMm1RZGFhTFE1UGJycFZ2?oc=5",
    "source": "GoogleNews·虎嗅网",
+   "domain": "logic",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "3d5689a33431f2b367362915c8289fda96af22f4",
+   "title": "AI内存竞争提速：海力士提前量产HBM4E，三星有望重回第一",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBob1FUZjdjWWdCXzBpWXB2LUhJZXl2YWUzVzRVUmxfbmVRRzJveXMydExBemdrejlOS2hFRzhabTRUcm1iMTJ0U1JhS3pzQU1XMU1ZeW40czNWVklUeFR1dg?oc=5",
+   "source": "GoogleNews·ThePaper.cn",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "53f5a4134e4621a8af88d8f3e33d10eae4f42cba",
+   "title": "2026年国产算力芯片份额首破50% 行业迎交付与现金流大考",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kR0lvZXlQVm42RzNxWWVKbmU0a3YwbTI5UTFYY3NEZ1NLUWJmYzdFenc3NVZXMEprR3dMcTFxZXFLUEM4Q2JlOV9xMWIyN2FZZEE0?oc=5",
+   "source": "GoogleNews·36Kr",
    "domain": "logic",
    "published": "2026-12-28",
    "summary": "",
@@ -340,6 +366,800 @@
    "co": []
   },
   {
+   "id": "d6b8bdb062ff34366fdbabb39d002d56346eb381",
+   "title": "华为应对美国限制新专利曝光：5GHz麒麟不是说说 不靠EUV也能造1.4nm芯片",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593046.htm",
+   "source": "cnBeta",
+   "domain": "litho_machine",
+   "published": "2026-12-29",
+   "summary": "据Tom's Hardware等外媒报道，半导体分析师Frederick Chen对华为专利 CN119301758A 进行了解读。该专利于2022年6月8日提交、2025年1月10日公开，涉及芯片金属互连制造方法，提出在深紫外光刻（DUV）条件下形成更密布线的可能。 阅读全文",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "eee6d58a61018c4531d50c825b2208bea9c02946",
+   "title": "英伟达重组AI芯片测试部门 Liang Xue升任总监并扩大职责",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593032.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-29",
+   "summary": "据美国媒体Business Insider（商业内幕）报道，随着人工智能芯片设计日益复杂，英伟达正在重组负责芯片测试的工程团队。此次调整涉及其系统级测试部门（System Level Test，简称SLT），相关负责人Liang Xue的职责范围将扩大。 阅读全文",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "006a2cbc4ef0ed1d8543d0bfdc3e7cb5dcf4f7a0",
+   "title": "英特尔将在2029年前继续稳居ASML High-NA EUV光刻机最大买家",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593000.htm",
+   "source": "cnBeta",
+   "domain": "litho_machine",
+   "published": "2026-12-29",
+   "summary": "据半导体研究机构ProcessWindow基于营收确认时间做出的预测，到2029年为止，英特尔仍将是ASML High-NA EUV光刻系统的最大客户。按照这份排期，英特尔共将获得八台High-NA EUV设备。其中，两台EXE:5000已于2024年第四季度交付，一台EXE:5200B已于2025年第四季度交付，这三",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "95388d2989590d32739d55171c63c7b8ecc95cc3",
+   "title": "回顾：卡死中国EUV光刻机！美专家给对华芯片管制下结论：高度有效",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYjEzN2hDQmI2MXIwMU5RZFZIeFB0MFVlbEx2SnZTcUxCeTg4b21Kd2t1WTBKX2UzUEk5dWxNcGM5WHZqOUtFeEpXMjNfUHJmT3g3ckFDM2dncTkxbTU2OFZyczY?oc=5",
+   "source": "GoogleNews·网易新闻客户端",
+   "domain": "litho_machine",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "57caadcc3d2d6b412187feefdc3b91c4da08fbc9",
+   "title": "不依赖EUV 芯片研发卷到家了：DUV能打磨到1.4nm工艺",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQc2Uydk1VYm5BZVAwRmlIOTFWWkZLbXF5U0NRRVQ1QmRfNGo3TkFkazZ6UExJVXlxTmVoV0F5YzZiUmJDaWZHWTk0a1E?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "litho_machine",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "12d07a036ec5e9bc7d834e3a2911ea35c82f6efc",
+   "title": "机构预计英特尔到2029年仍是High-NA EUV光刻机最大买家",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OT2RKUmtKREJZcjY5S19BRzZoQTFwbm1EVGtUVGxDZzY1Qnh4bklJazBaMHFiSjYtOWQtTHhwWldOSXBicmNaMTlXUnY?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fa78e59b105c1871a738ba994c60e28ca05239c0",
+   "title": "英伟达AI芯片将占全球EUV产能近一成 过半用于存储",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54emJQVEkzZUdpUlFhZWxieDdlZFRJRXBzSXNiVUhfSDQyVWs1Qk1nSUN5emVSYnhkSXRYZF8zLTRkUS11Y3FUNTQycGs?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f55a63cc20825aad2572099e3177327838eb9fb0",
+   "title": "长鑫存储被移出美国涉军企业清单 采购限制同步放宽",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JTUVwYjBmY3M1dXVRSHpLdjEyb09Mb3UxWVNqVHNmUE42dVk2WTgtdTY1bjhoOEJOcHBSQVROTnJFMzRDS2lQbm9ZbC0?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "24f9be1bd12da2046e7e993a371dc5ae8f9663d8",
+   "title": "上游物料紧缺，800G光模块价格上涨丨盘前线索",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uX0YtMHhYZFB0Ykl3UWhIUXN5MW5nM0V4N3ZxVW55eVVYcVAxYUtRSUl4WVAtQ09zMzN0eGVqdHl6TC1xbGgtcC1VZ0VMaXNjTWhrT3k1QXY4QnotUWloSk1jQmFMUQ?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "46ca89f006fd4eaf685ae73338286e06f051bc3a",
+   "title": "800G光模块涨价获确认 海光芯正升逾19% 领涨港股光通信板块",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTgzdEI1SFZZNHkzaDRQR2hqRVpKTDhfYkpnYXdERWZPaGhmNGtBdm9lNl95QkZuSGQwV2JKOVFpelZ4UDd4dGs3Zk5YMHA1TVBmRGhwSkQ0MWpfWkJMemdpWm9Zb1lTNTFuZmVGRkRBbzExZ3d4UFM3bENHVl9hS1hiRUlRVTJC?oc=5",
+   "source": "GoogleNews·www.fsonline.com.cn",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "6c279371c4478ae74fff0ea6eff3ad6905d6f5c6",
+   "title": "据报内地物料紧缺致光模块加价中际旭创(03308.HK)炒高8%财经新闻Financial News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUmFRcXZNaTdNUUVEZjVYM3RCQjJjdkxWUU1uNHg0dmtHdWdJRUZERTBXTTFnbVlST2NndDZNcFNEdEFLS3JDMmJDaGFKazZHd0Y2X1lxWVZveERCcGNtS28tM1RCVG1EQjM1WTlvVjhGZ01KSk5DemdCbzRFTDJlVDdtbFZUZw?oc=5",
+   "source": "GoogleNews·AASTOCKS.com",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "中际旭创"
+   ]
+  },
+  {
+   "id": "f07f8e7b39e2fb0476a4f37884c9cbf0252f8908",
+   "title": "云厂商资本开支下修，为何光模块现货反而涨价了？|华尔街见闻|上证报|光模块|800G_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Mb3hXNGRMbXdoQzNYQms4NmRTUkhvZjZDamRrVGxsQkR6R2tsUUw4amloR1NZYzF5UE5GeWJBa2VhRkktMl9fOWtSUlRSS3VZY1poZnJUTFhDVEx2X19PSWRwUQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8c2717bad9e70ca6d0d3653d3d7cf1e444943d40",
+   "title": "华盛昌旗下伽蓝特推出800G、1.6T光模块测试系列仪器",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkTndZNEczaXFaaWhnV1JONGVLbWtEeVJEWXVwN1dpZEJvMnBkMUxoMTVRR1hqV0JjdC1tajlXLXEzZzhqY2JxYS03WFFuWVJIUUNSSWU0MHBWaVhsNTlSdFFR?oc=5",
+   "source": "GoogleNews·观点网",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c1d9a2eb2db38503c48a5ea222bc1b1cdcb0a50a",
+   "title": "涨价潮来袭？光模三杰集体走强！创业板AI(159243)盘中连续4日吸金，DSP从年头缺到年尾、800G现货确认涨价",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM29ER0hFaDVlZFhHTWFaUl92eU5Wc2JOcHcyRzBRSW5ULVp6TS0tNElnM0xUeEZWOHVRLXgwZXZrbzNZVEFMeWFKQ0RRMjJiMVFMaTFRMlc1VkQ2eDdlelFOMENoa2NSbGlHc0pPQ0YyR2YtbTd6OXVBV0M4ZTQxNw?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "038f776bedfd4f0476c74ed9d393e7c2590a4e3d",
+   "title": "物料紧缺推高价格，800G、1.6T 光模块上调报价",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenVSS29kekR6VWJvRGNWWWVXM2k4SmxlZGhiQVJTR0hLM0dvejdZWUlZWnlqdUFuZG9IZWxXd0hENGUzTl9pdjBKUU1PVklMNXNKU0J1N3dkdDljYmhjVW1VZ3BhTThFeS1JLWFrRlV3YzIzcmNIdGhDTmJYQmhrQXhXeHF1bEpKXzcyWA?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "58e4cd2c17bb5cc59cabef511af70682d14fda13",
+   "title": "光模块加价 中际旭创弹起｜唐牛",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRFZzSDJaZzJ5UFltbm1zVXlCWUc2R2RJenVxMUE4TkM3ZzVDYmczQkMyWXR1ZVJVYVlJanduelhsN3dTdTZ1ZzJqQlgyMEpURDJpalAzQ2IyVjYxSVVoQVpvMENUS2lFY0VRc2JSRXJmblhjZ1EtVGxmNXZrci1rblpkQ3NLejQ4bVl3aG0zTWQxZ2RBcGNqWHBoU3JibG10dHpGdkJpbjF6SU9ma2V2ZGZUTjJCdVhaQlBWWFZoa0FBbjNqQ0xDSFFnRFlzN2JhUWNZQ3lnNHFCb19sVWJFdTU1SlMyQ0VjMWhralJ4VnBubjhaNEo5aHlSUEpuMG5STHBuZQ?oc=5",
+   "source": "GoogleNews·星島頭條",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "中际旭创"
+   ]
+  },
+  {
+   "id": "20213c809639c2270dda02c03140e898c418ced0",
+   "title": "A股三大股指盘中集体拉升，光模块“易中天”反弹，网络安全再爆发，电池产业链下挫，恒科指涨超1%，科网股多数走高",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNSGE4WjF3TnJGNmhnU0pXRk5tVlcxTy0yRl9IVVpKMTVmMzE2aG1aaTdDMUd2T2RsaE1hOHozZGdsMHlQVDRVUVRPbWdsZ0w3Y0EwQ1hB?oc=5",
+   "source": "GoogleNews·yeeyi",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "cb87adef850be9028dceb7b09564dc8e86969378",
+   "title": "上游物料紧缺，800G光模块价格上涨丨盘前线索-证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hcWNFYjdwUXhvRnkwVnh2Zzh6c2tHb2hfLVNGbUxuMWhZc3lDX29MUVRxeXctS0JWODc2Z0RUcnVtNzNMTTY4M3liV09aSnpJUG9LckZKeDNSdnl3VGc?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4c5541528f6bac894736df97ba6ca7073639e75a",
+   "title": "五角大楼拟将长鑫存储移出中国军方名单，但2027年联邦禁令仍有效",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRW5tNVFMUHFMWk14UVVORGEwcVBOYTcxaVpwUXE4VF95Q01ucm5kOUt6TWtLaU85alVsbXlKbXI1V2lUbXNtQnkwSjhGamNNaTdqZjBFR2dxMU8ycWNZNTZwaUItVzdPVTBuWTJUaTF4MjJDdlFoNWd4elZTQjVDbw?oc=5",
+   "source": "GoogleNews·Cryptopolitan",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "9f5fdbcf1462a00a97b166f2f9da910c687f1159",
+   "title": "美国国防部将潜在的苹果内存供应商长鑫存储（CXMT）从军事黑名单中移除",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaUlXb3Zsd0t2UW0wYUt3bVExcURZYkpWQlgtOEZWTnJLb1lsZXhOMjVKaG5QYk1jRnNtQTA2dzhRTEg4QjdLQm1OTVNhcHU2VjRyWmtqYW1QTkJ0Y1RJX0NBMnp4WmRCR1p1SDFIcVdkMm1mb1BjVHJfXzdLejdBVHZiMFFuWDNhRWFrYmN0UmlMUlhTTHJMM0dfamc0SUdBNHFUWkJBRVAwQS1Ga1NWNG9yYng1eUU3WWZGUlNkMmtCRTJ1aUNJZjZ6VHItVzNxa3h1a0tDY3VydlU2NWw5VDFJVGNyN19mbXpydGxHMXh5UnpQOHlnY29EbDZTUQ?oc=5",
+   "source": "GoogleNews·news.lavx.hu",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "94a83c13600929394c0df203b07ab64cc6a57b12",
+   "title": "美国将中国芯片巨头长鑫存储移出涉军企业名单",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQQXg5ek9Ba0RCUkVDREh6WjdYQzV4UU15cjI1a3UwQUFsbzNLVFJCUEpGZDNPSkE3MUNKaEgyQlRWNWVrWmJuQkR6UGFvTG1XeWhpMU9wZzEyQ3pxWUFPYnR2V1l1QzB6QmQ5UjRBQnVlYlR2dXFpd2YyWEYxaDlsa1JPbWdMQTkyb3RHaWEycVhIaHlMNEhXNkowaVRybTdEN253cXcwaVo4bEpSM19hM3NtQldIQ1FTQURWX1REcU9PMnMzNFNWQ2xWZ0twZ2ZnNTBqc1pJX1lXbmRBSEFINHhxcFBIX01Od1BBbzh1TXFIcHZHZjNYSVlmby1yc1ZUc2piLTJ5cmZMZnE5R0gyR2hDZi1nU3dkUHU0YlRla1RCVzVtbmJ0UVhaaDktR2lvXy1yel9NTEk3eUtfQ1pVRW5lNzhITmhKSVhGRHBqNVNoQXJDSHpabVhXaw?oc=5",
+   "source": "GoogleNews·RFI",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "efb893dc2db49dc92fb0461bcc02aa50b561bc46",
+   "title": "美国国防部将长鑫存储移出所谓“中国军事企业清单”",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3ZhRmVWMk93eGZnY2paN092RS15UGdLeTR2ZmtyVWx2UmhBQ0FxRktTQ28xUUgtNWtFeGtsX3pMN2g4c3dQakxQMXFrSUtLQUQxN0hIdVhoeUJHWFM3NHdfLXV0MG5BOFE3NmtaTlpzV25xR1ljbkdkckRMMTU5OFZWNDladU9nOGJURQ?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "a67c14df19db02397e9d5584f76a4ac460e3eff3",
+   "title": "美国国防部将长鑫存储移出“中国军事企业”名单",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HLXBWZWp2RGJ4SFhKWm9ES0VYS2EydmZmOTZsaUtJR1ZkaE1xRGp1N1F3VDlxYkQzSVZETU1pcXpLZmRGSmZWbXQ0NHRsZ0tyTWxCZTN0amVGYTBBNllBMTRFU04?oc=5",
+   "source": "GoogleNews·财新",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "4a91e7e1b09211533546155d6cc5b686206f304e",
+   "title": "美国将长鑫存储从“涉军企业”名单移除",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtUzVEOXlHRFhfWk44TzBwczZrZjhqRjRBN3BxNDVjNTlRUTBxQXl0VXR5UUlWQW0yNk1SMEtkYmRvcXozRFRnLWI0ZUg4R0hGdTVGdVNlZmpLMDZ3OXc?oc=5",
+   "source": "GoogleNews·DoNews",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "fa8e99785c723aaa427891784aa982760743d0c3",
+   "title": "美国国防部将长鑫科技移出“中国军事企业”名单",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wWUppRy1GVVh6aTlYSmJiR3lTNnFvYXBZT0VhRERBSk9VcUlLZ3AzLXZPaklNclBYU2hLNERidm1YMmdHS1Fjcm05cnhqV1ZHNWRfNmRZczFNdEhGbllOTUNxMG9Jdw?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8b82028a575811ca845b37782dc81acf4e891fc7",
+   "title": "美国国防部将长鑫存储移出军工企业名单",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93Zk5vTHpxbU9JTHRYQmg4aVM2MlFPQ01sVmp3b0VKZ3hTR2o1V3lwa1VCcV9jS2I2V1FzRnVhbWwzYXFMVFNzbS1qM2NNcjJlaS1jcmFQbHltSFRyaHFUaQ?oc=5",
+   "source": "GoogleNews·观点网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "f47f983e4c2f6636448c866c8707d622e486adca",
+   "title": "长鑫存储被美国移出1260H名单",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtMEk5MjdGLUVRSEgzZkNXUU5ZTkZlc2xXTzE0Smh1Z2M2bnB3NTBNNVF0TU1aM3hIdWFxQm5XWnNYRTBka0wzaUxKbmcyYUpQYWpjNjlzQ3V0NHg5R3dDQkdVTjg?oc=5",
+   "source": "GoogleNews·新京报",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "73c08c08c8dcc042ca219aebb4aaaeea9d4c23a2",
+   "title": "长鑫存储被美国移出1260H名单：苹果等美厂商买中国存储更容易了吗",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MaThNSHprV0k2RXB3OVJRdmFhVF9mUE4ydnJKLTFHRWo3T3o0SzJDSUlHZDJNaF9kS3h1aDR6VkhVRXEtVWZMcWh6cmtRQkR0NE43aXMxSi0?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "3b1a84a81f7adacbb436480fa322efa7a60a5746",
+   "title": "长鑫存储，被美移出“黑名单”",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yOWQ0aC01YW51WkowYm81Yy1xMDA1aEM4dmVCREFXSVpZWm1penl4bllnRHU5SFF5MDNwY1UxWU5ZRHdhaFNUYk5Mdk02SGZHd01JclpQaGx4TGJ2R1E?oc=5",
+   "source": "GoogleNews·京报网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "ffdbf5b81bfa24bf9f2e1dd640aa20fdc116d762",
+   "title": "长鑫存储获华府剔出涉军企业名单",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ0swOXUwMWNsc09Fb3FtQjh6azEtQ2tRa0pvcERaV09wNksxYnJmM3dudjI2dGZfU015andUQk9hUm0ya2VXZExKVlJCcW5oV0JHaDMyaGkyMXRBZG1LLWtVMDJNNFU0d0RFdGVodEFHQWJ6YTFyenZyQTVqMlBXS3BtN0R1R3hwMDUwd19zN2NzbjlGV081Yk41SEt5TFE?oc=5",
+   "source": "GoogleNews·TDM",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "2b02e7a4390924c00b0ebae781f3c165832ef7f6",
+   "title": "长鑫存储获美国防部剔出军工企业黑名单美股US Stocks Quote - 外围新闻内容Golbal News Content",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnlYOFZraWMxRTQwMzY3dWRsWDV4VFV2YUxBN1NYdm01Ty1LbWFxZjVrRVRjN2xVXzU1dGkzbzF6TV9IaU9NQjVhNThRbzFwa0dNdVJqU3dlajVTWXh5Q2hCUDRGeFNTdkxKOGJ5Ylg2eVJ2OGFuVkwtZ1puWTJZbkhyZWEtLV9yMGdR?oc=5",
+   "source": "GoogleNews·AASTOCKS.com",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "b657e3a2fedb2d290251c0e2a546a135d83a7f2b",
+   "title": "长鑫存储被移出美国限制清单：PC厂商可正常向其采购DRAM",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TMi1kb1FCLUtDenVoX3VKbW02UWplOXhWNWxUaDRzRVpmRzM5WUpFT2FicTZQbzYxQUp2RFpkc0hTMVZfSmU0NFhCdjM0Zw?oc=5",
+   "source": "GoogleNews·超能网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "0973c03d277ec453654673d60b1c8464ed86db6b",
+   "title": "美国国防部决定将长鑫存储移出“中国军事企业”名单",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bGZMYkF1LW5pM2FtMzk2UVh5eXQ1cVpIdVMyczcxQ2dpSEExSTY3SU41WTIzeHM0VjVyWmRCbzM3eGh5LW9naFktMXZZVmpUbExjRGZ2elE3RjNQMnVLY2ppMV9ibGZ2ckFWMzBqZ3hCZHc0LWc?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "8c5ae54ada4e46fe4fed6d939906eb3132a91618",
+   "title": "长鑫存储获美国防部剔出军工企业黑名单财经新闻Financial News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkl2Unl6UFA0dmo3U1U1ZkRBbUpDckdtN0tqV1ZuUHRMVkMtcUQxaVBsRnd2V3g3dWR3R2dwMFJWdG9leXJ6eHhfNVZ0Z0otdlJIRzBfdG0xQ1FVUm1QLTBjQ3J6ZW5RNXJhcEtSMjhCOEpyRUxta21kbzhSZTcybU1ob1UwUQ?oc=5",
+   "source": "GoogleNews·AASTOCKS.com",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "4f09fea7e01c42dc02b36b4ee421af4dada3630d",
+   "title": "美国将中国晶片制造商长鑫存储从涉军企业名单移除",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlJueS1Sd3UwRXpaeHlORkt3bU9Ea0pGQWFkSDR6RFdlRzFybi12X05kbXU5bnhZNk5YekhQbFQyWk9yc0IyeXkxZGMxcm9BQXh3U2hEb1cxOXM5bktCeHEyeGQyQUZsbWNtYXhQa2NzMnlaVnEzVzk2dzN2anI1QnJRVnA2UXZoZTYzVkZBaVVJZTZ3NkFQSjAxaGlmc01Wc3VwVA?oc=5",
+   "source": "GoogleNews·8world",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "211753f4f92b8cd9c2c91c9008942c6d57737d4e",
+   "title": "美国将中国晶片巨头长鑫科技移出涉军企业名单",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSRXVTSXlVMURTaG5SZmtxRzNGR3p0VUwwWmR3SXRCeDZYc2xRcEUwOXhqT1ltNDU5aTRRQlJWM1k1Vl9fLURYLXZJQ1V5WW9tVjJwVVZ6RXNoNnhabTR6cks1d2pJSm1xR0gw?oc=5",
+   "source": "GoogleNews·联合早报",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "95f3710be5d1eeabaeae0a083b070c4be9ae7071",
+   "title": "#长鑫存储被美移出中国军方企业名单# 苹果：你不移出，我咋买！ 国会：好的，马上！ ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wckl2LWFHQ1I5cGh1RjBPV3hIZ0pFVk1wcGZmZHRoVHIyWWI0U3p4SDd3Rkt6YlV1RVVBTEFJNldsSGlIbF9OUXM2dmlrc1p6ZGo3RDg2OXNtU0lXeURObmlQaw?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "dc6b4412c475c967953cb31908dbceca9713ddd3",
+   "title": "美国将长鑫存储移出五角大楼中国涉军企业名单",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPdEVTUmZ4MjVXd2djWnlMNVRuUUtwejgtaXcxcWxyXzM0bG1UV3E3ZkJnRExrQ3FBeTFUWUFXS1B0RXJpd0w3c3E3bjNpTDFvSzBRSDRMTHRBbDQzUnVSTWxCV1BZV0o2bkwwNW1IRC1zbjV2Q21KeGsxVC1ydnBFYTlDZWVtT2ltbnIwUGVNOTV2RHhWeEgtNm1ZTjJSN2h3UVZEdU1tTVdjeFI2VFJNbzVQSHA0bnp1S2VySXFLMVRtYkRDYUl1ZzNZR25yaTVPQTNzQjBoeFc4c2pwNkJBblY0LUFiQ2lvU0hxVzRRdFJESlZ3YWM3akRVOUxTTG9GZ0JwR2FhX01VTzQyZk9oZEtjRUFQUHd3ZG5RS1pTVkVqNGhOdkFHemhFM1o2M0Vfb0loMlVCN0tZZUotNUt3Y3dFbVJJNFllVlE?oc=5",
+   "source": "GoogleNews·华尔街日报中文网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "f4a2061ca28e36c5e8fe82a70fad3200bc40cbb2",
+   "title": "长鑫存储被美国移出1260H“黑名单” 合规与声誉风险降低",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zMkxkdUhjYkpHSTBXQU5pMW94M3dmbGFOTVpRVWgxWjI2eHViSzFhdms5a1dMRmJVWF8ya3VCSE04OUN1WERmWnlqTzFjemlGeFJUX3ZZNGJCWTVJNllldDZzSXNKYWk0R2xlRFlSU0g?oc=5",
+   "source": "GoogleNews·中华网新闻",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "fad7d38d86e93f9e177fd4b84aea93fe328bd6f1",
+   "title": "美国国防部将长鑫存储移出“中国军方企业”名单",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sRHF5cXNsdXdJeVdwWUdEdmhQdnpUWVVPMHhGWkJYUUNpT0VFN2IyUk4yejJ2M2thNFhmUTBDY0VVbUFtcExGOVBWb1FtUElVY0RhQU5qWjVuZFdzQUZ4Y1Y4bGd0YVdETUE?oc=5",
+   "source": "GoogleNews·TradingView",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "39848306fb040ed7f634603d819e9e0ce046a4b6",
+   "title": "长鑫存储被美国国防部移出1260H清单，国产DRAM迎阶段性进展",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tUW04NFlTZVl6MmZOUDlZc3IwRXFVWEIybGJmRVdNTW1vYTVlbWtpMDVsTHZyQUZyN01iWG4xSUladHRwVGtnREduWms4WlpiRDBJXw?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "3ca1bcb2cde3003b80947af612319d8076f5703d",
+   "title": "美国国防部将长鑫存储移出“中国军事企业”名单！作为全球四大 DRAM 厂商之一，长鑫存储一个重要不确定性因素已消除（编辑：树苗）",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTy0yYnlZNTExMEt1bTFpX0Rfc2l2WDE4WWFUR1NlRnhMdHdHNGdib1d2TGtfQ2xQQlFyUnFyM3FRb1h5djBlcC00OXVUTUlTbzhJMFZlRjNuV1M5bUtQMjN1cDZMLWYwdWx6eHZUMnBmYV9TdTMxS2tkNmwxcU56U3JScVJTeml0?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "e3550243e6b5bf633456998e52f74498fc92f7e1",
+   "title": "中国DRAM大厂长鑫存储 被美国防部移出黑名单",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOOUtERGMyRGwxZGNvcEU2cjhKeUtEbElpVTh0amxhNW1ZMTNFWU9qaS02TU10UXhXTFM1M2Y4RWxReFc5elBYMlNJWkt2cjNxQ2l2aExzeXNZWF9uRnhsZmN0bXV2RFVTNXFocmlUN0hRdUV5ZVJray1JWmJXeDdveE81RXVuN1dWVlRwQmVNQWRrTjlVRU81cUhGclpud1A2QlBTVWNpdDVZZktGTWlPcEx5dXZEcFVKWlVlejJOcW8tS2VHUUZFVE0wZlVlb3JDeF9DZnYyQnYtTnNqdWlzdS1rbVNlUzloMnBaT2phbVVhSWhBUC1MUlN6Tk9XbHI5NEMzdkJpbGQzcW1femhZdVo0eWVGRW03cVhaQWphMkpxV2d5dHFzbUM5TXIyZ3pLY3dkZnBrampQSkZpbGc?oc=5",
+   "source": "GoogleNews·KLSE Screener",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "431c3ee77463e91373bf85c66972df18f7ede6c7",
+   "title": "美国将长鑫存储从涉军企业名单移除 商业前景改善",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yUkZpMHFvMGwwcVpZelhxTHBIb0xpdFluX3BHUG5CLXNla0xhaWpnUUpvbnQ5eC1pLUFYdUxET0xsaFZKRFVCakM5ZkpXZUhHNy1JMzJUN0g3UWJvOWs5aGtIRlByUG9mRmtZUWVGZUg?oc=5",
+   "source": "GoogleNews·中华网新闻",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "c3dd767056016bb5d57d212d74c9c04d147a6d36",
+   "title": "当地时间12月28日，美国国防部发布公告，决定将中国存储芯片制造商长鑫存储移出“中国军方企业”名单。#长鑫存储被美移出中国军方企业名单#长鑫存储",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMElYbWlqOXgwLUx2ZER0N2ZYb0pxSzVUajdiWmRyWkhJa1FGT3RDZGhVV3pMY0trcXB4OEFlbUVTcnN4NVYxVW1jMEF5Z2N4ek91LU9xdF84N1h5bTYxcnR2R1JFdTJQTUNjUTBwR2REc2tuNUc3RGNrQVVMN0h1bU9RczNaUndIb1gwOQ?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "220f9a430d894a0f3c5ad92743c080f09b25220f",
+   "title": "又一国产芯片巨头突围：长鑫存储被移出美涉军黑名单",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0hfSnIwMkkwUldwSHUwTEkyUW1qQTQxX1o4REFfaG5RVVV3b2Q4V2hLdXYyUXhlc3dqRGtuaEVwUTZoRS1ialdlWHRkZmphcGw5V01yQWxEZlVoX2t4Qlk0RWtjSkUwR1NTWW1wTUx3V3NqcjFEaFB2UThnM3EyaGhtZThXWlVPLXEwVGxMSWpsQ2ZfU2c2RzluUWNoc3pHc3dHdDBzNFd3dDI2amtDSVhR?oc=5",
+   "source": "GoogleNews·澳洲",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "9a32d1be10c2219e039189a22ac8ac45dcfd7f38",
+   "title": "美国防部将长鑫存储移出军工企业黑名单 惟2027年采购禁令仍在",
+   "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPNEVKMl83MWFqdXhjQ0FLRDNIZlVlcmgtM3B3eXlxSlRGNXFjYjUyZUdmQlZqdHktc0RjeFhsMXhnajZWRFo4VXhPWDFSUGVSYk1hbERzTU5OblpXU2JzVFhEYXUxZGxhZE9USnlKYUZqTGtST0E0MnF4QlpWLTlqaHlSTUFrRm9YT3B3MmF0SW1TNWVSQ3FGTm5zdUdxdEhhd1BpdS1JdEx2WXp3bUktNjNXVXFBUHpyYzNEeGJVRFNJLTA4NGJzX2xKdDQtSFVlek0yTjNTSlpkNGVkOTUzODh3dEhuZXhoZWpTTTMydy1QVHFjNnZIckg4dmd5QUlVYWxFcUFhOWlYdXBuUnVTZE5MVTJBSDZxU0JaemgyLW1fdkhqY3ROczNqYldPUHl5WnRJazJkY0FoVGJVbjZlbW04Rm9NbEp5MnFrZnNOS0ZRN3V3NGZjWEJzNXJielVZR1pYT1p0b2pFa0E4WnV6MkVWbkRFNFl5TGMwbUV2cWVvaDBkTU80d2xrMXZCYzdyRVRYN0k2VjktY2NTaFd5aEI1SkE1Wk1LYXk1Tlh1Q0VZUTZHcC1JRQ?oc=5",
+   "source": "GoogleNews·香港01",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "be142a1183ea627747487e515592c2e8ed2be011",
+   "title": "#长鑫存储被美移出中国军方企业名单# 美国国防部将长鑫存储移出“中国军方企业”名单。 ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9admhFQmMyTXdRSkowamZvX3k3TEpkVDNqX2Z1aUw5VkYtTUxybm5YTFNfYmJtYW8xU0EwMGNhWHU3VVBuVTdkNDlaN3YzRGtjbktuekc4T3pLaUIzV1hOYUhfcw?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "025e006c660c92a970f57e8472d786ce05f592b5",
+   "title": "港股异动｜兆易创新(03986)涨超5% 长鑫存储移出美国国防部清单年度DRAM代工采购额度上调",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tcWhwMVAxSHdmRHVGbGNjZ3pQejhMSVJDblBaY3g2WURTSkctZEJ5SVZEeUVwRnhncWxJeElQSkNCbkdXMklNck1aU3A?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储",
+    "兆易创新"
+   ]
+  },
+  {
+   "id": "eaa0e458bc2d333fcd0b325e55eeed8a787ad5a9",
+   "title": "移出名单却留了后路，这信誉谁还敢信|美国国防部|长鑫存储|DRAM 芯片|中国军方企业_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OVFZDTnFsMnJVazRndHVlMWF1SGthR3RKVEZxUWo5UHpySXNsWWxsYndoUEVkU2owYmJBMUVYU3JBbFRDUXpNdW51dmNBdTJUQ25EQlBpWTdLSzFDUC1ndWV0SQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "04a8b6a7b4ef459d38b1eec55f0b1d8a4a3ffe6d",
+   "title": "小K播早报|美国防部将长鑫存储移出“中国军方企业”名单 部分厂商800G光模块现货涨价",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3NWTFZsMXYwX2hDWWJfcGEySHlNdGlTc1g0eGdpVWQyeURqNS1nMFNrZnNTYW1kU2M2UFNCNndkMXRZUXRLRlBPWlJJbEh6UnQ0WlR6akJ0a1M0OTBFWjVGZEp3Vy1ORU0zUlctR2ZuTW9lMWR5OHFUOTQ3NVBUbWtibllPVGUwdVBZdUdPRkxoVC1pazFpWjZGTHNfY1U?oc=5",
+   "source": "GoogleNews·富途牛牛",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "583c6efe60969030970f540c3c573041fcdfa126",
+   "title": "美国将长鑫存储从“涉军企业”名单移除-yeeyi",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtcmM1R2Nlb0xRNVRJcUJyU0plcFFLNllsUzE3UHNsQnVYMXlmSjBIYVhYOTVwOExfOTl6cjNvcUR3Rk9DSGhicS10ZUFzdmcwdW5xWlFn?oc=5",
+   "source": "GoogleNews·yeeyi",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "9afa06ce203d9a1a040cef9dd088ba7acf02d9a3",
+   "title": "长鑫存储获美国防部剔出「中国军事企业」黑名单",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNMmVSUmtiZ0JOZlhJdUtfWlNNYmxFU1dWVk1FeG8wQXdLVk82eUxDTWdzS0pnSGhzZnNaQXoxZmxvaVhXaTV0RjhXcElxbkZFaGJVTWNXcUZkeUdOS011Y3hHMDVtSzdzbktYOURjY0VJTXcxT3YyYzFXZm9rUUR6Wm01Vzd1bzMtbzVWcDV5ZThVb3F6VUtnSUhRWG93V1VoUGhwMkh1Y2N6M0xKUFBMWDh5SFBmd3VRa0g3R1QtQ0xCUVhDX0JmWnBnR2o0WG5lZmsyU1hWemx2M2RBdUNHSkl1QUJrT1puWUNoQ3NRT0xxTW9nb3VtaW1xSVFucDhXS0ZIT0ppMzUzX1NBZTNEbWlIRW95NkxMVGdXcXBZMUxXeVN6SGVHUVNteXlGbmlaX082VGgwWDl5NHVFT3VwZ0V3UUdZQXR0WjJqS0FZN1NoSnpyeUZ4dGJNUVk?oc=5",
+   "source": "GoogleNews·星島頭條",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "6dfe57ebca6a6a88cf396bec22244b80cd52157d",
+   "title": "美国将长鑫存储移出军方企业名单，美光、三星及SK海力士面临新挑战？",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa2NGRDY0OXBZa2ZzOEFVX2J3blhrdVZaMHdTQlpKajFGOUV3ZWVRVldGVkR3a1UxcWlZWC1JOTBqbEQ0dzJJZC0zb284N2JyYzdBTjhzVWVHS2drQnJnWEt6d05SUXU3V3ZyWmJabzZYSHktbkVjTTJDM3hZWE9HOGJKZ0lRVUFjdzlYY2tZTXdVemhrUXcyRG5GWmFySWQ5MUp3STBIWVNLQXFpaUNMaVBQNVRwZ2U5TnJRMkJLQ2xpRHJr?oc=5",
+   "source": "GoogleNews·TradingKey",
+   "domain": "memory",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "e6ed95d7c246676b2debdd1376b1478abdbbd7e0",
+   "title": "#长鑫存储被美移出中国军方企业名单#说不制裁就不制裁了，说制裁你再制裁你[柯基] ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mNWtEX19CeThoUG1CSmVjRmk2QnlvNlpNMlJMcW5xWkRNTklmbVBRQm1PMWtKbkxKd2tNV1ZQcEdlS2lmbjMySXNnRGNDLU01azR4UUc5Z1J4VVdnQ2t6SW9rWQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
    "id": "86f1b11e28ea924287fabf2002dc9c13e1d654fa",
    "title": "长鑫科技居首！2026融资净买入TOP10出炉",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SSmpPVEkzNXRNS0JJZ04xRzI0bGEwbldCQWtYRTRacWhhcFdPel9ITzZuMUpxMndtdHhHZHczM01YbFNFMFZCZEQ5V1RjUkdMZnR1S0RwMlFuR0p6LTFkSw?oc=5",
@@ -351,6 +1171,36 @@
    "last_seen": "2026-12-29",
    "bt": -3,
    "co": []
+  },
+  {
+   "id": "65137029474173dd35f1f5e612dbc2db86d346d8",
+   "title": "中际旭创 光模块涨价传导 十七倍估值考验盈利兑现",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4c2M4d3A3aVJrNFIzUERTbXo3MEVrd0s3M2dYcnBzYVA3XzVLNVhZcGRXcldEUW1tZUEzaWxqcE85cnJUYjFPWU1WdTlHQ2NhekFldkhhZEw4dWMzQk1aNA?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": -3,
+   "co": [
+    "中际旭创"
+   ]
+  },
+  {
+   "id": "8586e31dc516dda424c77eecced413eabec083d6",
+   "title": "T早报｜新加坡起诉黄乐原公司Megaspeed；美国国防部将长鑫存储移出“中国军事企业”名单；OpenAI四季度营收增速放缓",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2UWFock45VHRpUkpWNU9GR3JEMVltVENFblRmTDQtaVM1UGx2Q0JqUlN5SERYSlZBRzlhR3NhZXhjV1MzbkY1NC1KTFFnYk0yOXFWQmYxRldkZ0ZNendYZHZiYUF6NGs?oc=5",
+   "source": "GoogleNews·财新",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": -3,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "17647a4ea875940670fcc7796c09fdef8c4893fa",
@@ -1402,7 +2252,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -1998,7 +2848,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储"
@@ -2042,7 +2892,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -2289,7 +3139,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "bt": 4,
    "co": []
   },
@@ -2747,7 +3597,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -3080,7 +3930,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -3197,7 +4047,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -3469,7 +4319,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4130,7 +4980,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4208,7 +5058,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -4254,7 +5104,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -4782,7 +5632,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "茂莱光学"
@@ -6520,7 +7370,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -11396,7 +12246,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "华为"
@@ -13675,7 +14525,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": -1,
    "co": []
   },
