@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 14:06:13",
- "count": 4100,
+ "updated": "2026-12-29 15:49:23",
+ "count": 4110,
  "items": [
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -120,6 +120,21 @@
    "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
+  },
+  {
+   "id": "ae5dd5a94f981b70e76063694b8a325d0c537fb8",
+   "title": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
+   "url": "https://www.ithome.com/1/049/101.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-29",
+   "summary": "IT之家 12 月 29 日消息，《日经中文网》今天（12 月 29 日）发布，报道称 DeepSeek 等中国 AI 企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以应对美国管制。DeepSeek 于 12 月 14 日发布旗舰模型“V4.1 Flash”改进版，训练环节同时使用英伟达和华为芯片。此前，华为芯",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
   },
   {
    "id": "6e59122162b541c44ead742fe8c4a09d1c9ab367",
@@ -1160,6 +1175,129 @@
    ]
   },
   {
+   "id": "0a5b3f4995da9d8757d65a7623ca285c564c71af",
+   "title": "集邦咨询：预估明年 Q1 DRAM 合约价涨势放缓，NAND Flash 转跌",
+   "url": "https://www.ithome.com/1/049/104.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "IT之家 12 月 29 日消息，根据 TrendForce 集邦咨询今天（29 日）下午发布的最新存储器产业研究，由于国际形势变化，部分地区的服务器采购动能明显放缓。同时，全球消费产品需求仍处低迷。在 DRAM 领域，原厂将扩大生产 HBM 以消化产能，由于整体 DRAM 需求增速放慢，而且部分价格受长约（LTA）限",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a89c23b0835a17f1bb55103c9ee1d5da154b8f95",
+   "title": "800G、1.6T光模块涨价，通信设备概念强势拉升|异动情报",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtOEEtWlRkRXV4eTBTZzZWZU52NjExUWJSOURRRHNid3hDSFY3aHRSWjFCaXhvSVUxRFdKTlY4eTFrQnlhSlIxeko1a3dTcTZseklUWXkwcDFQQktLY1M4ag?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "36d502619d3cfe5761593330a5a4ccccfa9d8951",
+   "title": "上游物料紧缺，800G、1.6T光模块涨价！中际旭创反弹超3%，高“光”159363标的指数涨近2%",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVc0WWFJcmdwakdDRHJjM3Y4eV9SZzZmSXEyNnUwM0d0N0VoNVRpZnBtNXdFMlVZZ3Q5QWJCWFBCQ0pfQU5FSE5pZldQbGJFMVJyV1NPckJ1MWNseW0wX3dRbjlqVU5tUFQ3RW9FQlBWbVBkd1NqMlZIQk96QWhYQg?oc=5",
+   "source": "GoogleNews·新浪财经",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "中际旭创"
+   ]
+  },
+  {
+   "id": "871221c96723312c3f917e2f9ef59bdca2b67005",
+   "title": "光模块结构性缺货下的产业博弈与业绩兑现三家龙头前三季度净利超350亿_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wVVhMSUFmLW05WlJPdjhRek5NT0ZnWUxOaHg0UlhVNnZETmRCQUFjdkgzV2MxbUYwc1FoSnRRZTNXc0hyTy02eTV1TE1SMGtXZUtjT0VqN3BTVkx2cm5oVWJ3?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "58eae0592449416d7b9b56c4299ebfac59f3a4ef",
+   "title": "800G光模块涨价获确认，海光芯正、东山精密领涨港股光通信板块",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVHZsTTYyNmFoZFZPVTVWanFXNUZwYlg4eVA5VkJleG5fTGZhSWxGWTRxOEVySTNSTkpSeDJFNlVwTEVROFZraGN5aW1zcnpORF91NUowNUo5Wks2bWZYc3h1QnZQaVVXdnVxMzNlYzRnQ0dCeE9QX1FvYnZCS1NsS19VdjdjaGJ6Y2FKSFhRVS1OWmQzMjZjOHhRTFBtaEdKaFQ0?oc=5",
+   "source": "GoogleNews·富途牛牛",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "087038332803f5b082febcdcb707780dbfe6966d",
+   "title": "美国将中国存储芯片企业CXMT移出黑名单- 阿视亚经济",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01Z2ppZmhDeFVsNGdTMXZHYlVlVFBRX2d3QzBra041T2NtRkhKQ0VTMnFWTmFZbHNhWjlKeTVueUZjeHpHcDBrY0V2SXFHSEVqSGVELWVReGJDVW5jRWcxRngxWFc?oc=5",
+   "source": "GoogleNews·아시아경제",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ff18aa0c3338d4daeceb3bec8bedf544fff27798",
+   "title": "刚刚，长鑫存储被移出“黑名单”！",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEJ6WkRUZ285bF9TemlZUkZqQzlEVlQwM0kwNFU1dHZ2SjdhWEEyakhwSkJCRXNjM082b0V3WTgzbzBRTnhOSUhKYWd5STBtbUNKWHRvZTJJZE01RVpJQzJUS3M3Q3pEalBjSWI4dU5zYnQzYkVfaEIxOHNlZUNER0UySkVLdG1pN1hsUQ?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "077d208ab3852117278e2f0ab1b6668b60344158",
+   "title": "长鑫被移出美“涉军名单”，美光跌了",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByX2c0S0Zpdy04N0NlN0JqSmFKZEE3OEprNmRHbkR4Mzc3a1BTNkhQN2p6eVFJT29ydEYwaG1rVzd0am9XSUdKdkVKVHlwTW9JMjFUdkFYSF9uUzZEMnRaUzBuWFU?oc=5",
+   "source": "GoogleNews·观察者网",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ba6a2628f0056948f06d3098b107fecccb8b514f",
+   "title": "美国国防部将长鑫存储剔出黑名单",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPemJoTFY5VWRFWTlsbnp6cjVZb3JEQ24zTHQ5Y3RGcGFOaVA1bEpENWlLcFJKQmxOd0V3VnNQNl9zYWV3VEIxT0VOU1VSejE0SjhlTzQ4MFBFelRZR1F6eGR1M2V6ZF9JUWxmUmQ0bkZfQTZfenlQNnJYRVlpUFpnTTZoMy1nM19UQUxDMFM5VUdLd19ZdXFKOTk1Si1IX3AweTNia01ZazBDUlF2bjQ4ZXNmY09sa2lCSUI3dWZBcm90Unh3ZU0yeHJIYkN1Vml2alJJdzNDdERMS2ZVazBHNXVhdnRNZnZ2Z3dsTGx3ZUtDU3Q3eHA0S2w1dw?oc=5",
+   "source": "GoogleNews·TVB",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
    "id": "86f1b11e28ea924287fabf2002dc9c13e1d654fa",
    "title": "长鑫科技居首！2026融资净买入TOP10出炉",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SSmpPVEkzNXRNS0JJZ04xRzI0bGEwbldCQWtYRTRacWhhcFdPel9ITzZuMUpxMndtdHhHZHczM01YbFNFMFZCZEQ5V1RjUkdMZnR1S0RwMlFuR0p6LTFkSw?oc=5",
@@ -1867,7 +2005,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": []
   },
@@ -5731,7 +5869,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": [
     "长江存储"
