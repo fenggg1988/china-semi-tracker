@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 16:16:08",
- "count": 4118,
+ "updated": "2026-12-29 17:03:45",
+ "count": 4120,
  "items": [
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -1406,6 +1406,34 @@
    "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "fcfb17fc5c3476d1823725a63e360ca2aa1c936e",
+   "title": "以微纳工艺托举智能感知时代 赛微电子荣膺年度半导体上市公司领航奖（晶圆代工）",
+   "url": "https://www.laoyaoba.com/n/1159897",
+   "source": "集微网",
+   "domain": "logic",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "6172abc5b64b3f6e514dec59c5e5e449775e9664",
+   "title": "美国将长鑫存储移出\"中国军事企业\"名单，但设备出口管制仍是核心掣肘",
+   "url": "https://www.chinaflashmarket.com/a/184542",
+   "source": "闪存市场",
+   "domain": "memory",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "86f1b11e28ea924287fabf2002dc9c13e1d654fa",
