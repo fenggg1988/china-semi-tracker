@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 15:49:23",
- "count": 4110,
+ "updated": "2026-12-29 15:51:43",
+ "count": 4115,
  "items": [
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -135,6 +135,32 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "851e49b78cc12c9fff511bacc5a555f5e3882340",
+   "title": "万元级国产AI眼镜王炸！雷鸟iO+用上芯片光刻工艺、自研4B大模型，联合腾讯阿里字节搞定生态",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lbU5UcWZvQkx3WTlzcHI2a3B5d1ZqYW1JYjFwLVZ6X0Z1OGExWksxSERUT3NrRzRjY2lQRmJmLW9USFlPOFQ2WW8tOVlfMWQtY3c3Skxn?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-12-11",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "300e7ebc4131b658a1522e9d5bdcc739fcfe6980",
+   "title": "全国首条8英寸硅光量产线通线",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tVk1ENmswbGVwZWhvUUJEQ0dZdkd6T0NlQ0xRc281ekRaYWZaUnFBbjhPcXBRMXBELVAzNl91anljV29rZThkNzlRMks5bWRCSm9BWjNSTXRXZHBWdk9nMA?oc=5",
+   "source": "GoogleNews·ThePaper.cn",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "6e59122162b541c44ead742fe8c4a09d1c9ab367",
@@ -1296,6 +1322,49 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "45a1ea2326e958483246a099a010b52410505994",
+   "title": "华为专利引关注：六重图案化让DUV光刻挑战1.4nm",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5kWDNxLVlrLTQ4TWh4dTdFeXpDWFNOdWo0bFpkR2x5U0ZMZXZSZVhkTEVYZXdYelZSN2pXM1VrMmtiaVJz?oc=5",
+   "source": "GoogleNews·芯智讯",
+   "domain": "litho_machine",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "2211e01a3e9a0081ae40e0ed9d651a26c3a12789",
+   "title": "美国将长鑫存储移出“中国军事企业”名单",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PMWdwQjd5cDFUbk14cnlIeDlNOHhqb0l1eXRlT1ZDY0h0ZnRZRFhkbHl6RkYtMDRneUg2VDBGSng2T3NwM2E4aGJVbVQ0UW82LXRxaTg5TmhlNlMt?oc=5",
+   "source": "GoogleNews·网易新闻客户端",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "affb86649eaf9ab83b587659365b5014e7625613",
+   "title": "中國DRAM大廠長鑫存儲 被美國防部移出黑名單",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT25mc0RYa3VobVBRVVlIU2s1WVVsQ2ZseU12T2VyYl9Za0M5d19mNGtvaHlZaVE3MUhpa2lfYndPTDNzaWRPcF9zTDJOMEdVbnV2aTVsY2YweGxfMDlnbWpOZUVoWk4xQklxc2psY3d0d09uTzVUQWE5eElwRGoyejBXNkRnQdIBZ0FVX3lxTE5Vc1ZSdlk2eGFvNHc3cWVVejNKX3p5Qm5Kc056dVpMM0dzWDBvZEQ1M2szc2d5LUFRbTA3a19uMFhuQ0Z0TDEyRlE0R3l5b19KVzhnUTV1cUszcDdsS3J4ZWtSQnlxWHM?oc=5",
+   "source": "GoogleNews·世界新聞網",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "86f1b11e28ea924287fabf2002dc9c13e1d654fa",
@@ -5757,7 +5826,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -5798,7 +5867,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -6073,7 +6142,7 @@
    "published": "2026-12-22",
    "summary": "据CNBC报道，荷兰光刻机巨头阿斯麦（ASML）周二警告称，美国最新的出口管制法案可能加剧全球芯片短缺，并加速中国自主研发替代性光刻设备的进程。受此消息影响，ASML股价在欧洲股市早盘下跌2.8%，荷兰另外两家半导体设备企业ASM International和BE Semiconductor股价均下跌超过2%。 阅读全",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
@@ -7333,7 +7402,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "bt": 2,
    "co": [
     "华为"
@@ -10883,7 +10952,7 @@
    "published": "2026-12-10",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-29",
    "bt": 0,
    "co": []
   },
