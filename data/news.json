@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 15:15:00",
- "count": 4184,
+ "updated": "2026-12-30 15:29:45",
+ "count": 4188,
  "items": [
   {
    "id": "d50cd69f4fae549de5e5cd920bfecc246708da74",
@@ -910,6 +910,58 @@
     "海光信息",
     "华为"
    ]
+  },
+  {
+   "id": "ce658cc0cc14a871fcec41b2cc1e74e4c6e61680",
+   "title": "谷歌预计2027年AI芯片产量追平英伟达 Meta敲定TPU算力订单",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593272.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-30",
+   "summary": "据路透社报道，两位知情人士透露，谷歌预计，2027年其在台积电等芯片代工厂的AI芯片产量将与英伟达大致持平。与此同时，另一位知情人士透露，英伟达的大客户Meta近期已同意租用谷歌与黑石集团共同投资的合资企业Crux AI在2027年持有的大部分谷歌张量处理器（TPU）算力。 阅读全文",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1cabaaf4473e63eead5298fae093db7b2af3eb4e",
+   "title": "俄罗斯接收首批国产350纳米光刻机，先进制程仍远落后于阿斯麦",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iQmo4TmNYemJULUFoSUhVb0hqMmZXTlQwWGxKTGlJcFB4TlVRR040VFhVc3B5OElmaDB2b3A2aWg4UnpfUlBjenlxbEczR1ZfZENfMlV3?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "litho_machine",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d4461accab2d46c6bcd97d6b9fe9c1fbeed6605e",
+   "title": "年度盘点 | 芯片产业2026：国产AI芯片全面接棒，存储景气度加速兑现",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tRS0yM1JOU3ZDSlFnX0J6RFdCMGlYa0FPX18wa3NVQUlEQ1BIbjJnTTczaVNmdExhX2pkOW5MZGd2dXZvZjk3MERqelI4V2M5MHktb3JB?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "logic",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fe3ad5fda16c98dedbe04543a7d3a46d324b1687",
+   "title": "不输大厂的长鑫颗粒：雷克沙Lexar THOR RGB DDR5 7600雷神二代台式电脑内存",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12dldPX09lbXFJS3pFZ0Q2MjN5LTIzQ2c2TF91a0w5bXYtUGhCd1M5Nm5SdmdKa3BrR2I3bnN6QkJOOGhfSkVCSDVhc1E4Rm8?oc=5",
+   "source": "GoogleNews·机核GCORES",
+   "domain": "memory",
+   "published": "2026-12-15",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -3000,7 +3052,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "bt": 4,
    "co": []
   },
