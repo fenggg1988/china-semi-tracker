@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 15:51:29",
- "count": 4190,
+ "updated": "2026-12-30 16:57:56",
+ "count": 4198,
  "items": [
   {
    "id": "d50cd69f4fae549de5e5cd920bfecc246708da74",
@@ -990,6 +990,113 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "d8680277b0ae6c2ab235ea0f6011ae917c59b4d6",
+   "title": "HBM竞赛换赛道：从“带宽”到“容量”",
+   "url": "https://www.laoyaoba.com/n/1163181",
+   "source": "集微网",
+   "domain": "memory",
+   "published": "",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ec7ce3cee3a0f814c450f40c3f3fb435fbf7915f",
+   "title": "SK 海力士拟斥资 65.3 亿欧元向 ASML 采购 DUV 光刻机",
+   "url": "https://www.ithome.com/1/049/822.htm",
+   "source": "IT之家",
+   "domain": "litho_machine",
+   "published": "2026-12-30",
+   "summary": "IT之家 12 月 30 日消息，SK 海力士在最新提交的监管文件中披露，计划于 2028 年 12 月 31 日前向荷兰半导体设备制造商阿斯麦（ASML）采购价值 65.3 亿欧元（IT之家注：现汇率约合 464.56 亿元人民币）的深紫外（DUV）光刻设备。按照 SK 海力士披露的数据，65.3 亿欧元（约 9.3",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3c2f16b464f3c3570f5ef72b4ecae1a0bb6129a8",
+   "title": "光模块涨价分化：厂商确认与分销商否认并存",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YV1RPY2ZCSldxYlZUTldtYXBVclZuYmhzOV9mTGFLMFlKNG01WnNYOTVCWlFVSnZsdVh6RXFuRzBhcVZkRUR0Xy1yVXRubGZmdkR0OWxDWXNiWG8tVEE?oc=5",
+   "source": "GoogleNews·同花顺财经",
+   "domain": "optical_comm",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f45a58599b3db91adb5ea49cb167efe8e088e30f",
+   "title": "紫光股份：公司全系列单芯片102.4T智算交换机引入CPO/NPO/CPC等先进技术_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tZm8wRWR2NGxiZFpvdktna01nLUdrS0R1VjNsNFpuX1JvdTQ5Tm0wUzkxVXZCNlR6dllLV3BsNGVZazZJZEM3US15RGl6ZnFGWDE0cWVQZmQ4a2tyNG9EQXRn?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e8a5232524b41c759cb990c3b73fecbc218d2b52",
+   "title": "AI需求火爆！台积电产能利用率飙至97% 明年先进制程预计涨价5%-10%",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0aktOeUxScFhTVHpZdnRXeTR5OUtjZm1naVp5MFpqSkhTcWllVUZ2T0hJVER5anF1dktIQjRFR1dIbWRub3c?oc=5",
+   "source": "GoogleNews·财联社电报",
+   "domain": "logic",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "aad34b564b162bc739434b0229fdb36aa3821d43",
+   "title": "港股异动| 据报台积电2027年涨价方案敲定华虹宏力(01347)涨超6% 中芯国际(00981)盘中涨近3% 提供者智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04S2pzcWtCajdrZDBHLVMtSHFLaV9WSlZXRzJycHZPeTZ6VGFZYU4tLTJEOFYtd3lKODdyR19na1JtbHo4YVFQWG1sd3FEM2dsQ2hqUTk1akU0UDJGZnVZNVZXQVo0N2NoeG5mYVA3aW0?oc=5",
+   "source": "GoogleNews·英为财情 Investing.com",
+   "domain": "logic",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": [
+    "中芯国际",
+    "华虹"
+   ]
+  },
+  {
+   "id": "1bdab956e69f0e2e40ff7d734b1c0a48b18e7374",
+   "title": "港股概念追踪 | 台积电被曝敲定2027年涨价方案 晶圆代工板块景气度持续(附概念股)",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXgxVVdqVDRIRVZWTjYwV1hmWVpoWmV4bUZFdW1fcjJSQzhXcXB1ZVhlc0tHZUxXcHRyVHpsV0NvUHhCQXY4U1JCcU9yVnlNUGpUQm05MFVJZjh6LUlZMUU3YnEwUWNrTUMtc2YwQ180N05HM0Y2QnBJQ0IzdmRRcDBseGl4eHJaWXZfZXdYSERIQk4zYWRiZE56TF9ELV9yM05kVndsRDlTNHhrTlI3bjZQRTJZa2xu?oc=5",
+   "source": "GoogleNews·富途牛牛",
+   "domain": "logic",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0cda2525c7678b76627bd1dbca14e5aab5b956b1",
+   "title": "Q3全球晶圆代工2.0总营收同比增长31.5% 英特尔代工外部营收增逾十倍",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sQnRyOXlUb295c1pvUHVERElUamh3WmU1N3hrbGt4SEJRYlVFNkk3Qi1IWC1yeERCbTk5cHJyNURlZFdiekJySnhIaVplSEtCQ3c?oc=5",
+   "source": "GoogleNews·C114通信网",
+   "domain": "logic",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -3599,7 +3706,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "bt": 0,
    "co": []
   },
