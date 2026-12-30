@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 16:57:56",
- "count": 4198,
+ "updated": "2026-12-30 23:44:13",
+ "count": 4216,
  "items": [
   {
    "id": "d50cd69f4fae549de5e5cd920bfecc246708da74",
@@ -144,6 +144,32 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTTGZkQUc3aHdfMkxkMC1JLUUwTGFZdHFlVjJDQW1CSWxXeDlkYmR0ODZuNThsVFVocTF1WmY2OGg3cUJzT3o3OVgteEYteHR4YkxGMEZmQnZTbkhHME9fUVRn?oc=5",
    "source": "GoogleNews·证券之星",
    "domain": "litho_power",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "6ec903e2942eb284ddcd7c57de16386337f85cd6",
+   "title": "美国攻克稀土提炼技术，中国解决芯片光刻技术：哪个价值更大？",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVmR3STBOSVdrLUhLdUxEX0tIbktBTjIxdDZqN0lYV3JrNmtFZE5oZHpQaUU5OFh4Uk1Wb29HQ0UzWkNCVFdmRjBpYWtjSmlHUG85YXU1eDVUUVBCdzlXRzVpVFdseU1wMUxBTUJnbUFoR0E4X2gwT01iY05STVpSUWZn?oc=5",
+   "source": "GoogleNews·网易新闻客户端",
+   "domain": "litho_machine",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "0270ffb86aecf2df0db1d8bcfb3663f416a6e61c",
+   "title": "SK海力士拟向阿斯麦采购约65.3亿欧元DUV设备 支持存储芯片扩产",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpaDFuTTM2VTRoRHd1ZHhzUWZTX2ZYUWJTT3dXSTcyb0tjdlJzaVV1RkxDZ18zYy12RmdueVlaZTlqVi1ZUGNIbm1ldWQ?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
    "published": "2026-12-30",
    "summary": "",
    "first_seen": "2026-12-30",
@@ -1086,6 +1112,211 @@
    "co": []
   },
   {
+   "id": "0d92659d08fe0f07b4a5e3a5b8decba96433f488",
+   "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
+   "url": "https://www.ithome.com/1/050/025.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-30",
+   "summary": "IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。分析指出，",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "65eb88738dad7a167c44605d2b11cb6d9e4ca381",
+   "title": "英伟达AI芯片市场主导地位松动 黄仁勋政治麻烦缠身",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593324.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-30",
+   "summary": "在黄仁勋突然离职又重新出任英伟达首席执行官一个月后，这家芯片制造商正面临来自部分最大客户的日益激烈的竞争，而这位长期掌舵人则在华盛顿深陷不断加剧的政治困境。 阅读全文",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b77e034f416b6a228e3cfed4ea3241ee0858a16c",
+   "title": "普通内存换个方向 性能竟有望追平HBM4E",
+   "url": "https://www.cnbeta.com.tw/articles/science/1593298.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-30",
+   "summary": "目前AI芯片大量使用昂贵的HBM，日本东京大学的研究人员在最新公布的研究中却换了一种思路，把普通DRAM芯片旋转90度，直接堆在GPU上方。 阅读全文",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fbd384f4eedde441b0112e9e26e7cbae6a928d0b",
+   "title": "从 28nm 到 EUV，这份光刻机可研先替你拆清技术路线",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUTJIV0RWQkIyb0drTEMyOVF5a1Y5WmRfdDRxVFFfYVFDbkZzTm9kVjB1aXlpRzZVSERKZE1fZ0NoeHI1NjBMU1k3MWd2YkdEd2FtZU9odkptUVN2NU1YTlJXcVpqYjBzUkdYV1lfcTVtMktOeGJGdDQzN0llT1VqcTNRUGQ0MDA?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "litho_machine",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d098d6b3e15d7a8b22510ccd2cd7e3067a6d0684",
+   "title": "美国推动对华芯片管制法案，光刻机巨头阿斯麦受冲击",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5adVlOSldwM0RHa0NhQ3M5aktEQk1oU2kwSHdVV3hYTUNSWUMwem9GVGxKdmMtTWExZndWSkhoTEpLcFhMelJpd010bk16RHNjYUU1ZzFB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "a161210801823d37ed91c849c0f91101fa676779",
+   "title": "SK海力士敲定65.3亿欧元DUV设备采购案 2028年底前分批引进",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52eHUtYjJiOUw2dlNGS0dLTUtUeDNuYWtEeHV2czdSVzRkQ0VWeXVFMEtxbW9VRUU1QW5MY3hQbEprQ0Q2cHpramJkNWk?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d2e2c1c7bb18c613655fd862415cac92105f8368",
+   "title": "北京激光器厂商冲击IPO",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0a085VUpFaF9xdW9OR29lUVlYaFJsQ0gwZ1JScjFNemJaU2huWEFGQjgySWZmZHVneUM1ZlUtOHd3bUhmbExVYjZfMHZzeVFPVXk0NkV3?oc=5",
+   "source": "GoogleNews·投资界",
+   "domain": "litho_power",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "cdce1d2bfe185f9f26cab9bb9a355f7a4814cf2b",
+   "title": "$中际旭创(300308)$光模块急单涨价，先拿到钱的是收预付款的",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVNVRzZGRJY013WnRqUmt5T191SHY3bUNrVGdnZlNjQm5aQUFSWEFPN2NESVlYcThFZS1sejZRU2p6VjFvVkNPbGUzSUFYbkVwYzhxTlh3?oc=5",
+   "source": "GoogleNews·雪球",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": [
+    "中际旭创"
+   ]
+  },
+  {
+   "id": "4a0da6d8f2b9da2fff3c5f8f85431c3dd3281c15",
+   "title": "据报内地物料紧缺致光模块加价 中际旭创(03308.HK)炒高8%",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdm13NVlLb2lYZkxaXzJ0Uzd4cUFlOU96NFVRS2pSY1RwV3pjNEZrbHJfbUdSR1JjanN1cjFlVnBvWmk2Nmt4N3pSZFhsRExRdk53cG1hTUVNSDJON2xpRVQ0YzZyZFhtQUo2ZndIczc?oc=5",
+   "source": "GoogleNews·AASTOCKS.com",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": [
+    "中际旭创"
+   ]
+  },
+  {
+   "id": "26b48ee2e32d5a60b03810cc372e666e78ee22e7",
+   "title": "国家信息光电子创新中心：12 英寸硅光MPW 可下单，月度批次没写- 光芯片",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zaVFkRGtYOGpZSDM4a0RpNXFZOUxUMDZxWDF0MTlESGtqakd6OFpjbXZQQklRYVRWQXc2bjh5cWRqZnVoZUotQzh2MmxJaWVyRWc?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "optical_comm",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "053cbe19eb8c206ab0f61d38f0604f1a8ea40d42",
+   "title": "光模块产业快速发展，27年市场仍将供不应求_公司研究_研报",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kZWsxM0tSdENDV0N0aHdvM2xoUXdlWElKdkRKSXVaX3gtOHc0cGtFQTVneFFMZmxya1FTOUdsNmJMRlpOQ191MkpWVEdkSkVtOHFaYlFRdG9zMlJZU1JwQVF3?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e4e9e3f14ce8f0cc48117349b3f28d7309ed1e10",
+   "title": "美国国防部决定将长鑫存储移出“中国军事企业”名单 遵循法院裁决",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFOGM0UF9DZW95WWxWMGpYUkZzYTJNMU9pQ1hQWkREVTZNMFJxX1p4X0dlRWZsbUlfUW1hbUh5VnZOOHVmelJ1Sm1yVEYxUnQ5c3ZaUWh0eFRGR3QxMDFEczJiYkh6MFVYNnJRaEdlNnA?oc=5",
+   "source": "GoogleNews·中华网",
+   "domain": "memory",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "d7c13ee98ad29f40ee10dbf6aae6abc552e80310",
+   "title": "长鑫存储移出美方涉军名单",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDlKWHBIc2Z3TE1jc0pCT0hmVUFlZ0ZabmUyeFEzQXF5WFlOWWpRc1U5VS10XzJSazNjT1R1SEpWWjVHZmhJYUhtN2gtQUV4RTE2d1M4czRwZ3dxbXV0VWlMQTViZS11OTJJTnJocHlpSi1yZnZpSlRFaUNsbG8ydHB0Mml1MklEbE81aw?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "1916bf8cf99cb1d0fbc7f6dde83ff1fc4f30bebb",
+   "title": "对话沐曦股份杨建：国产GPU的下一场硬仗，怎么打？",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWp2U214QmpGNnpXcFNHaGk5dUxQdXBtdXhCSnRBRkUyT2NIR2p3WkN6aFNIejhBWEczS1BrN0FXMjdZRnNYNjM5UmU1c0RWbTI2QnNFcnBEYURKc3FZb1dfMTU1U3c0SFFQSXdoMDlDRVlUajJsZTBjeThWbUQ5cVIzU2VZVXF6OFJ1WQ?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "logic",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": [
+    "沐曦"
+   ]
+  },
+  {
+   "id": "19142371c70443548c05e86a3ca612aab470fb77",
+   "title": "三星、海力士存储投资转向“技改升级”，先进制程设备需求抬升，半导体设备ETF招商（561980）午后拉升！",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdnJBVTEzYUJUX1NYN05NdnBudWdhYS1vczBraUxKbVZ3T0d3NDFaaHpialI5WG8xSHJuSy1VZXNiaUNEbHItMWl6a2tCc2tna0hXMWduXzlWVWRFRnBGVjVQQjB2enBIVlp2Nld0TlFQQ0xHcUw5UFpMSTBLZGtpZkJDWkNuQlVZY2Vubg?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "logic",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "0cda2525c7678b76627bd1dbca14e5aab5b956b1",
    "title": "Q3全球晶圆代工2.0总营收同比增长31.5% 英特尔代工外部营收增逾十倍",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sQnRyOXlUb295c1pvUHVERElUamh3WmU1N3hrbGt4SEJRYlVFNkk3Qi1IWC1yeERCbTk5cHJyNURlZFdiekJySnhIaVplSEtCQ3c?oc=5",
@@ -1093,6 +1324,19 @@
    "domain": "logic",
    "published": "2026-12-28",
    "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "e24017e77937f45dca2ab92d80928d2a5191545a",
+   "title": "四季度晶圆代工增量近九成归台积电所有 2026年营收预计达1760亿美元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593350.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2026-12-30",
+   "summary": "在行业迎来2026年最后一个季度之际，台积电凭借出色的产能保障能力，以及不断推出先进架构和封装技术来满足众多客户的需求，已经确立了主导地位。根据最新预测，2026年第四季度全球晶圆代工市场的营收增量中，近90%将直接来自台积电。也就是说，本季度全球晶圆代工销售额每增加10美元，就有近9美元流入这家台湾芯片制造商的口袋。",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30",
    "bt": -3,
@@ -4863,7 +5107,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -7747,7 +7991,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-30",
    "bt": 0,
    "co": []
   },
