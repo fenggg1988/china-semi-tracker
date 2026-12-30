@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 15:31:56",
- "count": 4188,
+ "updated": "2026-12-30 15:40:36",
+ "count": 4190,
  "items": [
   {
    "id": "d50cd69f4fae549de5e5cd920bfecc246708da74",
@@ -962,6 +962,34 @@
    "last_seen": "2026-12-30",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "348ec76f640c6fd3d623c777943568638c6b6503",
+   "title": "机构：AI算力投资持续深化，光互连开启新一轮成长周期",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCZENHd0otdW50ZDJWR1JXdzNNWmNFYUNIV0NCS0RQSmlwbnZvTE1uTlRBRzFHSVZib192c2tBS1RjeVhlQzRKamQzZzByQm8zSV9vY0paWUI4b3Zh?oc=5",
+   "source": "GoogleNews·www.caiwennews.com",
+   "domain": "optical_comm",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ab7bb03d11f93f7fbec690cf83d931deb6a684f6",
+   "title": "长鑫存储移出中国军方企业名单 美方调整决定",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xTDdoc3AzX25lcXR2RHhuM1JvcERiSi1nSlI2YXNuek9USmhwZjFrOE16bkJ1dnpudHZhU25SVGhzMmxpUnF0TkpPalZKRHgxWjRSN3IwNThVRDVtN3pwV3plT0h2ZllsdVdmemM2ZG4?oc=5",
+   "source": "GoogleNews·中华军事",
+   "domain": "memory",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "c8004eecf04b1c76aa04d7018e296a4acd3d4c55",
@@ -9050,7 +9078,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-30",
    "bt": 0,
    "co": []
   },
