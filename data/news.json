@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 16:56:18",
- "count": 4267,
+ "updated": "2026-12-31 23:56:28",
+ "count": 4300,
  "items": [
   {
    "id": "c5b93f0b2093dd4a3791f17610c40decb23dfaaa",
@@ -14,6 +14,34 @@
    "last_seen": "2026-12-31",
    "bt": 6,
    "co": []
+  },
+  {
+   "id": "49f67d316a0bf1f5405ab6fa2ad2550788d9530b",
+   "title": "三星2027年验证High-NA EUV用于DRAM 2028年率先量产导入",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XSllybUk0eEJCSDZ3VTFFVWFWaTA3eFJwTFNtcHh4Ym02TWdESk5hS3BDTEFra1hXQlFCdEllRWNhV0lCVTFKell4cmk?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 6,
+   "co": []
+  },
+  {
+   "id": "a41fe996a26a4e0fb8773d53cb1e291790442956",
+   "title": "鼎龙股份(300054.SZ)：截至今年三季度末，公司已布局四十余款高端晶圆光刻胶，十款产品已实现批量订单交付",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12QXQ1aVRvVzljRGxkOGdxZnpCd0pjLWpYNS0wMFI0QWNtMC1udzFoVWs3Q053YkhncGMxWUJKREg2czN1VlctWm5fdVZ2U0V3dUdLWWxqTFUxNjU3OUgxXw?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "photoresist",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 4,
+   "co": [
+    "鼎龙股份"
+   ]
   },
   {
    "id": "5ff9d1d9f84f5e5f2e1704fe06935bd02e26b0eb",
@@ -89,6 +117,77 @@
    "source": "GoogleNews·www.itsdw.cn",
    "domain": "optical_comm",
    "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "bf7f18bba83fbc5a1a823f029b20137cbb80ba45",
+   "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+   "url": "https://www.ithome.com/1/050/668.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。▲ Atlas 650",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "255589f155095ff8422e92ef8c3b4d9c75c344da",
+   "title": "龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，最终目标与 x86、ARM 三足鼎立",
+   "url": "https://www.ithome.com/1/050/659.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，据 21 世纪经济报道，龙芯中科技术股份有限公司董事长胡伟武接受采访时表示，在他看来，国产 CPU 的“自主可控”有狭义与广义之分。从狭义上讲，现在已经完成了。所谓狭义，主要是保障国家安全，比如我们的航空航天、高铁电力、能源交通等领域，都用上了以龙芯为代表的自主 CPU 来支撑，做到不",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": [
+    "龙芯中科"
+   ]
+  },
+  {
+   "id": "8a4c2a1cec9149bcd9a0805979c28085fdef3439",
+   "title": "三星押注High-NA EUV技术！计划2028年用于DRAM量产",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YdU8xN0xXXzItZ3c0Z1paUUFfSDh2Z2tGajNIUGV4ZVZKOXF1dFhLT0t3ODZiVGgxNE1WSENVNVY4a2Y2b0c5Z0RFUmlfLXdxekI3Smw3NS0?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "c9e8f1414f7be51d609470e924d0410696524e86",
+   "title": "长江存储科创板IPO中止审核 出货量于全球NAND Flash厂商中排名第三",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BdHBCS2VvYlRxX2U4VDRQeWRKMTFGV01BdHJtRUdSMHF3aE13akVxYWl0LUxYTV9TdDBsSVhwV0Vqc2xMZzl4b3F2ejQ5eVpXcnpyNTdKanhaVEp6RXVmOENB?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "da15998d0f3ba34817a6cb0fc23fee1b7673ea6d",
+   "title": "国产AI算力从单卡竞争转向系统突围，昇腾百万发货与DeepSeek联合训练进入验证期",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iVTE1bk5kc3M5WndJWlo4dGdKNDFkbEYzREsyVHZuSW5wZVlMdF9kN0ZQZzFuZEhNOFV3ZXFUR1pmWFBQMHZrUFE0aUw2dDhlamx1Rw?oc=5",
+   "source": "GoogleNews·虎嗅网",
+   "domain": "logic",
+   "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31",
@@ -653,6 +752,295 @@
    ]
   },
   {
+   "id": "526788148325f5db1b79728b8987a5f4a89f67d7",
+   "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
+   "url": "https://www.ithome.com/1/050/663.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器周期脱钩。分析师 Sagar Kumathe 预计，即便 AI 加速器增速在 2028 ",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "9eea2a075cb6cbdfcef9610d8ab2ed67c141824a",
+   "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+   "url": "https://www.ithome.com/1/050/652.htm",
+   "source": "IT之家",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。在四川，AI 算力核心零部件企业聚焦集成电路研发与制造；在广东，用于算力服务器散热的液冷产品",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "549705896291e2ecd839e37e86a23ce2cc4f53cc",
+   "title": "时创意推出 M.2 固态硬盘 C11000：DRAM-less 方案，11GB/s 顺序读取",
+   "url": "https://www.ithome.com/1/050/597.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，存储模组企业时创意 (SCY) 今日表示其推出了客户端 M.2 固态硬盘 C11000。这一主流级产品采用 DRAM-less 架构，支持 PCIe Gen5 ×4 接口，可提供至高 11GB/s 顺序读取性能。C11000 采用 M.2 2280 外形规格，厚度≤2.25mm，适配轻",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "12dda7a31246b54c07131593d0372a9ab0a6c304",
+   "title": "苹果玩起“魔术”：iPhone 20 Pro 视觉零边框探秘，透镜效应藏起黑边",
+   "url": "https://www.ithome.com/1/050/532.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，数码博主 @i冰宇宙 今天（12 月 31 日）发布微博，声称在苹果 iPhone 20 Pro 的玻璃盖板视频中，发现了一个非常有意思的细节。视频显示，盖板边缘出现明显的透镜效应，盖板背后的直线经过玻璃边缘时发生了弯曲。博主推测，这很可能就是苹果隐藏黑边的方法。IT之家附上相关视频如",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "018e35aab4c411c24e889bd3b2950514b56b6528",
+   "title": "光刻机核心耗材，卡位最深的10家企业",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9va3R3bEs3UTR5aWVlNUdLRmlMNHBXZnlfWHpaM21kTXBRUC1yUWNsSEFzazdtekxXWkFDcUdYUVNfajFfN2NjUXM5ZWNmaThtQ2FDWDMtTTNxQnMwUk9sWTM3aTV1TVhGa29v?oc=5",
+   "source": "GoogleNews·财富号",
+   "domain": "litho_machine",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ada645a6a3f8413345010252eb66e2d4c2d769a2",
+   "title": "光模块年末 “急单涨价”！四大核心零部件全面紧缺",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1gxNnVYQU9RNVhZNVRyb2lpd1I0T3UwN3lDSVAyak5WOGs3TVg4WXdrQjIxam5WMU9WZkYzaVJTUFJXandvYW9EdHJPTHNLYVhqYzliMk9NZ1EtTE9RUU0zb3dlUDdLS1pYbElCb2IxaXFOSnV4QVEwdFVseE45dVlHMlJ2UUpI?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8672556a38ae330d8f48cf191629c0b872cde59d",
+   "title": "高端光模块出口飙涨超10000%！AI算力硬件全球爆单",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LUEFLWURnb2NMc3lkYmtPY3VzdmxkMXJrbTRWdUZ3N3B3ZVBQTV8xZmRaWVc1VnpVQXdGeHY1YzlPWDJ4RDlQUFdZenZseVVad1dN?oc=5",
+   "source": "GoogleNews·大河财立方",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "06250b15a4177b9daa8eefca44c70b44baf4fa8d",
+   "title": "武汉龙头800G以上光模块出口同比增长超100倍",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzbWJBYnM2LXBvRkJBU2ZnZHBLX0QwQ1JRemQ1SDFRZWtHSDd1Qno2dkVwMjlJY0ZSaV82blk3ZXpYUGdMVWN5Sy1fMFllV1VmakF2NGlFSEMyeHZZZUctc1Bn?oc=5",
+   "source": "GoogleNews·手机网易网",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "478d9717e932ed3f4887d4a3dc2d737002892e1e",
+   "title": "高端光模块出口同比增幅超百倍 成外贸新动能",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DWWJRLTZSSGV2QU0tVWxEaW8wclZ6cVhOaW1sQy13VXFjd3d5OHpQRm5ZcTUtUzBQWjZBa0pKV3hYd1RzYVRUNTJpTHg?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "67fe969ccf25f87409d3afed9b2d23c6ec08bd50",
+   "title": "百亿硅光芯片黑马，被新易盛、立讯精密抢筹，五大客户贡献九成收入",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXc196OUloa1BtWk9xT1dRZ0ZYVHRrZW9UMjZaSGlJQU83ZEZDNkp0Qkd2WW1BTFdFejc0M2FIbTNUOUswVDZmS1BPVTJSZlpEeWZEdG1R?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "optical_comm",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "新易盛"
+   ]
+  },
+  {
+   "id": "53f13cae62dff550a6da64d65ed99572c42d908c",
+   "title": "机构：光通信零部件全面紧缺1.6T光模块成本飙升、新规格酝酿调价_股市直击",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnRFZfc2NqUUJNVGhhclVJSWQ0UmVwcGJCSUpCVUd2V2tXUnBLNUlDeU9UYUlESlBYbDZCb0JvNEsxMXFVS2RpOEhIMTNzdzQ1d3pJVVBXZ1Y4LWZpWDBlajZn?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3e9b3b1f3cb617b1d271ca5aecd6382d3ac571c7",
+   "title": "1.6T光模块成本上升，下一代产品或涨价",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVTRuNW9vZnp1NlZEb2dhcFNmUlJxaHlwUVFscWV3Y0gzZkVxVDZaUUlCTlRHcGIwOWZXYlUxcnZyczNMeFFPVHhwTVp5Y3FJWC1CY2NraE95QmV5WEVBdXZIbG4wSENORTFuelhIYnp5SWgzZThydFFrMFBBLXM5RTQtTm1pOUItTGs0TA?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "dc149407edb77244c29824597a1def436398d399",
+   "title": "长江存储科创板IPO中止审核",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CMl9HdWREWkRJVUNsb2pydEljQ0JLQWRvZXlCUDZNaUpaRUlXMk1EdjFseGwwZ3NXYXlDM2FTSTlvVi1ZT3NiWWk3QTYzZm9nLXJycm1xR3otQTNsd0hITHJvNjU?oc=5",
+   "source": "GoogleNews·观察者网",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "5beff08f77780c36f49bf3be602234c8954688ab",
+   "title": "长江存储IPO，中止审核",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTW5FcklxMFpMUE5GWURzQlY5a2lpRnJLS2U3Z2V3Y0FraWRPUGpRZkNVakJ3N1pPNHF3S2RoZ21JOFM3bDFlblJrSGhyWlk2b0Rqc21DR2JaNGhOdWlBOGtLZW0wN0tOLWp1U0JQdmVDSUNOcTRGeUpNQVJ6bUZ5ek9STnBzTE9obnpTZA?oc=5",
+   "source": "GoogleNews·21财经",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "8467aafb2af7fe01e421554bfe85ec2346c9abde",
+   "title": "长江存储YMTC PE511企业级固态硬盘荣获热点科技TEA 2026年度性能卓越奖",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVRGhEb3kxMmIxT3JqZ3dyVThFaHM4NHhPQnI5WG15di1iY0c5cFIxamV4bXZuaHFTTTNRV3hTaVRib3RuWW5Ic1JwMEZTcV91NGE5RklWMnd5SG9w?oc=5",
+   "source": "GoogleNews·热点科技",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "fdaf2cb52b7f8baeff8b2a0bc640570f53cb932a",
+   "title": "财务资料已过有效期，长江存储科创板IPO中止审核",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CNFV3Vm5tak0xakJ5MGpFTkNCSUYtc09oWlZEX0dhSmRZRmo4anZPUkZjLWhJakFZWEdBV2gxOXpOUjJnT1drQjdOUUpBVUZ3MElTVlR6OTk4YzBMS0hLRQ?oc=5",
+   "source": "GoogleNews·ThePaper.cn",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "ba4f8a1cbede838aec65ca984b232f2234209fd8",
+   "title": "国产NAND龙头长江存储科创板IPO因财务报告更新中止审核",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96QkJSSzBwWmo2NDZkeGxHd0tFVmgzRG0tS1dFNkN4bllaZXktcGpZNmhMSnpZejFVdnNuWl9vX09qc2hZNlR4MXBfTVQ?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "59d6d5d02d2d6e642d972a8ce911b2da5b01f266",
+   "title": "长江存储科创板IPO中止审核：需要补充更新财务资料",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zTXVBNUtqbkctNndja3JWUm1BdVc2bXM4ZHhSeUdxSjh6UUxGV09OdEcxb2hHXzhGR1pCbVp4TjZQOFlHTkFPYWVlaVVzdw?oc=5",
+   "source": "GoogleNews·超能网",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "52566d1af63dfb40828b6f05287444ec99bcc953",
+   "title": "长江存储IPO审核状态变更为中止",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xTFllQ3lBdFVvRHZSRXp0NVRudDg3TjNtQnF4S0pJcjBBSjBOMWV4UVdhQXI3ZDN6a3VhcnViQ3R6T1NFSHJEdGRIbHo1R1lpZ2k5R0VOSGxGY3FOaFlVQjhjRWFKVkRyR19vVjZ6NFJPZw?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "6572a0a395d4a9c3579a05588a13acd419b63718",
+   "title": "与长鑫科技并称“存储双雄”，长存控股IPO中止审核",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjZkVHY4YnpTUjdYYWhnMHJoMjVWYmZPdWZwZWk0cXJtT2UzRy16eV9lbW1ubUtWeVZxbHljaENnaU9OS0R5MUR4NmthWU0yaGRFZ0FFVjlCc1dNdnltMmw2X1M4N2lRT0tRRk1mWFhDeVVMZHJtYnZiSU9FcmljRTR2T2Iwa1B1?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "acd388bb49c1f122bdb75e620add0dd20a6eb15e",
+   "title": "存储龙头绑定算力！近23亿元入股中兴通讯，长鑫投资版图扩张_公司报道_港股",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VRDAzcjZrcVQ5eFQzQUZfcVNqZUt6dndHSXJ3cDRRVTU4d3dkX25WNFlIWGkzX0pzczZUT3QzV0tTTi1iLXlVc1hhS0Uxcno3ekNZX0F4WjJnck9BcWNhMQ?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-17",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "7cdb17fe5d08f9e67214e49f59e79277928a9878",
    "title": "【券商聚焦】上海证券：维持计算机增持评级关注国产AI芯片等主线_滚动新闻_财经",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRU3VFZWZuOFlOVUxSdHFWeXI4YWhiUU1ZTnRmZElEZEF4TWFoUkdtRmJXVUdhal9iOUFDZUJ1QjYwYV9SdERHWVNKbDR5Vm0wZU5aeTVDWGNzME94WXNjSQ?oc=5",
@@ -692,6 +1080,81 @@
    "last_seen": "2026-12-31",
    "bt": -3,
    "co": []
+  },
+  {
+   "id": "e653198285777a7910255e696cc284b704e734d8",
+   "title": "国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料",
+   "url": "https://www.ithome.com/1/050/587.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，上交所官网信息显示，长江存储控股股份有限公司科创板 IPO 审核状态由“已问询”变更为“中止”，原因为财务报告更新。该公司 IPO 申请于 2026 年 8 月 21 日获受理，保荐机构为中信证券与中信建投证券，拟募资 330 亿元。IT之家注：此次中止属于程序性安排，而非终止或撤回。",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "13fe064f20ed235ba4a2b14dbd5f4b3a25e92fdf",
+   "title": "财报更新，长江存储科创板IPO审核中止",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ0trM0U2eUZteEU3WTF5NEtrOGhRMkZwbTBCVm5RZF9TM0pMLUg0U1Z5N0V2OWRWTEI1Vjg2YU0wVzJVeW83dWNidDlxR1ppdzBSQkxSTlZIcWJNY05zZENRNHc5RW1XWXZXeTJmeG1zNG9HWDc5ZUtDREFrNzFZeWVn?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "21590c448200712fb70366ca3822a0a2154ab88a",
+   "title": "中国长江存储IPO审核因财报过期中止，三家商业航天公司恢复问询--上交所",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZMWh0ckxqVmJXUnNraE5wVENwRElCQ3FraVk4eXJhNTJmSXgwSGVrNngyNlVJWTFqb3dNYjlaX0h5VnUxd0tTLTVFTkNjcEhCUHR4a203ZG11amJmanpEb0JjT1BuNm5KTTdBaXBlYUdvWUxhZERz?oc=5",
+   "source": "GoogleNews·TradingView",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "b9de4a74242b74e5f2624509e484b8d5f9e9b13c",
+   "title": "长江存储科创板IPO因财报更新中止审核",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MRUZzNzBldjY0dWs3TFFxQ3lIS2ZselJTTnFkZ1BYVVFHeUszSTVJZXJock1jTUxEcnNRU096SmtFQTJfaXBnb3Q0d3FYMC1BUlRTa29iZEczN1k?oc=5",
+   "source": "GoogleNews·36Kr",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "80b5d679ecc91417f1e9aa389a024e2260cfd9f5",
+   "title": "长江存储科创板IPO因财报更新中止审核 属程序性安排",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IeVNYYnF5YVNVX0VLZXU0MjJ1S21jMEp1bmhfN2ZwU0Jad0Q2T1VCZGh0Z1ltVl9JejZocllMU1lXcjJHTDF6OExWOF8?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
   },
   {
    "id": "d50cd69f4fae549de5e5cd920bfecc246708da74",
@@ -2349,7 +2812,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -7175,7 +7638,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -9664,7 +10127,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -9690,7 +10153,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -11126,7 +11589,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -11759,7 +12222,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -12189,7 +12652,7 @@
    "published": "2026-12-15",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -14406,7 +14869,7 @@
    "published": "2026-12-13",
    "summary": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "bt": 2,
    "co": []
   },
