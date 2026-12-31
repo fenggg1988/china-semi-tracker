@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 15:45:38",
- "count": 4260,
+ "updated": "2026-12-31 15:55:11",
+ "count": 4262,
  "items": [
   {
    "id": "c5b93f0b2093dd4a3791f17610c40decb23dfaaa",
@@ -573,6 +573,19 @@
    "co": []
   },
   {
+   "id": "bc4b939cb8df28c043fae7e44d97d6e0408d0b8b",
+   "title": "TrendForce：零部件供给紧张推升1.6T光模块成本 新规格酝酿调价 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QTTJYXzZwTmFEekZyOGNmUzNhaE1mRXRwNFlsbjJFdnVnQ1lXZ3BTZjVva2h1aFRoZjZkUVRMclRPQktPU1d4ZjRNdmc5ZWhlUjN4VGw3aHF1TjF2YzZlSDFFR1d5U2pDZFM5V1p0czk?oc=5",
+   "source": "GoogleNews·英为财情 Investing.com",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "7cdb17fe5d08f9e67214e49f59e79277928a9878",
    "title": "【券商聚焦】上海证券：维持计算机增持评级关注国产AI芯片等主线_滚动新闻_财经",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRU3VFZWZuOFlOVUxSdHFWeXI4YWhiUU1ZTnRmZElEZEF4TWFoUkdtRmJXVUdhal9iOUFDZUJ1QjYwYV9SdERHWVNKbDR5Vm0wZU5aeTVDWGNzME94WXNjSQ?oc=5",
@@ -599,6 +612,19 @@
    "co": [
     "华卓精科"
    ]
+  },
+  {
+   "id": "88eaebf56aad2cab195e58c69eed9ebf45c4188e",
+   "title": "浙大校友做光芯片，融资数亿元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhMGhnU3NqQXNtblpaaEVIY3ZoOEVBaGN0Z2ZzZkdpRVNqbzdRZ2NXUmpTWmdySjRiQkdOYjR3VFo3Y3BpSldzRm9heTVUOEVoZ3B6OTB3?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "d50cd69f4fae549de5e5cd920bfecc246708da74",
@@ -6466,7 +6492,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
