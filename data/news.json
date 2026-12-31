@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-31 12:10:00",
- "count": 4238,
+ "updated": "2026-12-31 15:34:12",
+ "count": 4256,
  "items": [
+  {
+   "id": "c5b93f0b2093dd4a3791f17610c40decb23dfaaa",
+   "title": "三星计划 2028 年率先将 High-NA EUV 光刻机用于 DRAM 量产，消息称明年攻坚良率验证",
+   "url": "https://www.ithome.com/1/050/321.htm",
+   "source": "IT之家",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，据韩媒 Chosun Biz 韩国时间 12 月 31 日报道，三星电子正推进将集当前半导体行业顶尖技术于一身的高数值孔径（High-NA）极紫外（EUV）光刻机率先投入 DRAM 领域，以简化日益复杂的制造工艺。随着正式量产节点临近，2027 年将成为三星全面验证该工艺的关键一年。据",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 6,
+   "co": []
+  },
   {
    "id": "5ff9d1d9f84f5e5f2e1704fe06935bd02e26b0eb",
    "title": "中信证券：光刻机供应链国产化加速",
@@ -29,6 +42,45 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "48aaeca5812ac2fbd0477971b5735069d395b214",
+   "title": "中信证券：MATCH法案进一步收紧供给，光刻机供应链国产化加速",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXNiVG1ISmNhMFNWN2t6RUgyaGVzOGg0bkVrcTVxUE9hSWJEUjF4Tk9lVXRmblg4MzdaQ1diVERSU3J4NVdfNjdZYjBHRVc2cmdtSUxJVWZlcXJiQmdrUldNcDhTYTNSSEhZOER0c2RuVmJ4Vk54Umh0MW9hQmlPREhVZjF0amlpUjdJZkJXV1dYTHVxaE5vTS1MOWhibFVH?oc=5",
+   "source": "GoogleNews·AASTOCKS.com",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "2749c90f05d9ca5539a5409b19339d2aaefcb9b5",
+   "title": "SK Hynix 向 ASML 订购 DUV 设备，交付持续至 2028 年",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT0ZpaDRuaWhZWHVfMGlqcGFGTXJ5LVluVGY2SF9SUFdJYzRBVkpIQjBHT2hVWUdieHhhMkxwbTAxSTl4Vm1zOGh2OWI3NFJnRlYyc3BLdlJCa216alkwSkFfVkVZdjgxc1Iwdk5Xd1F4MmVydHNjMldpd19NenlsTERn?oc=5",
+   "source": "GoogleNews·remio",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "81313664ba49e9de5d7ba3d0bb219bd2a6a201f9",
+   "title": "两大存储巨头，放缓NAND扩产",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlRYcjQ0WWZFVzhMTUhxQ2pTb0lLR2Y1SXVlZThJVGZjb0czekZVY3NSY256UEpTR2lDcUszTzVFUDRULUhWZk1VQmF3S1VmQzhob2RaR1hzVHJUelNpVmNPNGhaVEo1TFc2azVueDdiVHRUQlZjcmtkZWlWcFpTNGd1SC1QMGtv?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": []
   },
   {
    "id": "c1875b8c454b305d9f3299a235ab9738ae8dcb3f",
@@ -305,6 +357,194 @@
    "co": [
     "华为"
    ]
+  },
+  {
+   "id": "5cd28edb2f654e98214db21dcb0c8e8e07f2f0e5",
+   "title": "1980 元，深光 AF 55mm F2.0 富士 GFX 卡口中画幅镜头首销",
+   "url": "https://www.ithome.com/1/050/364.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，深光影像中画幅镜头 AF 55mm F2.0 GFX 今日正式开售，日常零售价 2480 元，首销（12.31-1.15）到手价 1980 元。这是深光 Horizon（地平线）系列面向富士中画幅系统推出的首款自动对焦镜头，等效全画幅约 45mm 视角；镜身采用全金属材质，重量约 39",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "6a54b1554d14874c4aabd767b285087548eb4d6f",
+   "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+   "url": "https://www.ithome.com/1/050/221.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2026-12-31",
+   "summary": "IT之家 12 月 31 日消息，中国电信人工智能科技（北京）有限公司星辰 AGI 实验室昨日（12 月 30 日）开源星辰语义大模型 Xing4.1-Flash，在国产算力与框架上训练，主打智能体与编程场景。根据官方介绍，Xing4.1-Flash 采用稀疏混合专家（MoE）架构，使用 8,192 张昇腾 910C ",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e6e59dd581c76d5c95af9d800d3a91429d6128c8",
+   "title": "苹果愿支付给三星30%的DRAM采购溢价 SK海力士也酝酿涨价",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593506.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "据韩媒援引IT市场研究机构Sigmaintell消息，苹果已同意向三星电子支付约30%的移动DRAM采购溢价。这背后的主要原因是各家大型芯片厂商将产能转向利润率更高的AI服务器内存产品，导致移动DRAM芯片供应受限。 阅读全文",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5dada433287e626223f502e35ab44fdec3dfa782",
+   "title": "民间开发者将1997年初代《侠盗猎车手》重制为3D版 街头视角取代俯视镜头",
+   "url": "https://www.cnbeta.com.tw/articles/game/1593460.htm",
+   "source": "cnBeta",
+   "domain": "optics",
+   "published": "2026-12-31",
+   "summary": "近来Modding圈的目光大多集中在《GTA 6》上，但有一位开发者把目光投向了系列的起点。印尼开发者Indah Solagracia Arie Tiranda将1997年发行的初代《侠盗猎车手》改造成了3D游戏，用街头视角取代了原作常见的俯视镜头。作为参照，系列首款3D作品是2001年的《GTA 3》，而初代作品早在",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3a858534678b6e295682181bd4f4c8f39277312a",
+   "title": "中国十年前买的光刻机，美国不让修？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15QnYyeVNHdDk2S3VXTElnMzlEcWhMM3l6aVdsOEY2X1hxVjhLTWVwMDNFbUNkTUIxWlg2dERvUHE5cVRHa1czc0dSdDVjeVhxN3VsTEFB?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "1a08489843324f1efa889a1d5245ab956b4bee06",
+   "title": "商业头条No.158 | 断链的代价：美国AI芯片管制法案为何招致全球反对？",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDTGd2R0laMFZ2VXFIcHZfRWUtSGxRVmtCTWFoN1RBOTVEOHYwaU9MRHNIRTVkWV9KOW5ZNjNkejFCY3VuWUVtWjF2QlBNX0FDYWU2bTZSLWI?oc=5",
+   "source": "GoogleNews·Jiemian.com",
+   "domain": "logic",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "eeab7198a91d8f4bbd5f8e5287a6aab877f3fe44",
+   "title": "国会高票通过，特朗普却不愿签字：343 台光刻机的维修权要被卡？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZHZ6TldVeERXeW1xWFA4cFRRaHdSVDFpSW8zTTFCUzBKbTQxVm8yNzNUM0RLSnRPMjBtQl9YcU1GOU5jNk10UHpSSmZ2MHF2UGFCbnV3?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4a7195a0b361b22cc9f2d06e51abdc79abb04ba4",
+   "title": "TrendForce：零部件供给紧张推升1.6T光模块成本新规格酝酿调价_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqczh2MVpNNFRmaWVySklwT3VDMWlTUHNLNkpuUDVkVkhSaWo0QXFBUWVUTFkwamNIazMzZ2IxN0FjNzZEWkhBVkpreTloVWxQLXl1SVpuUnlFNlhtMGtOcQ?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3d90664f2c17bda948aa5371ed857025f3182907",
+   "title": "800G、1.6T光模块现货涨价，产业景气可期，创业板ETF易方达（159915）盘中获2.43亿份净申购",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPeXJqdVBKaXc2WmV2dE1kcmtGYjcwbGNrd1BNZlgyYm94dzZVbGxLMGhEQ21zdjFGUGxlaEJpYWktMkJlTUYyX3k4MHpJcllvWGFvVUMtUTVmSDFtOFQxYXd3?oc=5",
+   "source": "GoogleNews·手机网易网",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "50fa364e84cea0728847ae18f14ceada9f894686",
+   "title": "【MC年度评选】多款长江存储、致态固态硬盘获2026年度大奖",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnlRQ1M1OTd0QkduRV94NEtWQTduemluUGdFMk9vRTNVMHFUcG9YUWQyV3ZHd19NaG1nQjQ0NWFZWjhRa3dzcWQtZ250V0ZNeHlTY2VrdkwxQjNhdGhYUUlyMEdmaWozOVNBNEtpa3pzbmZDMkI3eUxnc1hSU2EzQkttVkx2TTg?oc=5",
+   "source": "GoogleNews·微博",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "4f1b119182cad80d06f74c2722b171d943187de7",
+   "title": "联想将新款笔记本电脑存储芯片由三星替换为长鑫存储",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tZFR6QVNEZm5jTTRhVXBTRG5yemJ1US14dHJWMjBJOUlKR3d0bF9MNmRiUFhmTlhXal9iWVlGZ2JidUt1ZExNY2RZWUpfenRUcDc2cDlXMDZLbTR0?oc=5",
+   "source": "GoogleNews·뉴스핌",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "4d7866e3ac4c2cd008a9178ab19a717cb77b968b",
+   "title": "【券商聚焦】华创证券：长鑫存储移出美清单CPO玻璃基超透镜研发推进_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JbUlVMXM1ZXB3Z19hSUcxeVpnSUZENFBocDRZaTh0cHgxRnYxQ0xPSWdmTTNiUXFsOG11S1owY2dOLTBNWFRNU3d3YnNSMDh6blJlcjZTcTFhS2lPMm9Eeg?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
+  },
+  {
+   "id": "3eee7486eff099b394838569d242cda372118cb4",
+   "title": "起诉美国防部4个月后，长鑫被移出名单！",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tczc0ZzctWFBQbWVwZXBXYVVQelpNNktXbnVtM1Y3LUZ0NnUyX3VwaDJTRWNpQ0xWRzF2aHpHU3VPc0l5N2ExMnFzLVBvSmRaUnNiWXNn?oc=5",
+   "source": "GoogleNews·News.QQ.com",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7cdb17fe5d08f9e67214e49f59e79277928a9878",
+   "title": "【券商聚焦】上海证券：维持计算机增持评级关注国产AI芯片等主线_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRU3VFZWZuOFlOVUxSdHFWeXI4YWhiUU1ZTnRmZElEZEF4TWFoUkdtRmJXVUdhal9iOUFDZUJ1QjYwYV9SdERHWVNKbDR5Vm0wZU5aeTVDWGNzME94WXNjSQ?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "logic",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": -3,
+   "co": []
   },
   {
    "id": "d50cd69f4fae549de5e5cd920bfecc246708da74",
@@ -2113,7 +2353,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -2139,7 +2379,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -4512,7 +4752,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "bt": 2,
    "co": []
   },
@@ -11089,7 +11329,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -12782,7 +13022,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
