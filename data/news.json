@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 15:55:11",
- "count": 4262,
+ "updated": "2026-12-31 16:56:18",
+ "count": 4267,
  "items": [
   {
    "id": "c5b93f0b2093dd4a3791f17610c40decb23dfaaa",
@@ -584,6 +584,73 @@
    "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "9566fe291e52cb9352b80865f3bc0677f473522e",
+   "title": "TrendForce：光通信零部件全面紧缺，1.6T光模块成本飙升、新规格酝酿调价",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc016YkMxNGRQUkh1QVRWZmw1VlZVRVNuSXoya3MtN1p3czdtMFhFeHA0T2RtNUNtRklKNV9LZ0kxNGJJUEpGV0FXSTdkdXJnb0N2NVRPaFFuMFZyTWR0eHl1VHg4T2ZZdmlFWVNXZmZQSW5PVnF1cjV5aXJLczdZQ0IyRi1za2Vr?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f486e56798b1fa663d8904a8a6f0750a8e634a29",
+   "title": "光模块现货“急单涨价” 幅度最高30% 这四种物料短缺成推手",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGhFWkFkQTFWQVV4Y0ZBMmxoUElWdVVLd2dHUHZ1MzgxejB4SGNrRGdxNERBN2pmYXJqTWM4SkZWR25kSF93eXRjYU03b2xMSlp1VXVTM0ZoaFVmNnZUTUY3REJYWllZbmlNczlxZ0VOaXAzenkxSjM1U0NSWVI4V0lkY3RsT2st?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "8a20e7176aed37b76512d26370d3328480373fc7",
+   "title": "TrendForce：光通信零部件全面紧缺 1.6T成本上行",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTUzBQRkJDbWU4dnR2UUhNcTUwZ3FiWTZwbDZ1ZXdqRU1sSEk4U3JSX09OejJ4VnlmVjM2LUFfR1BxQTRXT0dHVDZHM1k?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d7befed287c7771a51bd0a195f2fdfda64507278",
+   "title": "台积电2027年先进制程代工或涨价10%，产能据报已逼近满载 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uRGZZUUVTSWp1aGtkYTFVNFFzT3VhcU1GdG5jSGxjX1Z6dHNDM1VSMnJvZHRxWmNrSzZmV0xPLXVRdEI4NTNja2FjTVBvWVhxTEdfRVBUTDM1MkliV3N4UjNoYkNqam5SQUE?oc=5",
+   "source": "GoogleNews·英为财情 Investing.com",
+   "domain": "logic",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "12caf0f013243170f71cec0548d35adf86b69d5d",
+   "title": "美国将长鑫存储移出五角大楼涉军企业名单",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XaGVucTdCS2UyZUx2Ym5VSGU1ZFp1a2xkb0VIMmp0eDZndGtVQW1ZcjFFS3B6cVVMLWJIOEhad0JqRDFqRGdzejFESE8?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
+   ]
   },
   {
    "id": "7cdb17fe5d08f9e67214e49f59e79277928a9878",
