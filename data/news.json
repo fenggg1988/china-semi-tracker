@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 15:44:30",
- "count": 4258,
+ "updated": "2026-12-31 15:45:38",
+ "count": 4260,
  "items": [
   {
    "id": "c5b93f0b2093dd4a3791f17610c40decb23dfaaa",
@@ -75,6 +75,19 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlRYcjQ0WWZFVzhMTUhxQ2pTb0lLR2Y1SXVlZThJVGZjb0czekZVY3NSY256UEpTR2lDcUszTzVFUDRULUhWZk1VQmF3S1VmQzhob2RaR1hzVHJUelNpVmNPNGhaVEo1TFc2azVueDdiVHRUQlZjcmtkZWlWcFpTNGd1SC1QMGtv?oc=5",
    "source": "GoogleNews·搜狐网",
    "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "3bf50c898f2a2e0aa3bbbed854baf6546527b02c",
+   "title": "锐石创芯旗下煊禾光芯推薄膜铌酸锂量产平台",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BVWJuZl83eGFRQUNIVG5NUGVpTFowQ2k5UmpxNWNCU0pUNmxvcjkwcFlnRDVpakJfQnB2Uy02Uy1ieDRFTnVOMGYtSjg?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "optical_comm",
    "published": "2026-12-31",
    "summary": "",
    "first_seen": "2026-12-31",
@@ -571,6 +584,21 @@
    "last_seen": "2026-12-31",
    "bt": -3,
    "co": []
+  },
+  {
+   "id": "1c6fbb6937b8832a007324c6182a434655a6c891",
+   "title": "华卓精科冲刺科创板：上半年营收2.6亿，亏6063万 拟募资35亿",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ySkljTWxFcHhmM1o2aE1uNTFsb05mLUZRVWJxaXEzUEFYaTRWbW9JWGhxT3FlMC1teTIyUmliSEhFTnNiWWJwbnhnaUVndkY5VFJacTF3?oc=5",
+   "source": "GoogleNews·News.QQ.com",
+   "domain": "stage",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": -3,
+   "co": [
+    "华卓精科"
+   ]
   },
   {
    "id": "d50cd69f4fae549de5e5cd920bfecc246708da74",
@@ -6317,7 +6345,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
