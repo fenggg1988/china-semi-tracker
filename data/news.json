@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 15:36:23",
- "count": 4256,
+ "updated": "2026-12-31 15:44:30",
+ "count": 4258,
  "items": [
   {
    "id": "c5b93f0b2093dd4a3791f17610c40decb23dfaaa",
@@ -527,6 +527,32 @@
    "source": "GoogleNews·News.QQ.com",
    "domain": "memory",
    "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "38a3b1b81c4e57a1a056d9d8252d2ae5afb2f4d1",
+   "title": "多家光模块厂商确认800G现货产品已涨价！通信ETF华夏（515050）聚焦赛道机遇",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53YzBZVEZrZVNMV0otQnZNbUNYVkNOYTh6ZlIxV3FRdWRUWW9pQkN0dG5hM3RvTHpFT1pRQm42OENSeTBpcUd4a19jeUROTk9QaEFGUHVR?oc=5",
+   "source": "GoogleNews·QQ News",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "df5da1e3f054135d6953984002ab9bbe2e0981cb",
+   "title": "美国收紧半导体设备管制 中芯投资前ASML工程师新创拼DUV自主",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcVVaNEVTR09fMllYMkZBOEpZUWNEdEtzZVR3MmNic2VXNXo5WlpvNUxWZ2wwbHdtakFqSWl2NkJSeEhYQTFvSmVMOFpxZkF2Wi1OUHloaThTandvN0dta2FMT0pYLXNUTGVCT2JzV0VLQnIzXzI2blNhRHAzdlJvbnJFZkI0ZlFSLTdDUXo4OU80N08yMDlYbXV6S18?oc=5",
+   "source": "GoogleNews·DIGITIMES",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
    "summary": "",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31",
@@ -1542,7 +1568,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
@@ -6116,7 +6142,7 @@
    "published": "2026-12-11",
    "summary": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-31",
    "bt": 2,
    "co": []
   },
@@ -11342,7 +11368,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-31",
    "bt": 0,
    "co": []
   },
