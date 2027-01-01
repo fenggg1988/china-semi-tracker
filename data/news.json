@@ -1,7 +1,72 @@
 {
- "updated": "2027-01-01 00:49:17",
- "count": 4304,
+ "updated": "2027-01-01 15:46:46",
+ "count": 4328,
  "items": [
+  {
+   "id": "e929514c12879ce67827c030f083ccca56f0a0cd",
+   "title": "三星imec与ASML联合验证High-NA EUV曲形互连 1nm级频率提升2.5%",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zV2NzWE1qMGZSNHFFZVpxdF9yU2k1WXpDXzVNWlRwXzd3NklfNXlXUFQxVXNEbVYwaXJGYzlJODYyV3pMTThIZDhYa0U?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_machine",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "40d78ee2020479aaacf76aef82e8cd8a11d23d8e",
+   "title": "AI数据中心带动激光光源升级 泰谷CWLD芯片拟明年二季度量产",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMenl0cFhwN21rZ213SjNiN2NycHREaUE1RWVySmxUQXgyVnFuWFpwNXBtV1p1MkJmdk0xM3NTM09jaEFQRm9yRkNaY1U?oc=5",
+   "source": "GoogleNews·www.itsdw.cn",
+   "domain": "litho_power",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "6bc3208cb1caa7ea15863b6afa609fe951f0f417",
+   "title": "简化复杂工艺，消息称三星计划2028年率先将High-NA EUV光刻机用于DRAM量产",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05aFdmS3BiWEhGaGRjSnlZZUo5bmVZRzFkX2tYY0ZJQWJMRkFqd1l4MkVhazRpWUp4dERDQzFnYU9zeDRuVXpTOHotZm4?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "aea705c729f59b2031ef1a62364554160bebf7a3",
+   "title": "固高科技(301510.SZ)：800G以上光模块加工设备电控产品已批量部署 今年以来出货良好",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fRHRNWjBvZUowQ3c0LWJYcS04SzdyT1JSb3VXdTd0VDlUSV9Md2Q4UXZpSjBnQ09ka29acWdYYks3c0RyOThTWEk0VlE?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "optical_comm",
+   "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "d9341fcbac63ee1fe9576c92af7fe3a301ab038f",
+   "title": "年产6万片硅光芯片！星钥光子8英寸硅光量产线在苏州正式通线",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qLWJWYUJGOE9WYnR2Q2FwbHVuRzAwVmYtMmMwdjROVDdKMGhoQ2RnUUhwWHdyOTkxSXRqcWpUakZfbG1Ub20zUklrRnlYaTFYRkN6d0l3?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "optical_comm",
+   "published": "2026-12-26",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 2,
+   "co": []
+  },
   {
    "id": "1fc0fdf9c64511fd51008c32f1f379f487a5ab85",
    "title": "中际旭创、新易盛的光模块“小弟”，盯上机器人了",
@@ -58,6 +123,269 @@
    "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
+  },
+  {
+   "id": "1363712494dc61a408d3bdf5ac1a42e5bf5ba0c1",
+   "title": "卖不卖给中国光刻机我说了算！特朗普：H200可对华销售",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13OFhSQ0NHYmVhS0NYejFfRGFLemdiMVpLbkl0c25QTVJia182YXVQZ1lXYVVMQ3lFNEc4b242NVpGUm5iZlFFMHgwSFFOb2Qtci1UdEpR?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "litho_machine",
+   "published": "2026-12-24",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ae1c36fd65857fadb6c71195b0a8eab2328ab86f",
+   "title": "让中国光刻机“变废铁”，日对华下狠手，外媒曾称：比美国人还绝",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZW5lT2lxemRkbV9UTGVqNUpGZW9Jd0NNX1JPTnJZQnVSOF9RWloxNExwREx6WlJyVkRSZUw0VVdLWG9FYzhFQjhUSUVJOV9LRy01T3BzOWRkY0RPRVU3Qlp3YlhIa0dzZ2tadnp4MlJUZ19odnF4dFJCMVpraVBnWUNhTXlOR3dnclZMMg?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "67a40440cb7c3610b3cd9d11a8eaf7a19d9d3325",
+   "title": "存储巨头，加入12英寸EUV光刻掩模研发",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BVU9HamY0NzBYWm1CdTEtekdoVG5jMy1lSjVUb0VrVmp5bmkxWWt3bS16bjl2d1NLcnJIV3FrRTlxdGFCQ1VEd0tPbmJKTXJhR3JGWUhwUVF1X0ctR2xsZg?oc=5",
+   "source": "GoogleNews·ThePaper.cn",
+   "domain": "litho_machine",
+   "published": "2026-12-18",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "e24ce0a76575e8de75c08d0570ddc5ef3f0f2839",
+   "title": "SK海力士豪掷近500亿抢购光刻机",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42bXhZeTBpRHNDWjVCeHhYWGtraVU4aFgteWZUV1dBUDVqM0RxYnpBcGl4UXRhOXpOOWV2Q1lELWJUVlNMdWpTNFVOVUE?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "litho_machine",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "58e2da4ffd25f7743783d47d610d62d0e8e9ab7f",
+   "title": "华卓精科冲刺IPO，专注于半导体设备零部件领域，尚未盈利",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWRkb0twV3A4ZjlaRTVENjRidG9SSGNZcW1vTHNIWm5JVzVmZXdjT2p2c1pnUFJfQk9nSUVpTjFkRlR3UnZ4UlJwTW4tcUdCdGhXa010WmJlODVVYUt5LTZIMk9Gc3F0NjBlQk55a2dLYURSRDcyeTRGaXdHMldqWE1VRWhrbmJs?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "stage",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": [
+    "华卓精科"
+   ]
+  },
+  {
+   "id": "968013be155ce2ddf2304b2964801bd1747a21ff",
+   "title": "上海新阳12月31日回应半导体材料话题：电镀液添加剂及研磨液进展_公司新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1bGM3amlsSk5sZm1wM01iT01Md1NJaHN6SEpqVzE0d29PdmpmQ1d6MFdCRngzTmt5bjYtMEpPWUZIeVFUVnJFQ1hIeXY4emRFM0UyMVlTTl81ekN0M2lUNUNn?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "photoresist",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": [
+    "上海新阳"
+   ]
+  },
+  {
+   "id": "f404c09d56161690de9a81795f123373edcc7d2a",
+   "title": "800G与1.6T光模块涨价？金价明年还有新低？油轮巨头2026年利润有望翻倍丨20261230从华尔街到陆家嘴",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHNzZLM1VLV0taR18zZVNzN3RkUjRyQjhGMk1GMGRxYUFJMDJvSmx6dmtWSFVMR251MEZEcUk1RFZPLXFRZnV3amZEY1IzTlJuRGc?oc=5",
+   "source": "GoogleNews·第一财经",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4e4bc5075adfaf8cd21c117b1374d3b80f3590c3",
+   "title": "最高涨价3倍多！光模块上游核心物料供给持续紧缺 机构预警新品将酝酿调价",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01MzBEMXVpMElEQVFoOVFrbWcyWXBaLXM3TDBtTDFKam9CTmtnaVJJVWg3TmdJYXR0NmNkWjFwcHpwUzNiQjdrZEowbVVzSFZpcnRDSllLb0NLclc3TXJmcg?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "29920160472fd96e28ec13d27110db171172f6e2",
+   "title": "快意电梯：江木智能将逐步向有源光模块厂商及光芯片、硅光相关检测场景延伸",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8teDNYLUpVZTFpNER2czBONEhaYnRvQjZaQllsUGNNczdXc1J0clhUYUZQZks2QmdoSTVuZXNyTHdBNnoxRHZmZ0JNUW5KSVB1MF9FR3NrNnBDY3pSMXRlVQ?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5012fc3d3f0fb6d2b5097dbc0ca21f80d1f3a454",
+   "title": "机构：光通信零部件全面紧缺 1.6T光模块成本飙升、新规格酝酿调价",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0aFRmX0pMT0t3bkh5d1Y3enNHR3dVdDBwb1JuY1A3NW1yaDdVR1RCeENfLXJMR2E3NGxZWjRXWDRCTlpLUzlpZWlxQXQxRGs0eHhEYy1ISmRKZ2RHTEkyU0FXQ0ZOQQ?oc=5",
+   "source": "GoogleNews·东方财富",
+   "domain": "optical_comm",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "d1f7831e651ef261d77c0e469c9508aed869f160",
+   "title": "光通信零部件全面紧缺，新一轮涨价开启！",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZkRJNHF1dEU3SFFVUFB5XzVHbXoyN0duSG9nTjhhVVNKMl9Nci1hUTI4RFFudGlTX2hhYVphalF4M2RLUG50bmwwODNJajV5QnFjX0NvRExuNVEzQ2h6aUNRN3dybFNDby02NS1XdHI1c01UUHU2d1c5YXRzdExrdTZCYzAtQmpPUjhPOA?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "optical_comm",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "c5723f88380d6e6fdd1962f97287badb55d3cff0",
+   "title": "中芯国际开始下注国产光刻机，投5000万给一家成立不到两年的公司",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXNqWk5wZGNuNzM5MTBxNG9aTG9ia1BORnRDMUd0OTlQTERFaE9leXh4WkllbTNFTGNNdWwzLXhQXzBkS1pIWDEzZTZWT2pOSXVzeFBKckRSdkJ5NWlOY2IyQ2F6Q2pfX0tnYVY3OEhmYi1ucUZPVzRXd09PbnJKQ2J6ZTgwS0tIOUdMNg?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": [
+    "中芯国际"
+   ]
+  },
+  {
+   "id": "8d7b58c52bb3beb7f08a970eabebfd9f756a0cce",
+   "title": "长江存储高管变更_商业资讯_银行",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ya0FzY1YtQkszUHhKWnNTNHRpbmxlb1VaV1RWbFdqX1ZQcTFWeVdMZGtTenFRX2hkc1dPVnVWWnE4Ri1uSmxpbFpzUE56TERTTGNDelRjXzRFbktPd1Zibg?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "fa2cbda5b533a69780068c4966a4a9fcdb8a97e5",
+   "title": "长江存储，中止IPO审核",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PSU42dDlrMHdHemstdmVoSTk0TTFxQmhvaTJka3U0MUNkYXZmek43NTctdkd2R2hrZ1Q3eHRzbGZqbDRBRDYwTkRVQ1BRRHRN?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "memory",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "cb5c34ca91e43451defde5bc2f93cd697584aeba",
+   "title": "英伟达HBM需求占比将缩水，预计两年内下降28个百分点",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rREE4LTRMbGRENGo2cllyZ0ZJMFdtTkZhcU1peFMtVE1MN2huN3FCWW1nLVJZUGtETFJBWElJWVNqWmV3QlBBRlREWEM?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "870c4c28d5f9c9bdd62cbe21648719057f94a25a",
+   "title": "华为董事长警告：AI芯片供应将限制销量；中国国产内存或仅能支持200万颗目标中的80万颗- 政策",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpQlduNFl0VzVLWXBicldJcVZJWTBwNG1SdEdDMG5JWEdfM2F2ZjFYUVlGeHh4d0RNNFlabDAyeXdkU2xKRm5zUXpCQzJST0tpXzc2Wg?oc=5",
+   "source": "GoogleNews·光通信Pro",
+   "domain": "logic",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": [
+    "华为"
+   ]
+  },
+  {
+   "id": "38f8357eccb5bceb4e3fdd640ae823fd6ebf9241",
+   "title": "多家光模块厂商确认800G现货产品确在涨价，通信ETF天弘（158110）标的指数盘中大涨近3%，估值低于近一年超99%的时间",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zZE90NGJObmFXOXNXT2dlRFdHZ3BtWVY2MVBsWUo0S3dGT2JaWm5Dc3dSLVlPR0tRdDNLSHNvSXRnTGYtbFFTYW5fR1hHZmpQTDRtSlZIcVEtNjlnZWxwc25n?oc=5",
+   "source": "GoogleNews·手机网易网",
+   "domain": "optical_comm",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": -3,
+   "co": []
+  },
+  {
+   "id": "a01cdd3e2cbe44f5d85a885905f9b963eb5b900b",
+   "title": "上市财报需更新 长江存储科创板IPO中止审核",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tMnE5WkxRbWFFZmZmb0RBbE1NbUJqWHc4NXFzaFl1R3FLQ0VCZ0drLXMwMFlXVUV4Nnc3VmFSc09vMmZsOE0xOEVMTDRvckJfNl9HVVR0eWFCY0dFa3FWSUt4QnE1WjVESndB?oc=5",
+   "source": "GoogleNews·联合早报",
+   "domain": "memory",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "efa60c510fed9edde1cdd5fcce5bab8e27e3d481",
+   "title": "长江存储330亿元IPO中止，审核暂停等财报更新",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Gb0NBNVpTclhJTEs5VE1wbkNzVjkzS1RJbVY4R1RCQ0dyemVYQUFTdDZXMTYwdDBjamVGdGhNVmdRZzhjTGFVejRmMWpIbHZq?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "memory",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
   },
   {
    "id": "c5b93f0b2093dd4a3791f17610c40decb23dfaaa",
@@ -137,7 +465,7 @@
    "published": "2026-12-31",
    "summary": "",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": 2,
    "co": []
   },
@@ -711,7 +1039,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
   },
@@ -1119,7 +1447,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": -3,
    "co": [
     "华卓精科"
@@ -1134,7 +1462,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": -3,
    "co": []
   },
@@ -1769,7 +2097,7 @@
    "url": "https://www.laoyaoba.com/n/1163145",
    "source": "集微网",
    "domain": "memory",
-   "published": "",
+   "published": "2026-12-30",
    "summary": "",
    "first_seen": "2026-12-30",
    "last_seen": "2027-01-01",
@@ -2422,7 +2750,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -3883,7 +4211,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": [
     "华为"
@@ -3898,7 +4226,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -4986,7 +5314,7 @@
    "published": "2026-12-27",
    "summary": "IT之家 12 月 27 日消息，市场研究机构 Omdia 近日发布报告称，英伟达在全球 HBM 总需求的占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%，两年间占比下降 28 个百分点。Omdia 认为，近期英伟达高管出现的变动，加剧了市场对 AI 产业增长的不确定性。但由于今明两年的 HBM 供应",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
   },
@@ -6666,7 +6994,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": -3,
    "co": []
   },
@@ -6679,7 +7007,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": -3,
    "co": []
   },
@@ -7833,7 +8161,7 @@
    "published": "2026-12-23",
    "summary": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
   },
@@ -9869,7 +10197,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
   },
@@ -11057,7 +11385,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": [
     "新易盛"
@@ -11983,7 +12311,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
   },
@@ -12735,7 +13063,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": [
     "长江存储"
@@ -13676,7 +14004,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
   },
