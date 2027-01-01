@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02 00:05:25",
- "count": 4350,
+ "updated": "2027-01-02 00:17:19",
+ "count": 4352,
  "items": [
   {
    "id": "f0d6566ae8651d6d4cc128ecfe38409a0ec5004b",
@@ -213,6 +213,34 @@
    "co": [
     "长江存储",
     "长鑫存储"
+   ]
+  },
+  {
+   "id": "3450c3645865866da968eed63e70bf7af7acdbcd",
+   "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
+   "url": "https://www.ithome.com/1/050/845.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2027-01-01",
+   "summary": "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场。AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 A",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b6c2ae427f544da3176271f7c0d8dca54241a069",
+   "title": "专访：中芯国际与台积电差距不是缩小，而是扩大，三大能力难复制？",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mSzd0YUNXVHprTDdaYkt0ZmEwbFc4Z0tOeG9XMUwzdGU4dmlDWFV4dDdyc29PcUxzbkE0Y3IzdEt2dUpZMnRBVUlPY3phbEk?oc=5",
+   "source": "GoogleNews·维科号",
+   "domain": "logic",
+   "published": "2026-12-28",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": [
+    "中芯国际"
    ]
   },
   {
@@ -792,7 +820,7 @@
    "published": "2026-12-31",
    "summary": "",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -2227,7 +2255,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -3064,7 +3092,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": [
     "中际旭创"
@@ -3925,7 +3953,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -7321,7 +7349,7 @@
    "published": "2026-12-24",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": -3,
    "co": []
   },
@@ -9129,7 +9157,7 @@
    "published": "2026-12-22",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -10664,7 +10692,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": [
     "华为"
@@ -14175,7 +14203,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -20420,7 +20448,7 @@
    "published": "2026-12-05",
    "summary": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
