@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 15:46:46",
- "count": 4328,
+ "updated": "2027-01-01 15:49:29",
+ "count": 4329,
  "items": [
   {
    "id": "e929514c12879ce67827c030f083ccca56f0a0cd",
@@ -342,6 +342,21 @@
    "bt": 0,
    "co": [
     "华为"
+   ]
+  },
+  {
+   "id": "2be679f0a8f159dadc8b818aafa6cf5fd5c5bb04",
+   "title": "长鑫存储被移出美国防部名单，重新列入风险仍在",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XZVFaSS10VERQa2R6SE1LalpMYlFTMDdXbGExZ2NQRWZfTWcwMmR1alZzMmgwWG42eDRyZS1Pck5abW9kTzRyYWhqLXU0aVdaSmR3a0dR?oc=5",
+   "source": "GoogleNews·腾讯新闻",
+   "domain": "memory",
+   "published": "2026-12-29",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": [
+    "长鑫存储"
    ]
   },
   {
@@ -8657,7 +8672,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
   },
@@ -15046,7 +15061,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": [
     "长江存储"
