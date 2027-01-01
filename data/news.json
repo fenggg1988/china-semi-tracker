@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 15:54:33",
- "count": 4329,
+ "updated": "2027-01-01 15:56:21",
+ "count": 4330,
  "items": [
   {
    "id": "e929514c12879ce67827c030f083ccca56f0a0cd",
@@ -358,6 +358,19 @@
    "co": [
     "长鑫存储"
    ]
+  },
+  {
+   "id": "e5cc21d959ad51b6066b8e488ce3203962f3fb9b",
+   "title": "TrendForce：零部件供给紧张推升1.6T光模块成本 新规格酝酿调价",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XRnRfRHJ5YXM3NzJld05GU2phbElRYTFtZU5Pd1IyNDJaUHVSanpUVURkUWJVOVh4QjkxalE5aHQ5cXg0X0ZLNEFlXzc?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "bt": 0,
+   "co": []
   },
   {
    "id": "38f8357eccb5bceb4e3fdd640ae823fd6ebf9241",
@@ -2661,7 +2674,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "bt": 0,
    "co": []
   },
