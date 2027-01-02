@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-02 16:47:06",
- "count": 4371,
+ "updated": "2027-01-02 23:01:13",
+ "count": 4380,
  "items": [
+  {
+   "id": "1ea8c6c0371d26a3472972863830f2eb84bf3a24",
+   "title": "100%自主可控！国产350nm光刻机拿下批量订单：从验证到交付只用了9个月",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aRldsZHNhOEdnVHVyRk5aa1VYVXNoWl9uaTZOOERld2NUTVNiQUF6OXNhbVIwZDQzdHVBTDhMb0FsODBOYjYtcjFFYVd4dEFqVTZN?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "litho_machine",
+   "published": "2027-01-02",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 6,
+   "co": []
+  },
   {
    "id": "f0d6566ae8651d6d4cc128ecfe38409a0ec5004b",
    "title": "北大扩散电子投影光刻技术亮相：理论上可实现4纳米分辨率 每小时曝光532片晶圆",
@@ -113,6 +126,19 @@
    "source": "GoogleNews·www.iccsz.com",
    "domain": "optical_comm",
    "published": "2026-12-25",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "6fd96306c1217923059502c0cd55e566d59b756e",
+   "title": "龙芯说有突破，非常神奇，有生物不信",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TNF9YTmVIbzZ1bmJRTlRvM1ZkVmxaM2NybWNkZkdXVi15SHhpSEJXT25obm1ZQWp5M3V0bExjWnFwcVdsVkhaZHd3QThmYUVhRllMbUU1R2xISGJZRHhaWjljaw?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "logic",
+   "published": "2027-01-02",
    "summary": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02",
@@ -441,6 +467,84 @@
    "co": []
   },
   {
+   "id": "25265ac8b684be99ba536bd33e9fccce8112307c",
+   "title": "内存库存升至15周 笔记本需求走弱促使PC厂商削减2027年DRAM订单",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593832.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2027-01-02",
+   "summary": "经历了艰难的2026年后，PC厂商原本期待新一年有所缓解，但内存库存高企正迫使他们调整采购策略。PC厂商持有的DRAM库存已从2026年第四季度初的7至10周供应量，升至12月的12至15周，远超正常运营水平，这意味着未来的内存订单将明显减少。 阅读全文",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "867e3efffde3917a2dac0915235f08ee16f7245c",
+   "title": "龙芯称3B6600处理器可媲美英特尔与AMD 7纳米及3纳米工艺产品",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593828.htm",
+   "source": "cnBeta",
+   "domain": "logic",
+   "published": "2027-01-02",
+   "summary": "中国芯片设计企业龙芯表示，其3B6600处理器的性能能够达到英特尔和AMD采用7纳米及3纳米制程工艺生产的产品的水平。龙芯董事长兼创始人胡伟武在一段视频中介绍了相关情况，该视频由中央电视台新闻和光明网等中国媒体发布。 阅读全文",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "18662674d758569020180f3bbc0f02e8e5edf690",
+   "title": "美国教授谈光刻机封锁：只要有足够资源和时间 中国企业终能追赶上来",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02ZllpaXFWdzd3WjRUR0x1ZHptSWh1NkloVEQyaW5wV0FUb1QzWEQ3TkFqTUZZVmdQZXBILU1QQmlwaF9TT0liYUdkdGY0M1RidmpCVVFUREg?oc=5",
+   "source": "GoogleNews·驱动之家",
+   "domain": "litho_machine",
+   "published": "2027-01-02",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "f38cc2a595b5dbf7a95d5d4da5c642db6f1c0bdf",
+   "title": "最高30%！1.6T光模块急单报价上调，四大部件紧缺，智算交换机链谁接得住？",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EbW5sTGM0VEtLaDhzMHhfOTRSR1M1X1kwaGwyd0FTcElrbDJWZ01WX2JYTGxPdlpUVHVGeWtRRTUyZnNrMUdaaGh2MEU?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b62a64e4eb775f171fb2ffc9289f31c14b25033e",
+   "title": "美国为何撤回对长鑫科技的制裁 程序瑕疵导致移除",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OX2JNLVl1TUJRRDRtX0hxRkoxSExZb2Vmd202bXJrRVNka3hCTUJ0cGhLTDRiZmpVV1JhaV9laW9IaGF1VTU4TUxvWS04aUVMa2gxRHJIVVhGM01rSkE5UTBDOTBXZmhtTEdoNkN1RVM?oc=5",
+   "source": "GoogleNews·中华网",
+   "domain": "memory",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "5209f793f74cc7118b4421c8d2259b5eca1b77c2",
+   "title": "26.4亿港元！长鑫科技子公司拟全额认购中兴通讯H股配发，双方加码合作",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RYVRpODI2cEhkTWpodG52cm9OUWU2MDdlcElVNTNPLVdHOGZFeTNRODAyaDhGSkliNUZOVENMUHVZZ1pKUkVvamI4Y1N0OXVTODVZMXFYRXNSU2lCQVVJVQ?oc=5",
+   "source": "GoogleNews·证券之星",
+   "domain": "memory",
+   "published": "2026-12-16",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "efddba3b06183cc09a5d0867d91453caacc12d45",
    "title": "长江存储科创板IPO审核中止 因财报更新需补充提交",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekJ6ZDVxbVROTlRGeTNOMkxkbjA2ZFFpdkhDb2lRR2hfaXZQdkN1TGJpTU1Qa2loYkNQU2R2RXQxbUM2Q2pfZDd6eDJhMUxEMGV4T1p1YVdPS3VlNklLUnVJQWsyLXpqbmFCbkpSS0lOYW9CUC1KT2lfbW5NRS0yQTNR?oc=5",
@@ -512,6 +616,21 @@
    "last_seen": "2027-01-02",
    "bt": -3,
    "co": []
+  },
+  {
+   "id": "dbc9db2462102572b88c79159c83e152cfe1081c",
+   "title": "长江存储IPO，单季赚333亿超长鑫，估值不到其零头？",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MS1Nnb1o5ZnJWRTNsdDkxbXNBdEJNcjJ2WXppWFRXdlMtU0pzMElNNUM1UzlvUHo2U0xQU2UxS1Z4Y2loNktoU21lbnJiVGx3cG9r?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "memory",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
   },
   {
    "id": "6a97ee26ce3f378958a98b1b504c086d13716041",
@@ -1431,7 +1550,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": [
     "长鑫存储"
@@ -2628,7 +2747,7 @@
    "published": "2026-12-29",
    "summary": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -3794,7 +3913,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -9078,7 +9197,7 @@
    "published": "2026-12-12",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -9319,7 +9438,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -10392,7 +10511,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -12196,7 +12315,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -13962,7 +14081,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -14884,7 +15003,7 @@
    "published": "2026-12-08",
    "summary": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2027-01-02",
    "bt": 4,
    "co": [
     "天数智芯"
@@ -15738,7 +15857,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": [
     "长江存储"
@@ -21425,7 +21544,7 @@
    "published": "2026-12-02",
    "summary": "",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": [
     "长鑫存储"
@@ -26037,7 +26156,7 @@
    "published": "2026-11-30",
    "summary": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-19",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -31846,7 +31965,7 @@
    "published": "2026-11-21",
    "summary": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-11",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -58610,7 +58729,7 @@
    "published": "2026-09-26",
    "summary": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-10-16",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
