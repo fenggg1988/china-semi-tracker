@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02 00:17:19",
- "count": 4352,
+ "updated": "2027-01-02 15:24:56",
+ "count": 4369,
  "items": [
   {
    "id": "f0d6566ae8651d6d4cc128ecfe38409a0ec5004b",
@@ -35,6 +35,71 @@
    "source": "GoogleNews·新浪财经",
    "domain": "litho_machine",
    "published": "2026-12-30",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "27b117b819a8d88520333e59cc309e4cd6afc214",
+   "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
+   "url": "https://www.ithome.com/1/050/931.htm",
+   "source": "IT之家",
+   "domain": "logic",
+   "published": "2027-01-02",
+   "summary": "IT之家 1 月 2 日消息，央视新闻今日首次公开了龙芯 3B6600，用十几纳米工艺做到了英特尔、AMD 七纳米到三纳米芯片的性能，生产设备绝大多数是国产。据龙芯中科技术股份有限公司董事长胡伟武介绍，这个芯片实际上是代表了我们国家到现在为止，集成电路连设计到生产完全自主的最高水平。我们也坚持自主研发，然后又经过十几年",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "bc0a089f39b602829a0ea8782927a478b7cf5463",
+   "title": "消息称三星淘汰旧款 P-Die DDR5 内存产品：最后一批样品 3 月完成出货、新一代 Q-Die 接棒",
+   "url": "https://www.ithome.com/1/050/852.htm",
+   "source": "IT之家",
+   "domain": "memory",
+   "published": "2027-01-02",
+   "summary": "IT之家 1 月 2 日消息，据外媒 Wccgtech 报道，存储企业 Apacer（宇瞻）一份在社交平台上流传的备忘录显示，内存巨头三星正逐步淘汰旧款 P-Die DDR5 内存产品，改由新一代 Q-Die 产品接替。备忘录称，三星已于 2026 年（去年）9 月 30 日停止供应 P-Die DDR5 16GB、3",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "ef2f738108d468aa48e9e7d17b585b4520ba9dc5",
+   "title": "国产GPU技术突破：新一代通用GPU架构解析与生态布局",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZUk04VWxyQnhoSlNZYmJPSDhIYzB5OEFxdEMxSk9Ndm1ESWhZX25zejFFSWUzdkxicWJ0dXIyWXU5Q0U3aDNPQ2F3bmdjWFd1Z2x6SGxwLW5QczQ?oc=5",
+   "source": "GoogleNews·Baidu AI Cloud",
+   "domain": "logic",
+   "published": "2027-01-02",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "30c61084204d818bf2ce8acfaf16799841bd7da0",
+   "title": "北大扩散电子投影光刻技术亮相：理论上可实现4纳米分辨率每小时曝光532片晶圆- 硬件",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IUFVPcl9rREV5STlKdzNqQTZiR0V1THVrTWZHcEFTTE80NTQwa2lHUVl2RklaR3BwTTNqMFctU2M0OVJ5R3dMRzAxand2X2xXaFI5MW5SZjdmbE03UHE4ZUVUYkk?oc=5",
+   "source": "GoogleNews·cnBeta.COM",
+   "domain": "litho_machine",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "918fe02e48cff12f621a90b790c3f78cfa30b24b",
+   "title": "HBM格局生变：三星明年出货份额预计超越SK海力士",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsRS1HNUU2ZHpteENuN2hFN0Ytcm8yTUdfbDJ6Z25OS2FVdUliUHg2di1teWdGZlZCZEFWZTdNQ0FkakZmazVtQUJUUlI?oc=5",
+   "source": "GoogleNews·凤凰网科技",
+   "domain": "memory",
+   "published": "2026-12-21",
    "summary": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02",
@@ -244,6 +309,125 @@
    ]
   },
   {
+   "id": "c847f6a48a9318e9b6995e1034ccba1b3e27a54e",
+   "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+   "url": "https://www.ithome.com/1/050/877.htm",
+   "source": "IT之家",
+   "domain": "optics",
+   "published": "2027-01-02",
+   "summary": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。此外，这款产品采用纯平背板，镜头无突起，官方宣称“不只拍照，更是 AI 视觉入口”。据介绍，魅族 AI 小方块的定位是“手机之",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "fabb2036eb874d27da956f14f7ba966059ae13ce",
+   "title": "三星将停产P-Die DDR5内存 转向新一代Q-Die",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593732.htm",
+   "source": "cnBeta",
+   "domain": "memory",
+   "published": "2027-01-02",
+   "summary": "据存储企业Apacer（宇瞻）一份在社交平台上流传的备忘录显示，内存巨头三星正逐步淘汰旧款P-Die DDR5内存产品，改由新一代Q-Die产品接替。备忘录称，P-Die的最后一批出货将在2027年3月完成，客户今后可改为订购三星16GB、32Gb和64GB规格的Q-Die内存模组。所谓“Die”，指内存模组中的单个芯",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "4deb3eca4f8b7a7482884643e28ecabfd8b5afea",
+   "title": "麻烦了？中国的343台浸润式光刻机，到了艰难时刻？",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KOUVXdUg2R09ocFFFQ2hFSWVIX0JYbVhzTmFid0tXM3dMWmZjRU9pUHhiU1pIUFpDSWRWLVZwWllNVzBOYlVZMlh5QkVOX1U?oc=5",
+   "source": "GoogleNews·维科号",
+   "domain": "litho_machine",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "b5f94b6d399da3fce5262d7670fa05752365267e",
+   "title": "中国正在测试无需EUV光刻机的4nm芯片制造技术。",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORmhIWThDYWVNMkVXbi1qOUlac2IyeXpvRTF3MXFZNVpmd2Z3eUkzZ0g3VVAwU211MWpNQ3J4VXRYZUZJZGlOVTVEc3RMb196cXlkR1RVMy1UVFRNY2JRSWdRQVRScy1iNURpU3RUc2FQWjdEZFRGMGlQOXdzQVRna1M1c0JMRGtzdUJXaGwzSGo2by1Xa196TzBrNnE?oc=5",
+   "source": "GoogleNews·Vietnam.vn",
+   "domain": "litho_machine",
+   "published": "2027-01-02",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "0a46325a552cb18ec75ff0d131cad99e74c5fee2",
+   "title": "再砸70亿美元！SK海力士重金扫货ASML光刻机",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QSE01NEVaQkZzTlN2UkpDVVJNLWtsZ1lIazIwTHpVVDZGY2thNVc1b1JyT1haNVk2bkxOR2c3bEdkMUFIRXdMNU1zT2Q?oc=5",
+   "source": "GoogleNews·凤凰网",
+   "domain": "litho_machine",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "ac69d553630b7d9abfd7fba0eae4cb0684d5291a",
+   "title": "AI芯片集成网卡，800G光模块降级400G：Meta的系统级优化启示",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NEtaYk4xT2hJS3dqV0RWVEd0a09hNHpxXzhCMW1QTzZlV1FmNTBhQ0dqS3pXRG9ERVF6TWV3aGl3X3h1TkdBanVrdzRVTDVsMHh2T0NkR25udWx2a1F1Vg?oc=5",
+   "source": "GoogleNews·CSDN",
+   "domain": "optical_comm",
+   "published": "2026-12-23",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "7064fc8523a528dae9e87db46e5ad10221a06a30",
+   "title": "狂揽近60亿大单，陕西光芯片龙头挣麻了",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xRDNDUTVoc3hwR0FoTFl3Ri1BUFlRU3B6azlmblBRNGN4VUxoR2xrcnhISUtVbEdqdFlUa0hZdlJ1LXFDY3IyRg?oc=5",
+   "source": "GoogleNews·智东西",
+   "domain": "optical_comm",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
+   "id": "3b006df26fcf4f999dbe83f316170457c8639f44",
+   "title": "330亿的长江存储，IPO中止审核",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5teElhLW1tSW0yUjN2cHhxVWE4WjdCV3dfVDFwSmNrZUh6WHhuY1VkTEV2OGRINVc2ZVdkUjlEWURiQkVnUENmckYwNGh3WDRjd3hnbG1PU2Y1T3J0RGNFZDNOaFBvMjVPeXozR0MtQzduUQ?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2026-12-31",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "ee49e36a587167cfcf965fefe312675ce22fb7df",
+   "title": "昇腾发货量有望5年10倍增长！一图看懂产业链六大核心环节",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HYmZvN1VkbkE1ZzcxQ2pXelBoSldRSS1nc2FzQmpNXzlHcGFSaDU1dndMa0p1UnFBTVoyYS1fUkt2S082c3FvLW5XcUVyR1dkNlo0?oc=5",
+   "source": "GoogleNews·搜狐网",
+   "domain": "logic",
+   "published": "2026-12-14",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 0,
+   "co": []
+  },
+  {
    "id": "efddba3b06183cc09a5d0867d91453caacc12d45",
    "title": "长江存储科创板IPO审核中止 因财报更新需补充提交",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekJ6ZDVxbVROTlRGeTNOMkxkbjA2ZFFpdkhDb2lRR2hfaXZQdkN1TGJpTU1Qa2loYkNQU2R2RXQxbUM2Q2pfZDd6eDJhMUxEMGV4T1p1YVdPS3VlNklLUnVJQWsyLXpqbmFCbkpSS0lOYW9CUC1KT2lfbW5NRS0yQTNR?oc=5",
@@ -274,6 +458,49 @@
    ]
   },
   {
+   "id": "540735267570cf80a5958515e0a36a95e597e9f0",
+   "title": "长江存储IPO审核中止 财报到期需更新",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV01OcTFyVkw0LVk1UFpNcjhJNlBHQnhIaC1vN0xKcjBRTjdrdUV3cE1GUWN5WXpZUGRkcndud2VReEQ0MW9CelNBVmdFZmhDQ05RS0h6RndNM3hIUzNSMzZFWFBUUzMwT0c1OXpzcWx6ZE1xTXFobm1sNWZWcnB6SjdsNDU?oc=5",
+   "source": "GoogleNews·新浪网",
+   "domain": "memory",
+   "published": "2027-01-02",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "130dbd5b72ba4755970183f739e41875a3c7f356",
+   "title": "长江存储IPO审核中止 财报更新暂停审核",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzX0Q2QmkxY2ZUdGRqRXJXWnA0YmhnbWUycWlUV2NJaFJldWVWbWs5dFVFS0Rfb2E1RnlscjFfZzJyWVp2c21Dajk2dmpxZHRNY2twcTQwa2Z5YkFQVE1mVXdOcWJFdjlfT2EwdmlZcXM?oc=5",
+   "source": "GoogleNews·中华网",
+   "domain": "memory",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": -3,
+   "co": [
+    "长江存储"
+   ]
+  },
+  {
+   "id": "57abee907df69a45a5008cb487d18f2fb842e4ed",
+   "title": "长鑫半年市值蒸发8千亿，长存330亿IPO中止，存储双雄谁在退",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CcjJFd29TWUNoRllyYjEtNW15ZFV3OHRpdlVwUlN1dFpBb2ZXZ1RraGZWUDBoTmVOUDRPU1diOFpnWkFBRDhHN2lpY19YMWlP?oc=5",
+   "source": "GoogleNews·凤凰网财经",
+   "domain": "memory",
+   "published": "2027-01-01",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": -3,
+   "co": []
+  },
+  {
    "id": "e929514c12879ce67827c030f083ccca56f0a0cd",
    "title": "三星imec与ASML联合验证High-NA EUV曲形互连 1nm级频率提升2.5%",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zV2NzWE1qMGZSNHFFZVpxdF9yU2k1WXpDXzVNWlRwXzd3NklfNXlXUFQxVXNEbVYwaXJGYzlJODYyV3pMTThIZDhYa0U?oc=5",
@@ -295,7 +522,7 @@
    "published": "2027-01-01",
    "summary": "",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -391,7 +618,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -1459,7 +1686,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -4708,7 +4935,7 @@
    "published": "2026-12-28",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 4,
    "co": []
   },
@@ -4855,7 +5082,7 @@
    "published": "2026-12-27",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -5035,7 +5262,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": [
     "长江存储"
@@ -5978,7 +6205,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -5991,7 +6218,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -6089,7 +6316,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -6623,7 +6850,7 @@
    "published": "2026-12-26",
    "summary": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-02",
    "bt": -3,
    "co": []
   },
@@ -6908,7 +7135,7 @@
    "published": "2026-12-21",
    "summary": "",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -10552,7 +10779,7 @@
    "published": "2026-12-20",
    "summary": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -10649,7 +10876,7 @@
    "published": "2026-12-19",
    "summary": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -11241,7 +11468,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": []
   },
@@ -11496,7 +11723,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -11926,7 +12153,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": [
     "新易盛"
@@ -11954,7 +12181,7 @@
    "published": "2026-12-18",
    "summary": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": [
     "中芯国际"
@@ -12441,7 +12668,7 @@
    "published": "2026-12-16",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -12884,7 +13111,7 @@
    "published": "2026-12-17",
    "summary": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -13962,7 +14189,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": []
   },
@@ -15388,7 +15615,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "bt": 0,
    "co": [
     "长江存储"
@@ -15524,7 +15751,7 @@
    "published": "2026-12-14",
    "summary": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-25",
+   "last_seen": "2027-01-02",
    "bt": -3,
    "co": [
     "上海微电子",
