@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02 15:41:21",
- "count": 4370,
+ "updated": "2027-01-02 16:47:06",
+ "count": 4371,
  "items": [
   {
    "id": "f0d6566ae8651d6d4cc128ecfe38409a0ec5004b",
@@ -100,6 +100,19 @@
    "source": "GoogleNews·凤凰网科技",
    "domain": "memory",
    "published": "2026-12-21",
+   "summary": "",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "bt": 2,
+   "co": []
+  },
+  {
+   "id": "e03868c97acd53cfb1e763e8164652bdc89884d1",
+   "title": "出货量超1200万颗、市占率约13%，“A股光互联芯片第一股”羲禾科技今日上市-讯石光通讯网",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGxMVDNPcVo2WHlDejJUbVRBRmRsaGpRamZvbjkyR0p0cm43SzBQWEM3RklUTm54Tk4wM0x3OWZoOU9oeFYzMUFNMEdGYjFWX2hUWnl3MHg2ZUxnVml3dzFtaGpLendSVmp5VWFnX1o5Z1RISXUxQjFTa2dNcUNjd0g3QXNJeGdpQUVPYWJod2RhRTl1YU9GTFBSZVotYzluSXI5eVBsWmNSWW5y?oc=5",
+   "source": "GoogleNews·www.iccsz.com",
+   "domain": "optical_comm",
+   "published": "2026-12-25",
    "summary": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02",
@@ -5738,7 +5751,7 @@
    "published": "2026-12-25",
    "summary": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "bt": 2,
    "co": [
     "长江存储"
